@@ -1,0 +1,120 @@
+{
+ "_": "Motor 3 de la Full (ingeniero, 23/11/2026; informes/ingenieria-motor3.md). Se AÑADE a la tabla de motor2 (motor2/parametros-full2.json, canales y densidades por pF por clase). Supuestos ⚪ en CAMBIOS-MOTOR3.md.",
+ "motor3": {
+  "arbol": "arbol-7178.json",
+  "_arbol": "motor3/reducir.js sobre el esqueleto de FlyWire v783 de la 7178 (ingenieria/geometria/720575940609282825.swc) y sus 19 228 sinapsis de entrada; 177 compartimentos; M3-0 OK",
+  "Ri_Ohm_cm": 164,
+  "_Ri": "mediana de las tres PN de Gouwens y Wilson 2009 (103 · 164 · 266) ⚪ en una LN; sensibilidad m3_Ri103 / m3_Ri266",
+  "zona": "repartida",
+  "_zona": "Para y los K de la zona (clase siz) en el tronco 20–66 µm y en las dos neuritas primarias 66–150 µm, uniforme por superficie (Schenk y Gaudry 2022: «mostly in the primary neurites» 🟢 cualitativo); sensibilidad m3_solo_tronco · ronda 4 (PLAN §14.40): 'distal' = primarias y núcleo a ≥ zona_desde_um (150 | 200 | 250 µm) por el cable",
+  "tau_fuga_ms": null,
+  "_tau_fuga_ms": "τ de la fuga = Rm·Cm uniforme: se DESPEJA con D1/ΔV (full3.rPasivaPara), como la unión en motor2; null = marcador"
+ },
+ "variantes": {
+  "m3_solo_tronco": {
+   "_": "sensibilidad fijada antes: Para y K de la zona solo en el tronco (20–66 µm); las primarias pasan a ramas",
+   "parche": {
+    "motor3": {
+     "zona": "tronco"
+    }
+   }
+  },
+  "m3_Ri103": {
+   "_": "sensibilidad: Ri 103 Ω·cm (Gouwens, célula 2)",
+   "parche": {
+    "motor3": {
+     "Ri_Ohm_cm": 103
+    }
+   }
+  },
+  "m3_Ri266": {
+   "_": "sensibilidad: Ri 266 Ω·cm (Gouwens, célula 3)",
+   "parche": {
+    "motor3": {
+     "Ri_Ohm_cm": 266
+    }
+   }
+  },
+  "m3_distal_150": {
+   "_": "ronda 4: zona de disparo distal desde 150 µm",
+   "parche": {
+    "motor3": {
+     "zona": "distal",
+     "zona_desde_um": 150
+    }
+   }
+  },
+  "m3_distal_200": {
+   "_": "ronda 4 (principal): zona de disparo distal desde 200 µm",
+   "parche": {
+    "motor3": {
+     "zona": "distal",
+     "zona_desde_um": 200
+    }
+   }
+  },
+  "m3_distal_250": {
+   "_": "ronda 4: zona de disparo distal desde 250 µm",
+   "parche": {
+    "motor3": {
+     "zona": "distal",
+     "zona_desde_um": 250
+    }
+   }
+  },
+  "m3_primarias_conductoras": {
+   "_": "ronda 5 (adenda 10 C): Para y K de la zona con la misma densidad por pF también en primarias y núcleo desde 66 µm (final del tronco) hasta la zona distal",
+   "parche": {
+    "motor3": {
+     "conductor_desde_um": 66
+    }
+   }
+  },
+  "m3_ruido_sinaptico": {
+   "_": "ronda 5 (adenda 10 R): ruido de conductancia ACh (E 0) + GABA/Glu (E −74, E_Cl de las ramas) en las ramas con los pesos de FlyWire por transmisor (sinapsis-tipo-7178.json); lo alimenta el banco con setRuidoSinaptico (motor3/banco3.js, RUIDO3=sinaptico)",
+   "parche": {
+    "motor3": {
+     "ruido_sinaptico": {
+      "E_exc_mV": 0,
+      "E_inh_mV": -74,
+      "tipos": "sinapsis-tipo-7178.json"
+     }
+    }
+   }
+  },
+  "m3_conductoras_x05": {
+   "_": "adenda 10a: primarias conductoras con la MITAD de la densidad por pF de la zona (3C informativa si gana C); va junto con m3_primarias_conductoras",
+   "parche": {
+    "motor3": {
+     "conductor_factor": 0.5
+    }
+   }
+  },
+  "v6_cimientos": {
+   "_": "V6 (técnico, 26/11/2026; informes/biologia-v6.md §5, PLAN-2 P2-29): árbol con Cm 1 (arbol-7178-v6.json), sin sello: pasivo 'v6' (full3.rPasivaV6) que despeja τ_fuga para R 100 MΩ (margen 75–130 ⚪, §C) y E_fuga para reposo −65 mV (Salman corregido 🟢); zona repartida",
+   "parche": {
+    "motor3": {
+     "arbol": "arbol-7178-v6.json",
+     "Cm_uFcm2": 1,
+     "pasivo": "v6",
+     "R_objetivo_MOhm": 100,
+     "reposo_objetivo_mV": -65,
+     "zona": "repartida"
+    }
+   }
+  },
+  "v6_ruido": {
+   "_": "V6: ruido sináptico de conductancia (como m3_ruido_sinaptico) con los tipos del árbol v6 y un factor de escala que el banco ajusta para la sd 1,71 mV de la meseta (D6 🟡) con I_ΔV",
+   "parche": {
+    "motor3": {
+     "ruido_sinaptico": {
+      "E_exc_mV": 0,
+      "E_inh_mV": -74,
+      "tipos": "sinapsis-tipo-7178-v6.json",
+      "escala": 1
+     }
+    }
+   }
+  }
+ }
+}

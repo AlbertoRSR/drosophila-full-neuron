@@ -1,0 +1,92 @@
+{
+ "fecha": "2026-11-22T23:37:59.893Z",
+ "shas": {
+  "full2": "54e6c0b23b34e7220800e822b10ed3e5f074706b4bd059c22f0c4a63a13daede",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": null
+ },
+ "combo": {
+  "h": "Ping",
+  "ka": 5,
+  "P": "lin",
+  "tau": 1500
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 0.1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.237e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 0.1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 9.479e-1 nS) ΔV ya es NaN < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 0.3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.237e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 0.3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.663e+0 nS) ΔV ya es 5.00 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.236e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.661e+0 nS) ΔV ya es 3.75 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.232e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.656e+0 nS) ΔV ya es 5.00 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 10,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.221e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 10,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.640e+0 nS) ΔV ya es 5.00 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 30,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 3.189e+0 nS) ΔV ya es 12.42 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 30,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.594e+0 nS) ΔV ya es 5.00 < 21,75"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

@@ -1,0 +1,4 @@
+{ "valores": { "Rc_MOhm": 400, "base": "B2", "paso_pA": 50,
+  "bases": { "B2": { "combo": { "h": "Ping", "ka": 3.5, "P": 0, "tau": 3580, "s": "TEH1" }, "dens": { "gNa": 256, "gKdr": 0.1, "A": 1 } },
+             "r4": { "combo": { "h": "ODowd", "ka": 3.5, "P": 0, "tau": 3580, "s": "Wang" }, "dens": { "gNa": 60, "gKdr": 30, "A": 3 } } } },
+  "origen": { "Rc_MOhm": "⚪ V2: se recorre 51–500 MΩ (PLAN-2 §C); 400 provisional hasta la criba", "uniones[1]": "despejada con D1 −45,3 y ΔV 21,75 de la 3C 🟡 (rPasivaPara)", "bases": "motor 2 B2 (fase 3) y canales del r4 del motor 3 ⚪", "EK": "−90 en la red ⚪" } }

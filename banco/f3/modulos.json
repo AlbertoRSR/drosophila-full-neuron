@@ -1,0 +1,383 @@
+{
+ "_que": "Puntos de la ETAPA 1 (cribado), regla v3 + adendas 2 y 3; tabla v3 001c8c60, full2.js 54e6c0b2 (MONTAJE OK, revisión 41). Rellenado ANTES de lanzar; no se toca después.",
+ "M0": [
+  {
+   "nom": "M0",
+   "mod": null,
+   "malla": false
+  }
+ ],
+ "M1": [
+  {
+   "nom": "M1_gl0.03_tl2",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.00188206
+      },
+      "siz": {
+       "kca_Al": 0.00188206
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 2000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.03_tl5",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.00188206
+      },
+      "siz": {
+       "kca_Al": 0.00188206
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 5000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.1_tl2",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.00627353
+      },
+      "siz": {
+       "kca_Al": 0.00627353
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 2000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.1_tl5",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.00627353
+      },
+      "siz": {
+       "kca_Al": 0.00627353
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 5000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.3_tl2",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.01882058
+      },
+      "siz": {
+       "kca_Al": 0.01882058
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 2000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.3_tl5",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.01882058
+      },
+      "siz": {
+       "kca_Al": 0.01882058
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 5000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.6_tl2",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.03764115
+      },
+      "siz": {
+       "kca_Al": 0.03764115
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 2000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M1_gl0.6_tl5",
+   "mod": {
+    "parche": {
+     "densidades_nSporPF": {
+      "cuerpo": {
+       "kca_Al": 0.03764115
+      },
+      "siz": {
+       "kca_Al": 0.03764115
+      }
+     },
+     "depositos": {
+      "calcioAl": {
+       "tau_ms": 5000
+      }
+     }
+    }
+   },
+   "malla": false,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  }
+ ],
+ "M2": [
+  {
+   "nom": "M2_x05_t135",
+   "mod": {
+    "variantes": [
+     "M2_kvD_x05"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M2_x05_t400",
+   "mod": {
+    "variantes": [
+     "M2_kvD_x05",
+     "M2_kvD_tau400"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M2_x1_t135",
+   "mod": {
+    "variantes": [
+     "M2_kvD"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M2_x1_t400",
+   "mod": {
+    "variantes": [
+     "M2_kvD",
+     "M2_kvD_tau400"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M2_x2_t135",
+   "mod": {
+    "variantes": [
+     "M2_kvD_x2"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M2_x2_t400",
+   "mod": {
+    "variantes": [
+     "M2_kvD_x2",
+     "M2_kvD_tau400"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "continuos": 1,
+    "elecciones": [
+     2
+    ]
+   }
+  }
+ ],
+ "M3": [
+  {
+   "nom": "M3_wang",
+   "P": "wang",
+   "malla": true,
+   "gdl": {}
+  },
+  {
+   "nom": "M3_lin",
+   "P": "lin",
+   "malla": true,
+   "gdl": {}
+  }
+ ],
+ "M4": [
+  {
+   "nom": "M4_B0125",
+   "mod": {
+    "variantes": [
+     "B_0125"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "elecciones": [
+     2
+    ]
+   }
+  },
+  {
+   "nom": "M4_B025",
+   "mod": {
+    "variantes": [
+     "B_025"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "elecciones": [
+     2
+    ]
+   }
+  }
+ ],
+ "M5": [
+  {
+   "nom": "M5_hK40",
+   "mod": {
+    "variantes": [
+     "shab_hK_vh40"
+    ]
+   },
+   "malla": true,
+   "gdl": {
+    "elecciones": [
+     2
+    ]
+   }
+  }
+ ]
+}

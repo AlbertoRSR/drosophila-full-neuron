@@ -1,0 +1,54 @@
+{
+ "_que": "Comienzo y tope (corridas × semillas) de cada fase de la misión 3 (MISION §3). Lo lee banco/presupuesto.js. El director añade «desde» al empezar cada fase. Fase 0: sin tope (solo pruebas de la cola). 2A y 2B son excluyentes. «subtopes»: tope de cada parte de la fase; la parte de un trabajo es su variable PARTE=… o, si no la lleva, la regla de «partes_regla» (la aplica banco/presupuesto.js). Los trabajos con TIPO=montaje (o los juguetes y pruebas de igualdad) se cuentan aparte y no gastan tope.",
+ "fases": [
+  {
+   "fase": "0",
+   "desde": "2026-11-28 17:23:00",
+   "tope": null
+  },
+  {
+   "fase": "1",
+   "desde": "2026-11-28 18:32:00",
+   "tope": 90,
+   "subtopes": {
+    "1.1": 54,
+    "1.2": 20,
+    "1.3": 12
+   },
+   "partes_regla": {
+    "1.1": "PROTO=bfiel",
+    "1.2": "PROTO=salman con COND_REPOSO_SOMA_NS",
+    "1.3": "integrar.js con REPOSO_MV"
+   }
+  },
+  {
+   "fase": "2A",
+   "desde": "2099-01-01 00:00:00",
+   "tope": 150
+  },
+  {
+   "fase": "2B",
+   "desde": "2026-11-28 19:28:00",
+   "tope": 300,
+   "subtopes": {
+    "F1": 40,
+    "F2": 150,
+    "F2-ii": 70,
+    "F2-iii": 30,
+    "F2-iv": 40,
+    "F3": 20,
+    "F4": 90
+   },
+   "partes_regla": {
+    "etiqueta": "variable PARTE=F1|F2-i|F2-ii|F2-iii|F2-iv|F3|F4 en la orden (banco/turno.sh … PARTE=F2-ii)",
+    "F2-x": "cuenta en F2 y en F2-x; F2-i cuenta dentro de F2-ii (revisor, m3-revision-F1.md §4)",
+    "sin_etiqueta_antes": "2026-11-28 20:30:00 → F1 (las 16 de F1 paso 2 se lanzaron sin PARTE)"
+   }
+  },
+  {
+   "fase": "3",
+   "desde": "2026-12-03 17:10:00",
+   "tope": 240
+  }
+ ]
+}

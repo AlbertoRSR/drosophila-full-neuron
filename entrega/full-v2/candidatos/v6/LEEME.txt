@@ -1,0 +1,5 @@
+Misión 3 (tarea 0.3, técnico, 28/11/2026). Esta carpeta era A LA VEZ el código común de la V6 y un candidato (sodio Wang); por eso la
+batería A4 de la misión 2 se corrió con otro modelo (revisión externa 2, 05 §3.3). Ahora:
+  - código común: nucleo_v6/ (v6.js y full.js);
+  - control con sodio Wang: candidatos/v6_wang/ (su parametros.json es el que estaba aquí);
+  - aquí quedan solo dos puentes (full.js, v6.js) para que los candidatos antiguos sigan funcionando. Lanzar CANDIDATO=…/candidatos/v6 da error.

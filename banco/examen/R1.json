@@ -1,0 +1,64 @@
+{
+ "reserva": "R1 (SELLADA): ruido en reposo de la Full, Barth-Maron 2023 Fig. 3B (olor), trazo vectorial del PDF; 🟡",
+ "calibracion": {
+  "pt_por_mV": 1.170740966796874,
+  "residuo_marcas_pt_max": 0.0005004882812613687,
+  "barra_200ms_centro_pt": 10.94899951171875,
+  "s_por_pt": 0.018266509171540227,
+  "pluma_pt": 0.413,
+  "pluma_mV": 0.3527680432418458,
+  "pluma_ms": 7.544068287846113,
+  "columna_fina_ms": 0.18266509171540227,
+  "pixel_fino_mV": 0.008541599109972053,
+  "barra_olor_s": 1.975778724788059,
+  "error_escala_tiempo": "± 1,2 % (olor 1,975 s frente a 2 s del pie)"
+ },
+ "ventana_reposo_s": [
+  -0.4426479706537115,
+  -0.0037720341439230567
+ ],
+ "duracion_reposo_s": 0.4388759365097884,
+ "reposo_mitad": {
+  "media_mV": -60.48188139533112,
+  "sd_mV": 0.7850250623291123,
+  "mediana_mV": -60.31700884918845,
+  "n_ms": 439
+ },
+ "reposo_borde_inferior": {
+  "media_mV": -61.04684020034585,
+  "sd_mV": 0.8207319131848471,
+  "mediana_mV": -60.923544717752925,
+  "n_ms": 439
+ },
+ "reposo_borde_superior": {
+  "media_mV": -59.916922590316375,
+  "sd_mV": 0.8087621624716095,
+  "mediana_mV": -59.734597059029,
+  "n_ms": 439
+ },
+ "acf_mitad_19_38_57_95ms": [
+  -0.07110065395265909,
+  -0.19312273199776048,
+  -0.004482595095308116,
+  -0.13735506993127508
+ ],
+ "con_pluma_de_la_3C": {
+  "nota": "la mitad de la 3B «dibujada» con la pluma de la 3C (elipse 28,7 ms × 0,36 mV); comparable con D13",
+  "media_mV": -60.54129895745302,
+  "sd_mV": 0.3611415313269525,
+  "borde_inferior_mV": -62.00980073699496,
+  "acf_19_38_57_95ms": [
+   0.6759217611613504,
+   0.2929946103244062,
+   -0.0844622507874174,
+   -0.24186344693094783
+  ],
+  "n_ms": 379
+ },
+ "inicio_respuesta_s": 0.05057999520236589,
+ "avisos": [
+  "ventana de reposo corta (≈ 0,45 s): la sd y la autocorrelación a 95 ms tienen error grande",
+  "no consta que la célula de la 3B sea la misma que la de la 3C",
+  "la pluma de la 3B es 7,5 ms (no 57 ms): sin emular la pluma, la sd no es comparable con D13"
+ ]
+}

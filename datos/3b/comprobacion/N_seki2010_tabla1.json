@@ -1,0 +1,151 @@
+{
+ "SELLADO": "Bloque N. Los modeladores no leen esto hasta la Fase 3 (M3B-02).",
+ "fuente": "Seki Y, Rybak J, Wicher D, Sachse S, Hansson BS (2010) J Neurophysiol 104:1007–1019, Tabla 1 (pág. 2 del PDF ~/proyectos/mosca-lecturas/pdf/Seki_2010.pdf)",
+ "guion": "datos/3b/guiones/transcribir_tablas.py",
+ "imagen_de_comprobacion": "datos/3b/comprobacion/figuras/seki2010_tabla1.png",
+ "marca": "🟢 medido (tabla publicada), media ± DE entre células",
+ "preparacion_segun_articulo": "cerebro aislado («isolated brain preparation», Métodos); LN por líneas GAL4 (Krasavietz, NP1227, NP2426); NO son Full",
+ "potencial_union": "el texto no lo menciona: no comprobable",
+ "definiciones_del_pie": {
+  "umbral": "potencial medio de la traza en la que aparece el primer disparo",
+  "R_entrada": "pendiente de la parte lineal de la curva I–V alrededor de −50 mV",
+  "disparo": "primer disparo justo por encima del umbral; amplitud pico a pico",
+  "adaptacion": "disparos en los primeros 500 ms desde el primero / disparos en el primer 1 s (50 % = no adapta; 100 % = adapta mucho), en la primera traza con > 5 disparos en 1 s",
+  "acomodacion": "amplitud del 1.er disparo frente al 6.º en la traza a 10 mV sobre el umbral",
+  "escalones": "pulsos de 3 s, 3–20 pA, cada 11 s (Métodos)"
+ },
+ "columnas": [
+  "umbral_mV",
+  "R_entrada_GOhm",
+  "amplitud_disparo_mV",
+  "semianchura_ms",
+  "posthiperpolarizacion_mV",
+  "adaptacion_pc",
+  "acomodacion_amplitud_pc",
+  "n"
+ ],
+ "clases": {
+  "Krasavietz_class1": {
+   "umbral_mV": {
+    "media": -39.0,
+    "DE": 4.1
+   },
+   "R_entrada_GOhm": {
+    "media": 1.03,
+    "DE": 0.8
+   },
+   "amplitud_disparo_mV": {
+    "media": 60.3,
+    "DE": 10.2
+   },
+   "semianchura_ms": {
+    "media": 1.98,
+    "DE": 0.56
+   },
+   "posthiperpolarizacion_mV": {
+    "media": -1.5,
+    "DE": 1.2
+   },
+   "adaptacion_pc": {
+    "media": 60.5,
+    "DE": 5.0
+   },
+   "acomodacion_amplitud_pc": {
+    "media": 83.5,
+    "DE": 6.4
+   },
+   "n": 5
+  },
+  "Krasavietz_class2": {
+   "umbral_mV": {
+    "media": -28.4,
+    "DE": 8.4
+   },
+   "R_entrada_GOhm": {
+    "media": 0.77,
+    "DE": 0.22
+   },
+   "amplitud_disparo_mV": {
+    "media": 62.4,
+    "DE": 8.6
+   },
+   "semianchura_ms": {
+    "media": 1.93,
+    "DE": 0.34
+   },
+   "posthiperpolarizacion_mV": {
+    "media": -6.9,
+    "DE": 3.3
+   },
+   "adaptacion_pc": {
+    "media": 62.3,
+    "DE": 9.0
+   },
+   "acomodacion_amplitud_pc": {
+    "media": 103.0,
+    "DE": 2.1
+   },
+   "n": 6
+  },
+  "NP1227_class1": {
+   "umbral_mV": {
+    "media": -39.1,
+    "DE": 3.8
+   },
+   "R_entrada_GOhm": {
+    "media": 1.24,
+    "DE": 0.59
+   },
+   "amplitud_disparo_mV": {
+    "media": 46.6,
+    "DE": 5.9
+   },
+   "semianchura_ms": {
+    "media": 1.86,
+    "DE": 0.43
+   },
+   "posthiperpolarizacion_mV": null,
+   "adaptacion_pc": {
+    "media": 96.1,
+    "DE": 7.2
+   },
+   "acomodacion_amplitud_pc": {
+    "media": 80.8,
+    "DE": 8.2
+   },
+   "n": 8
+  },
+  "NP2426_class1": {
+   "umbral_mV": {
+    "media": -22.2,
+    "DE": 7.9
+   },
+   "R_entrada_GOhm": {
+    "media": 0.74,
+    "DE": 0.17
+   },
+   "amplitud_disparo_mV": {
+    "media": 54.3,
+    "DE": 4.1
+   },
+   "semianchura_ms": {
+    "media": 2.12,
+    "DE": 0.4
+   },
+   "posthiperpolarizacion_mV": {
+    "media": -4.6,
+    "DE": 2.3
+   },
+   "adaptacion_pc": {
+    "media": 88.3,
+    "DE": 8.4
+   },
+   "acomodacion_amplitud_pc": {
+    "media": 81.4,
+    "DE": 13.9
+   },
+   "n": "4 (6)"
+  }
+ },
+ "nota": "NP1227_class1: posthiperpolarización no evaluable por disparo en ráfagas (†). NP2426_class1: 6 neuronas clasificadas, 4 cuantificadas (‡)."
+}

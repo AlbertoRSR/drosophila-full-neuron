@@ -1,0 +1,6 @@
+# Orden de trabajo y decisiones (revisión 26). Escrito antes de correr nada de H12 ni de la firma.
+1. D7: se mantiene la regla v3b congelada («cae dentro») para la admisibilidad; la probabilidad logarítmica solo informa. El criterio global (20261122-032237) manda en todo lo demás.
+2. Si Seki y la 3C chocan, MANDA LA 3C (es la Full; «NP2426 ≈ Full» es lo más frágil).
+3. La firma subumbral (regla del ingeniero 20261122-032425) entra como DIAGNÓSTICO DE SIGNO, sin calibrar nada y sin recortar la malla de H12. NO se calibra ninguna ganancia con la pendiente de Seki +50 en esta ronda.
+4. Consta: H12b del motor es «H-C, solo umbral» (no deja deriva); el candidato biológico con corriente persistente que se inactiva (H-Cp) sí la deja y NO está en el motor.
+5. Orden: (1) lector: ¿la deriva de Seki 2D1/2D2 es de la célula o del registro? (2) firma subumbral; (3) H12 v3 en su malla entera, pase lo que pase en (2); combinación escrita ya: si la firma descarta H-C, H12b queda como mucho «compatible ⚪»; si deja viva H-Cp, va al técnico como hipótesis nueva con su margen medido; (4) diana ciega de escalón largo = única vía de adopción; (5) en paralelo, saltos por resistencia de acceso (regla 20261122-031818).

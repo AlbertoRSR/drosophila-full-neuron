@@ -1,0 +1,56 @@
+{
+ "finalista v6t_R200_na60_k150 (TEH1-s)": {
+  "s_desde_65": {
+   "pliegue": true,
+   "V_soma": -50,
+   "escalon_necesario_pA": 53
+  },
+  "eq_desde_65": {
+   "pliegue": false,
+   "hasta_mV": -5,
+   "I_max": 482.7
+  },
+  "b_s_desde_45": {
+   "pliegue": true,
+   "V_soma": -34.2,
+   "escalon_necesario_pA": 30.9
+  },
+  "a_s_desde_45": {
+   "pliegue": true,
+   "V_soma": -33.7,
+   "escalon_necesario_pA": 55.8
+  },
+  "b_eq_desde_45": {
+   "pliegue": false,
+   "hasta_mV": -5,
+   "I_max": 383.8
+  }
+ },
+ "control v6 (s∞ Wang)": {
+  "s_desde_65": {
+   "pliegue": true,
+   "V_soma": -51.8,
+   "escalon_necesario_pA": 45.6
+  },
+  "eq_desde_65": {
+   "pliegue": true,
+   "V_soma": -49.3,
+   "escalon_necesario_pA": 52.2
+  },
+  "b_s_desde_45": {
+   "pliegue": false,
+   "no_converge_desde_mV": -45.1,
+   "I_max_hasta_ahi": 0.7
+  },
+  "a_s_desde_45": {
+   "pliegue": false,
+   "no_converge_desde_mV": -45.1,
+   "I_max_hasta_ahi": 0.8
+  },
+  "b_eq_desde_45": {
+   "pliegue": true,
+   "V_soma": -45.3,
+   "escalon_necesario_pA": 0
+  }
+ }
+}

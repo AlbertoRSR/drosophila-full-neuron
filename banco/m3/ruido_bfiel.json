@@ -1,0 +1,9 @@
+{
+ "_que": "Calibración del ruido de entrada de B-fiel (misión 3, M3-08; informes/m3-revision-F2.md §6.3 condición 1; ESTADO-3 «Calibraciones» 28/11 20:55). La lee banco/m3/bfiel.js con RUIDO_BFIEL=ttx45.",
+ "objetivo_sd_mV": 1.4,
+ "margen_sd_mV": [1.2, 1.6],
+ "voltaje_mV": -45.3,
+ "como": "sodio bloqueado (TTX ⚪), soma llevado a −45,3 mV con corriente constante (secante sin ruido), 3 s para asentarse y DE del soma en los 2 s siguientes; escala del ruido por dos pasadas lineales (semilla 999) y una tercera de comprobación",
+ "origen": "⚪ en su uso; dato D13 (DE antes del escalón en la 3C, ≈ 1,4 mV) del lector (0.8); D13 no es exigencia de §2.1",
+ "solo": "B-fiel; la red no cambia"
+}

@@ -1,0 +1,297 @@
+{
+ "fecha": "2026-11-23T11:32:58.132Z",
+ "shas": {
+  "full2": "1dbabef444528916f2da0fb56e15094c72432c11d1ee70b9e5c86b1df24af2e9",
+  "tabla": "c11a466454edc10f250a2463e0d0161e437848478af8ad9578c7cd8e036088f7",
+  "mod": null,
+  "motor": "motor3",
+  "full3": "941bb0a9cc83dce983f4fbf4d47304210e7bd2db619eef5c2ac05060a4e7741c",
+  "arbol": "a178391a5adf0e0e97b0e6199218601a75eea2bd2c02bfa2aa0400ba84b22f98",
+  "parametros_full3": "c626b80f2710bbe3a5985710719044b636f0851e8756e3de75c124a2a19aed18",
+  "m3_variantes": "m3_distal_200"
+ },
+ "combo": {
+  "h": "dmnav15",
+  "ka": null,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [
+  "m3_distal_200"
+ ],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "Wang",
+   "gNa": 4,
+   "gKdr": 0.1,
+   "Rsello": 1568.63396897555,
+   "union": 219.41105769663503,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.800022265378786,
+   "Ih": -1.740075840842138,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 6,
+   "gKdr": 0.1,
+   "Rsello": 1588.6185450756568,
+   "union": 216.61297610486778,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80004619078276,
+   "Ih": -1.9700983225484903,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 8,
+   "gKdr": 0.1,
+   "Rsello": 1622.431055664235,
+   "union": 214.73661505800843,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80008821196075,
+   "Ih": -2.2181508924687727,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 10,
+   "gKdr": 0.1,
+   "Rsello": 1676.9843783404995,
+   "union": 214.00402512414828,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.800167451102354,
+   "Ih": -2.4916813425490085,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 12,
+   "gKdr": 0.1,
+   "Rsello": 1756.1518249409717,
+   "union": 214.38969784891304,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.800332067459664,
+   "Ih": -2.8032710495887594,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 16,
+   "gKdr": 0.1,
+   "Rsello": 1932.5100852647533,
+   "union": 215.99118499364496,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.801858547616625,
+   "Ih": -3.6267423742580203,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 20,
+   "gKdr": 0.1,
+   "Rsello": 2062.6530297816034,
+   "union": 216.4941029860491,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.88277626873585,
+   "Ih": -5.141514637005196,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 25,
+   "gKdr": 0.1,
+   "Rsello": 2175.0473234433325,
+   "union": 216.28588350380815,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -66.76551882888467,
+   "Ih": -11.964755753990694,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 30,
+   "gKdr": 0.1,
+   "Rsello": 2257.088328599434,
+   "union": 215.80685780192857,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.81856330747434,
+   "Ih": -13.797382005208625,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 40,
+   "gKdr": 0.1,
+   "Rsello": 2375.0581155903596,
+   "union": 214.7833738223994,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80626998567322,
+   "Ih": -15.569929442584312,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 50,
+   "gKdr": 0.1,
+   "Rsello": 2460.5987429182755,
+   "union": 213.91910684283187,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80513554214971,
+   "Ih": -16.603497243284522,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 60,
+   "gKdr": 0.1,
+   "Rsello": 2528.2591583541544,
+   "union": 213.23643088917814,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80451711956419,
+   "Ih": -17.33114236006601,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 80,
+   "gKdr": 0.1,
+   "Rsello": 2632.70971821904,
+   "union": 212.29274303112643,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80381893781625,
+   "Ih": -18.33931736269423,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 100,
+   "gKdr": 0.1,
+   "Rsello": 2712.282314285601,
+   "union": 211.72582889784988,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80339669805599,
+   "Ih": -19.034258585902137,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "Wang",
+   "gNa": 125,
+   "gKdr": 0.1,
+   "Rsello": 2789.989863503096,
+   "union": 211.32516155019616,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80301819746571,
+   "Ih": -19.666977780641037,
+   "lp_parcial": -2000000
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

@@ -1,0 +1,99 @@
+{
+ "examen": "X5 (SELLADO): Barth-Maron 2023 Fig. S2A, LN2F_b (Full), 2 células × 2 presentaciones de olor; altura de los disparos en la ráfaga; 🟡",
+ "calibracion": {
+  "px_render_por_pt": 8,
+  "px_render_por_px_original": 2.8833041301627036,
+  "barras_olor_px": [
+   [
+    256.0,
+    440.0
+   ],
+   [
+    586.0,
+    770.0
+   ]
+  ],
+  "px_por_s": 92.0,
+  "ms_por_px_original": 31.340262284377214,
+  "mV_por_px_original_sup": 1.0136332541493556,
+  "mV_por_px_original_inf": 1.00579981157375
+ },
+ "respuestas": [
+  {
+   "celula": "1",
+   "olor": 1,
+   "base_antes_mV": -60.95511636757889,
+   "inicio_respuesta_tras_barra_s": 0.06521739130434782,
+   "meseta_0p6_1p6_mV": -47.59611505560076,
+   "max_borde_sup_rafaga_mV": -19.47190176722576,
+   "n_picos_borde_sup": 4,
+   "pico_menos_valle_mV": {
+    "mediana": 33.39750327994531,
+    "p90": 33.6435901462186,
+    "max": 33.74905594605001
+   },
+   "pico_sobre_meseta_mV": {
+    "mediana": 28.124213288375003,
+    "max": 28.124213288375003
+   },
+   "espesor_columna_meseta_mV": 7.206829655146095
+  },
+  {
+   "celula": "1",
+   "olor": 2,
+   "base_antes_mV": -63.4159850303117,
+   "inicio_respuesta_tras_barra_s": 0.07608695652173914,
+   "meseta_0p6_1p6_mV": -49.00232572001951,
+   "max_borde_sup_rafaga_mV": -21.932770429958573,
+   "n_picos_borde_sup": 7,
+   "pico_menos_valle_mV": {
+    "mediana": 25.311791959537498,
+    "p90": 31.639739949421877,
+    "max": 31.639739949421884
+   },
+   "pico_sobre_meseta_mV": {
+    "mediana": 24.60868662732813,
+    "max": 27.06955529006094
+   },
+   "espesor_columna_meseta_mV": 6.327947989884372
+  },
+  {
+   "celula": "2",
+   "olor": 1,
+   "base_antes_mV": -59.996662229412365,
+   "inicio_respuesta_tras_barra_s": 0.06521739130434782,
+   "meseta_0p6_1p6_mV": -45.25834808681341,
+   "max_borde_sup_rafaga_mV": -24.93866054110007,
+   "n_picos_borde_sup": 3,
+   "pico_menos_valle_mV": {
+    "mediana": 23.02316528784688,
+    "p90": 23.3022339580026,
+    "max": 23.37200112554153
+   },
+   "pico_sobre_meseta_mV": {
+    "mediana": 17.877836681850795,
+    "max": 20.319687545713343
+   },
+   "espesor_columna_meseta_mV": 6.2790450785036995
+  },
+  {
+   "celula": "2",
+   "olor": 2,
+   "base_antes_mV": -62.787348930969564,
+   "inicio_respuesta_tras_barra_s": 0.07608695652173914,
+   "meseta_0p6_1p6_mV": -46.82810935643934,
+   "max_borde_sup_rafaga_mV": -25.985168054184022,
+   "n_picos_borde_sup": 4,
+   "pico_menos_valle_mV": {
+    "mediana": 9.418567617755542,
+    "p90": 19.8138755810561,
+    "max": 23.372001125541523
+   },
+   "pico_sobre_meseta_mV": {
+    "mediana": 8.808104901789907,
+    "max": 20.84294130225532
+   },
+   "espesor_columna_meseta_mV": 6.453462997351018
+  }
+ ]
+}

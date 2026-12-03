@@ -1,0 +1,37 @@
+{
+ "fecha": "2026-11-23T11:33:15.873Z",
+ "shas": {
+  "full2": "1dbabef444528916f2da0fb56e15094c72432c11d1ee70b9e5c86b1df24af2e9",
+  "tabla": "c11a466454edc10f250a2463e0d0161e437848478af8ad9578c7cd8e036088f7",
+  "mod": null,
+  "motor": "motor3",
+  "full3": "941bb0a9cc83dce983f4fbf4d47304210e7bd2db619eef5c2ac05060a4e7741c",
+  "arbol": "a178391a5adf0e0e97b0e6199218601a75eea2bd2c02bfa2aa0400ba84b22f98",
+  "parametros_full3": "c626b80f2710bbe3a5985710719044b636f0851e8756e3de75c124a2a19aed18",
+  "m3_variantes": null
+ },
+ "combo": {
+  "h": "dmnav15",
+  "ka": null,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "Wang",
+   "gNa": 30,
+   "gKdr": 0.1,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  },
+  {
+   "s": "Wang",
+   "gNa": 38,
+   "gKdr": 0.1,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

@@ -1,0 +1,198 @@
+{
+ "fecha": "2026-11-23T05:48:36.012Z",
+ "shas": {
+  "full2": "42b1beefe39c254e344018250246e548cf0ade849b8f2f3664bee767fd7f03ed",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": null,
+  "motor": "motor3",
+  "full3": "bff9ad39e6d89446b5037d0a84430b90a52f76ff8f152cd8ecfb8c130a5f5635",
+  "arbol": "a178391a5adf0e0e97b0e6199218601a75eea2bd2c02bfa2aa0400ba84b22f98",
+  "parametros_full3": "247dcf3f55fb595b2650fcbc55f0ee5792ad2c8b3367602efb93ba8382884644",
+  "m3_variantes": null
+ },
+ "combo": {
+  "h": "Ping",
+  "ka": 3.5,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "TEH1",
+   "gNa": 62,
+   "gKdr": 3,
+   "Rsello": 2895.2539192338727,
+   "union": 412.55739965832606,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -21.87734956234104,
+   "I": 56,
+   "n": 1,
+   "vBase": -63.80225978070134,
+   "Ih": -1.5282069369675164,
+   "anchura": null,
+   "altura": 11.291864392253025,
+   "pico": -19.994268476405857,
+   "comienzo": -31.286132868658882,
+   "dVdtMax": 2.4534647725762055,
+   "lp_parcial": -1000006.3915800476
+  },
+  {
+   "s": "TEH1",
+   "gNa": 66,
+   "gKdr": 3,
+   "Rsello": 3110.3547109323313,
+   "union": 437.8917395129597,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -22.798886033686554,
+   "I": 48,
+   "n": 1,
+   "vBase": -63.802858351414336,
+   "Ih": -1.538950534838976,
+   "anchura": null,
+   "altura": 11.69580610827893,
+   "pico": -20.350863876215513,
+   "comienzo": -32.04666998449444,
+   "dVdtMax": 2.4326763674624026,
+   "lp_parcial": -1000005.5846630333
+  },
+  {
+   "s": "TEH1",
+   "gNa": 70,
+   "gKdr": 3,
+   "Rsello": 3371.87555665663,
+   "union": 467.4063302489019,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -22.67386422001605,
+   "I": 48,
+   "n": 1,
+   "vBase": -63.8036792848798,
+   "Ih": -1.5484846253810314,
+   "anchura": null,
+   "altura": 15.322906000533838,
+   "pico": -17.96470675037632,
+   "comienzo": -33.28761275091016,
+   "dVdtMax": 4.141004019198511,
+   "lp_parcial": -1000005.6909435933
+  },
+  {
+   "s": "TEH1",
+   "gNa": 76,
+   "gKdr": 3,
+   "Rsello": 3892.9371241863146,
+   "union": 522.3119740542161,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -23.596500928282406,
+   "I": 40,
+   "n": 1,
+   "vBase": -63.805636925503094,
+   "Ih": -1.560065368882998,
+   "anchura": null,
+   "altura": 16.29616359912515,
+   "pico": -17.804928537379297,
+   "comienzo": -34.10109213650445,
+   "dVdtMax": 4.606445081560821,
+   "lp_parcial": -1000004.9301967385
+  },
+  {
+   "s": "TEH1",
+   "gNa": 82,
+   "gKdr": 3,
+   "Rsello": 4676.246906262295,
+   "union": 596.1935636371531,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -24.678552196797657,
+   "I": 32,
+   "n": 1,
+   "vBase": -63.80944862072611,
+   "Ih": -1.5675567644925987,
+   "anchura": null,
+   "altura": 16.354481397116455,
+   "pico": -18.314415415102214,
+   "comienzo": -34.66889681221867,
+   "dVdtMax": 4.3664480544801165,
+   "lp_parcial": -1000004.1075206012
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90,
+   "gKdr": 3,
+   "Rsello": 6682.9009592809725,
+   "union": 748.4206700871991,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -24.432517310789443,
+   "I": 32,
+   "n": 1,
+   "vBase": -63.823946517112354,
+   "Ih": -1.5688177259508669,
+   "anchura": 4.230224273807835,
+   "altura": 18.961599283716854,
+   "pico": -14.529722961815278,
+   "comienzo": -33.49132224553213,
+   "dVdtMax": 8.967856882279685,
+   "lp_parcial": -59.95106875885241
+  },
+  {
+   "s": "TEH1",
+   "gNa": 100,
+   "gKdr": 3,
+   "Rsello": 18981.839765809887,
+   "union": 1174.5917631797336,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -25.871177518250924,
+   "I": 24,
+   "n": 1,
+   "vBase": -63.58269727297256,
+   "Ih": -1.5480816835905915,
+   "anchura": 5.0465122184104985,
+   "altura": 17.473805243331523,
+   "pico": -16.980718546812785,
+   "comienzo": -34.45452379014431,
+   "dVdtMax": 6.847911381277156,
+   "lp_parcial": -110.34363379696785
+  },
+  {
+   "s": "TEH1",
+   "gNa": 110,
+   "gKdr": 3,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 120,
+   "gKdr": 3,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

@@ -1,0 +1,41 @@
+{
+ "_que": "V7-CONTROL: igual que V7 con R 46 MΩ y τ 28 ms (P2-25). Predicción del biólogo: A1 cumple, A2 ≈ 0 Hz.",
+ "valores": {
+  "R_MOhm": 46,
+  "tau_ms": 28,
+  "EL_mV": -62,
+  "theta0_mV": -40,
+  "ka_mV": 5.5,
+  "Vmedia_h_mV": -41,
+  "kh_mV": 5,
+  "tau_acom_ms": 50,
+  "dtheta_mV": 1.2,
+  "tau_rec_ms": 300,
+  "t_ref_ms": 3,
+  "V_reset_mV": -45,
+  "pico_dibujo_mV": 28,
+  "dibujo_ms": 2,
+  "dtSub_ms": 0.025,
+  "ruido_sd_mV": 1.71,
+  "ruido_tau_ms": 20
+ },
+ "origen": {
+  "R_MOhm": "🟢 mediana de las 7 Full de Salman (46 MΩ); CONTROL obligatorio (P2-25)",
+  "tau_ms": "🟢 mediana de Salman (28 ms); CONTROL obligatorio (P2-25)",
+  "EL_mV": "🟡 reposo de 3B y S2A −60/−62 (biologia-v7.md §3); margen −67…−60",
+  "theta0_mV": "🟡 S2A base de la ráfaga −36/−41; 🟢 Salman N5 sin filtro −35 corregido; margen −45…−33",
+  "ka_mV": "🟢 Wang 2013 (ovocito) 5,5; margen 4,3–8,9",
+  "Vmedia_h_mV": "🟢 Wang 2013 −41,4; O'Dowd −40; margen −41…−31",
+  "kh_mV": "🟢 Olson 2008 4,0–7,5; margen 4–9,7",
+  "tau_acom_ms": "⚪ sin dato directo; se CALIBRA solo con la duración de la ráfaga de S2A (0,3–0,5 s 🟡), declarado en PLAN-2 §C; margen 20–150",
+  "dtheta_mV": "⚪ de Salman N5 (+7,4…+11,6 mV en ≈ 9 disparos 🟢); FIJO, no se calibra (P2-25); margen 0,8–1,5",
+  "tau_rec_ms": "🟢 recuperación de la inactivación lenta de Para 0,23 s (81 %), Wang 2013; FIJO (P2-25); margen 200–1000",
+  "t_ref_ms": "🟢 recuperación de la rápida 4,6 ms a −70 (O'Dowd); 🟡 S6E ≥ 100 Hz ⇒ ≤ 5 ms; margen 2–5",
+  "V_reset_mV": "⚪ cerca de la base de S2A (−36/−41) y bajo θ; margen −50…−40",
+  "pico_dibujo_mV": "🟢 Salman 23–31 mV sobre el umbral; 🟡 3C 27,5–30,7; solo DIBUJO para medir R6 (1 ms arriba y bajada hasta V_reset)",
+  "dibujo_ms": "⚪ duración del disparo dibujado ≈ 2 ms (biologia-v7.md §3)",
+  "dtSub_ms": "numérico (como full2.js)",
+  "ruido_sd_mV": "🟡 D6 de la 3C 1,71 mV (figuras/bm3C.md; misma lectura con la que el banco calibra el ruido de todos los modelos); SOLO en el banco aislado (en la red, la red da su ruido)",
+  "ruido_tau_ms": "⚪ 20 ms (τ del ruido OU de la misión 1, calibrado con D6); solo banco aislado"
+ }
+}

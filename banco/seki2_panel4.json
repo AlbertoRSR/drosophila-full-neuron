@@ -1,0 +1,473 @@
+{
+ "figura": "Seki et al. 2010, Fig. 2 paneles 4 (frecuencia frente a potencial de membrana), PDF vectorial pág. 5",
+ "clase": "🟡 leído de figura",
+ "aviso_eje_x": "el eje x es el POTENCIAL DE MEMBRANA (mV, sin corregir), no la corriente; la figura no da la corriente de cada punto",
+ "series": {
+  "lleno": "primeros 200 ms tras el 1.er disparo",
+  "hueco": "200 ms pasados 2 s de estímulo"
+ },
+ "paneles": {
+  "A4": {
+   "clase": "Krasavietz_class1",
+   "escala": {
+    "pt_por_5mV": 12.423002183929192,
+    "pt_por_10Hz": -9.234230093466977,
+    "residuo_x_mV": 0.007546924522387144,
+    "residuo_y_Hz": 0.02545957056355519,
+    "marca_pt": 2.41,
+    "marca_Hz": 3.0430257547816746,
+    "cuantizacion_coordenadas_pt": 0.001
+   },
+   "lleno": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": 0.96,
+     "SE_Hz": 0.63,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": 3.43,
+     "SE_Hz": 1.52,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -40.0,
+     "f_Hz": 6.97,
+     "SE_Hz": 2.4,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 13.54,
+     "SE_Hz": 3.67,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 24.16,
+     "SE_Hz": 3.35,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 34.52,
+     "SE_Hz": 3.1,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 43.82,
+     "SE_Hz": 3.1,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 49.88,
+     "SE_Hz": 2.97,
+     "barra": "visible"
+    }
+   ],
+   "hueco": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": 0.02,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": 0.69,
+     "SE_Hz": 0.7,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -40.0,
+     "f_Hz": 1.9,
+     "SE_Hz": 0.95,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 4.94,
+     "SE_Hz": 2.21,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 8.94,
+     "SE_Hz": 3.16,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 16.77,
+     "SE_Hz": 3.86,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 23.2,
+     "SE_Hz": 2.97,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 26.66,
+     "SE_Hz": 2.78,
+     "barra": "visible"
+    }
+   ],
+   "n": 5
+  },
+  "B4": {
+   "clase": "Krasavietz_class2",
+   "escala": {
+    "pt_por_5mV": 12.273966333838652,
+    "pt_por_10Hz": -8.857088697840716,
+    "residuo_x_mV": 0.007987706005565087,
+    "residuo_y_Hz": 0.02767054457416407,
+    "marca_pt": 2.41,
+    "marca_Hz": 3.1726000448488842,
+    "cuantizacion_coordenadas_pt": 0.001
+   },
+   "lleno": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": 0.11,
+     "SE_Hz": 0.06,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": 0.57,
+     "SE_Hz": 0.52,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -40.0,
+     "f_Hz": 1.09,
+     "SE_Hz": 0.98,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 4.08,
+     "SE_Hz": 2.86,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 7.99,
+     "SE_Hz": 3.77,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 13.32,
+     "SE_Hz": 4.04,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 21.33,
+     "SE_Hz": 4.36,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 29.98,
+     "SE_Hz": 4.49,
+     "barra": "visible"
+    }
+   ],
+   "hueco": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": 0.11,
+     "SE_Hz": 0.06,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": 0.57,
+     "SE_Hz": 0.52,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -39.99,
+     "f_Hz": 1.03,
+     "SE_Hz": 0.98,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 1.03,
+     "SE_Hz": 0.98,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 1.87,
+     "SE_Hz": 1.76,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 3.75,
+     "SE_Hz": 2.93,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 7.8,
+     "SE_Hz": 3.19,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 12.28,
+     "SE_Hz": 3.25,
+     "barra": "visible"
+    }
+   ],
+   "n": 5
+  },
+  "C4": {
+   "clase": "NP1227_class1",
+   "escala": {
+    "pt_por_5mV": 12.304768508628571,
+    "pt_por_10Hz": -9.01987340613116,
+    "residuo_x_mV": 0.028925867134447003,
+    "residuo_y_Hz": 0.021129470969185604,
+    "marca_pt": 2.41,
+    "marca_Hz": 3.1153430580189005,
+    "cuantizacion_coordenadas_pt": 0.001
+   },
+   "lleno": [
+    {
+     "V_mV": -49.99,
+     "f_Hz": 0.82,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -44.98,
+     "f_Hz": 8.23,
+     "SE_Hz": 3.45,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -39.98,
+     "f_Hz": 23.62,
+     "SE_Hz": 5.94,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 32.38,
+     "SE_Hz": 7.09,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.0,
+     "f_Hz": 41.97,
+     "SE_Hz": 5.3,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 53.72,
+     "SE_Hz": 3.58,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 61.39,
+     "SE_Hz": 3.45,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 67.46,
+     "SE_Hz": 3.26,
+     "barra": "visible"
+    }
+   ],
+   "hueco": [
+    {
+     "V_mV": -49.98,
+     "f_Hz": -0.0,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -44.99,
+     "f_Hz": -0.03,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -39.98,
+     "f_Hz": -0.03,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -34.98,
+     "f_Hz": 0.52,
+     "SE_Hz": 0.32,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.0,
+     "f_Hz": 4.27,
+     "SE_Hz": 1.34,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.02,
+     "f_Hz": 9.29,
+     "SE_Hz": 2.17,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 14.75,
+     "SE_Hz": 3.07,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 18.31,
+     "SE_Hz": 2.88,
+     "barra": "visible"
+    }
+   ],
+   "n": 8
+  },
+  "D4": {
+   "clase": "NP2426_class1",
+   "escala": {
+    "pt_por_5mV": 12.369371095986894,
+    "pt_por_10Hz": -8.965005411255431,
+    "residuo_x_mV": 0.007603680028466897,
+    "residuo_y_Hz": 0.02982918792588407,
+    "marca_pt": 2.41,
+    "marca_Hz": 3.1344097087460616,
+    "cuantizacion_coordenadas_pt": 0.001
+   },
+   "lleno": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": -0.0,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": -0.0,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -40.0,
+     "f_Hz": -0.0,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 1.05,
+     "SE_Hz": 0.78,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 4.85,
+     "SE_Hz": 1.83,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -25.0,
+     "f_Hz": 10.48,
+     "SE_Hz": 3.07,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 19.98,
+     "SE_Hz": 5.17,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 31.89,
+     "SE_Hz": 5.89,
+     "barra": "visible"
+    }
+   ],
+   "hueco": [
+    {
+     "V_mV": -50.0,
+     "f_Hz": 0.01,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -45.0,
+     "f_Hz": 0.01,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -39.99,
+     "f_Hz": 0.01,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -34.99,
+     "f_Hz": 0.01,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -30.01,
+     "f_Hz": 0.01,
+     "SE_Hz": 0.0,
+     "barra": "sin barra (SE menor que la marca o nula)"
+    },
+    {
+     "V_mV": -25.01,
+     "f_Hz": 0.14,
+     "SE_Hz": 0.06,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -20.0,
+     "f_Hz": 2.49,
+     "SE_Hz": 1.9,
+     "barra": "visible"
+    },
+    {
+     "V_mV": -15.0,
+     "f_Hz": 7.49,
+     "SE_Hz": 3.14,
+     "barra": "visible"
+    }
+   ],
+   "n": 6
+  }
+ },
+ "n_pie": {
+  "A4": 5,
+  "B4": 5,
+  "C4": 8,
+  "D4": 6
+ },
+ "barras": "ERROR DE LA MEDIA (SE), según el pie: «Data, means ± SE; n = …» (n = neuronas). SE = media longitud de la barra",
+ "solapes": "cuando ■ y □ coinciden (p. ej., 0 Hz o B4 a −50/−45), la barra no se puede atribuir a una sola serie: se da la misma a las dos",
+ "voltaje_de_cada_escalon": "la figura NO da la corriente de cada punto: los puntos están en potenciales nominales de −50 a −15 mV cada 5 mV (el eje x es el potencial de membrana, sin corregir)",
+ "hora_lectura": "2026-11-22 02:14"
+}

@@ -1,0 +1,36 @@
+# Revisión de cierre · TANDA 0 (misión 2)
+
+*Revisor, 26/11/2026 ~22:00. Solo lectura. He abierto los archivos citados (no me fío de los resúmenes). Siglas: X4 = prueba en red (2 s de reposo + olor); S6E = Fig. S6E de Barth-Maron 2023 (tasas de las Full con olor); 3C = Fig. 3C (escalón de corriente); PN = neuronas de proyección; LN = interneuronas locales; ORN = receptores; R = resistencia de entrada; τ = constante de tiempo; F–I = disparos frente a corriente.*
+
+**Veredicto: OK REVISOR tanda 0**, con las correcciones de §2. Nada de la tanda 0 cambia un resultado; lo que corrijo son medidas que todavía no se han usado para decidir.
+
+---
+
+## 1. Lo que está bien
+
+- **Git y manifiesto.** Repositorio con un commit por cambio y mensaje con rol (`git log`: 28 commits de 21:13 a 21:46). `.gitignore` deja fuera resultados, descargas y secretos. El manifiesto guarda commit, «sucio», sha del guion, parámetros y semilla (comprobado en `banco/manifiestos/20261126-214031-f58eab.json`). Las 7 corridas X4 sin manifiesto están declaradas (`banco/registros/m2/referencia-red.md:20`).
+- **`integrar.js` y su igualdad.** La prueba bit a bit contra `x4_ref.js` está apuntada con su predicción (`pizarra/n-20261126-2140-tecnico-integrar.json`). El único cambio posterior (commit 300f428) solo añade 3 funciones exportadas (`integrar.js:234`), sin tocar el cálculo, y el control `t1_red.js` sin opciones vuelve a dar 45,3 / 278 Hz (`informes/ingenieria-tanda1.md:3`). No hace falta repetir la igualdad.
+- **Referencia en red.** Predicción escrita antes; olor de 2 s comprobado idéntico al de 1 s en su primer segundo; 7 de 12 corridas (`referencia-red.md:9-13, 85`).
+- **Salman abierto el mismo día** con herramientas de usuario, y **comprobado por dos personas con dos detectores** (investigador y lector; la discrepancia de N8 se explicó y se resolvió con un criterio declarado, P2-11). Detectan solos el mantenimiento de −60 pA que el artículo niega, la hoja con protocolos mezclados (R inflada ×1,4 y ×2 en N4 y N8) y el filtro de 1 kHz. Es exactamente lo que pedía RE-04 §3.3 / RE-06 §3.7.
+- **S6E bien leída** (`figuras/bmS6E_tolerancias.md`): error de lectura por píxel, error de tiempo dominante en la bajada, y el hallazgo de que las cifras de la misión (≈ 10, ≈ 4, 0–1) solo cuadran contando desde el arranque de la respuesta (`:40-47`).
+- **3 s frente a 6 s** (`figuras/bm3C.md` §7): se dice «juicio ⚪ 60/40, no se puede demostrar con la figura» y V4 corre las dos. Correcto según MISION §3.6.
+- **Juguetes (P2-8).** El matemático encontró un sesgo real (3/5 de «aplicables» ganaba a 3/6, el mismo error de L-30), lo arregló y repitió la prueba: perfecto > 1 > 40 en las 3 familias, con 6 s y con 3 s (`informes/matematicas-puntuacion.md:22-79`). Sin suelos ni pesos. Declara los límites (R5 blando, z con la dispersión propia, `:93-97`).
+
+## 2. Lo que hay que corregir (archivo:línea → qué hacer)
+
+1. **`banco/f3/puntuacion_red.js:60-65` y `informes/matematicas-tolerancias.md:10-12` — «compatible (más semillas)» cuenta como CUMPLE.** Con pocas semillas el error de muestreo del modelo crece y la banda se ensancha: con 8 célula×semilla, una media de reposo de ≈ 1,6 Hz ya «cumple» A1. Premia correr menos semillas (L-03: una regla que ablanda una diana favorece a quien la falla). **Qué hacer:** «compatible» = PENDIENTE, nunca cumple; el banco añade semillas hasta que el juicio sea seguro (o declara «sin decidir»). La tolerancia del dato ya está en la banda; el error de muestreo del modelo no se suma a favor. P2-15 ya fija 16 semillas entre finalistas: bien. Para cribar con 3 vale «compatible», pero en `TABLA.md` y en cualquier decisión entre candidatos se escribe «compatible (sin decidir)», nunca ✔.
+2. ~~`PNuni_19: [[0, 0]]`~~ **Resuelto** mientras revisaba (commit 8f10083, `puntuacion_red.js:90`): cota ≤ 0,11 de las PN uni (0/27, regla del 3), con su derivación en `informes/matematicas-tolerancias.md:44`. Bien.
+3. **`banco/f3/puntuacion_red.js:87` — `LN_reposo: [1.8, 7.4]`** es media ± DE de Nagel 2015 aplicada a una MEDIA del modelo. Escribid si es DE o error típico y por qué se usa la DE (variación entre preparaciones). Decide si la Full callada (7,0–7,8 Hz) pasa o no.
+4. **Medidas sin dato (1 ORN y 6, tasas con olor): ahora «solo informan»** (`puntuacion_red.js:84-85, 91-92`; `matematicas-tolerancias.md:45`). Es una decisión del matemático que P2-13 no recoge, y deja A4 ciego a la respuesta con olor de PN y LN, que la misión nombra («PN, LN, ORN … iguales o mejor que con la red actual»). Ver la revisión de la tanda 1, §2.3: tiene que quedar escrita en P2-13, y cualquier cambio de esas medidas por encima del ruido va a la tabla de la entrega como «cambia (sin dato)».
+5. **`banco/f3/puntuacion_red.js:6` y `:18` — las lLN2F_a quedan fuera de todo.** Con `FULL_TIPOS=b` son «LN normales» (P2-12), pero no cuentan ni como Full ni en «LN sin Full» (medida 5). Disparan a 35–43 Hz en reposo (`informes/ingenieria-tanda1.md`, columna lLN2F_a de las filas calladaB, usoR*b), frente a 4,6 ± 2,8 de las LN reales. **Qué hacer:** con `FULL_TIPOS=b`, meterlas en la medida 5 o darlas como medida A4 aparte.
+6. ~~Cita a `matematicas-tolerancias.md` inexistente~~ **Resuelto** (commit 95ba0c5).
+7. **A3: falta vigilar la latencia** (`puntuacion_red.js:13-14`). Medir desde el arranque propio es correcto (§3.2 de la tanda 1), pero un modelo que arranca 0,4 s tarde pasaría A3. **Qué hacer:** dar `arranque_ms` en la tabla y marcarlo si es mayor que el de S6E (93 ms, que además incluye el tubo del olor).
+8. **`banco/presupuesto.md:7`** solo tiene la referencia. Faltan las 27 de la tanda 1, las 2 de la igualdad de `integrar.js` y las 3 de la batería A4. Apuntarlas.
+9. **`banco/registros/m2/TABLA.md:5-8`** sigue con los criterios anteriores a P2-11 (A2 84–100; A3 desde la barra y cociente ≤ 0,05) y con la fase 1 «R6 —» y «puesto 12 de 53», que con la puntuación arreglada es 3/6 y puesto 15 (o 29–31 con las corrientes separadas; `matematicas-puntuacion.md:82-83`). Repuntuar las dos filas con `puntuacion_red.js` cuando esté y con la `puntuacion_directa.js` arreglada.
+10. **Manifiestos de la tanda 1 sin commit** (`git status`: 26 archivos `banco/manifiestos/20261126-21*.json` e `indice.jsonl`). Como los resultados no van a git, el manifiesto es lo único que permite repetirlos (L-39). Commit ya.
+11. **`CATALOGO.md:111-113, 122, 178-184`** se quedó en P2-5: «lista A4 aún no existe», huecos 1–5 sin cerrar. Ya están resueltos por P2-6, P2-7, P2-8, `red-validacion-actual.md` y `presupuesto.md`. Faltan disparadores para S6E (`bmS6E_tolerancias.md`), Salman (`lecturas/salman-7full.md`, `banco/salman_7full.json`), `integrar.js`, `puntuacion_red.js` y los informes de la tanda 1. Encargo para el bibliotecario.
+12. **P2-10 (C con las 7 de la hoja): bien.** Es lo que dice MISION §1.1 C, y las 16 como sensibilidad está bien razonado. Lo activo es de n = 2 (`lecturas/salman-7full.md:26-28`). El matemático ya lo ha tratado mientras revisaba: banda [mín − ancho, máx + ancho] ± 1,4 mV, filtro Bessel de 1 kHz al modelo y 33 % de falsos «fuera» declarado (`informes/matematicas-tolerancias.md:89-100`). Lo acepto. Que un «fuera» de C por poco se dé con su margen, como él mismo dice.
+
+## 3. Lo que bloquea
+
+Nada en la tanda 0.

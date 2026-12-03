@@ -1,0 +1,14 @@
+# Malla H13 (reglas 20261122-062439, -062642 v2, -064501 v3 cadena; montaje de motor/ronda7/h13_previa_v2.js). Motor 1dbde731. Una línea: nombre ADAPT_JSON OPCIONES_JSON
+# F de V1 (motor) con FP 0,205; C absoluta (ka 5,5) con la curva s y su entrada, recuperación la del motor (230 ms 80 % / 5,1 s); huella −1; segmento C 2,44 pF g 19,6 nS en serie; NaP m∞ Lin 2012 −48,8/3,7, ENa +47.
+H13_g0.225_W_te3580 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.225,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.225_W_te2330 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.225,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.225_D_te3580 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.225,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.225_D_te2330 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.225,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.45_W_te3580 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.45,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.45_W_te2330 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.45,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.45_D_te3580 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.45,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.45_D_te2330 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.45,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.9_W_te3580 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.9,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.9_W_te2330 {"C":{"vHalf":-44.5,"k":5.6,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.9,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.9_D_te3580 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[3580]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.9,"Vhalf":-48.8,"k":3.7,"ENa":47}}
+H13_g0.9_D_te2330 {"C":{"vHalf":-70,"k":10.5,"tauEntrada":[2330]}} {"segmento":{"C":[2.44],"g":[19.6],"tau":"neurona","enSerie":true,"referencia":"cercana"},"NaP":{"g_nS":0.9,"Vhalf":-48.8,"k":3.7,"ENa":47}}

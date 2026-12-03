@@ -1,0 +1,207 @@
+{
+ "fecha": "2026-11-23T01:19:12.335Z",
+ "shas": {
+  "full2": "4ae1e9483c3419c38a3bae5b6ec5a26a9c6bfd9d71bc5cfe6ab9f8f075bbfac8",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": null,
+  "motor": "motor3",
+  "full3": "bff9ad39e6d89446b5037d0a84430b90a52f76ff8f152cd8ecfb8c130a5f5635",
+  "arbol": "a178391a5adf0e0e97b0e6199218601a75eea2bd2c02bfa2aa0400ba84b22f98",
+  "parametros_full3": "247dcf3f55fb595b2650fcbc55f0ee5792ad2c8b3367602efb93ba8382884644",
+  "m3_variantes": null
+ },
+ "combo": {
+  "h": "Ping",
+  "ka": 3.5,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "TEH1",
+   "gNa": 38,
+   "gKdr": 0.1,
+   "Rsello": 2068.876756116522,
+   "union": 300.74560601517254,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80061551992237,
+   "Ih": -1.4876827361377132,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "TEH1",
+   "gNa": 40,
+   "gKdr": 0.1,
+   "Rsello": 2110.4176854374064,
+   "union": 306.3710618478902,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80068143722843,
+   "Ih": -1.4957147668876523,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "TEH1",
+   "gNa": 42,
+   "gKdr": 0.1,
+   "Rsello": 2154.2641100166443,
+   "union": 312.2597728611768,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80075358221499,
+   "Ih": -1.5036264232297,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "TEH1",
+   "gNa": 44,
+   "gKdr": 0.1,
+   "Rsello": 2200.626140530231,
+   "union": 318.4321201068076,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.80083274504118,
+   "Ih": -1.5114108943911357,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "TEH1",
+   "gNa": 46,
+   "gKdr": 0.1,
+   "Rsello": 2249.7409246663938,
+   "union": 324.91072532900563,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": null,
+   "I": null,
+   "n": 0,
+   "vBase": -63.800919787587915,
+   "Ih": -1.5190608369583274,
+   "lp_parcial": -2000000
+  },
+  {
+   "s": "TEH1",
+   "gNa": 48,
+   "gKdr": 0.1,
+   "Rsello": 2301.8771903395054,
+   "union": 331.720772458817,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -15.843177462796321,
+   "I": 112,
+   "n": 1,
+   "vBase": -63.80101581306622,
+   "Ih": -1.5265683216329577,
+   "anchura": 3.113433915335918,
+   "altura": 5.061634558417197,
+   "pico": -15.788969781786626,
+   "comienzo": -20.850604340203823,
+   "dVdtMax": 3.443232306074704,
+   "lp_parcial": -25.35665582261801
+  },
+  {
+   "s": "TEH1",
+   "gNa": 50,
+   "gKdr": 0.1,
+   "Rsello": 2357.340741182862,
+   "union": 338.8903864408009,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -17.30350050149793,
+   "I": 96,
+   "n": 1,
+   "vBase": -63.80112217236577,
+   "Ih": -1.533924774669371,
+   "anchura": null,
+   "altura": 7.765305031767536,
+   "pico": -17.3305331140295,
+   "comienzo": -25.095838145797035,
+   "dVdtMax": 2.929785047195588,
+   "lp_parcial": -1000011.2020219035
+  },
+  {
+   "s": "TEH1",
+   "gNa": 52,
+   "gKdr": 0.1,
+   "Rsello": 2416.48114623698,
+   "union": 346.45108172791373,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -18.868495501771655,
+   "I": 80,
+   "n": 1,
+   "vBase": -63.801240124078554,
+   "Ih": -1.5411209108748734,
+   "anchura": null,
+   "altura": 7.96594753535431,
+   "pico": -19.22583203861531,
+   "comienzo": -27.19177957396962,
+   "dVdtMax": 2.260340859317913,
+   "lp_parcial": -1000009.4051737341
+  },
+  {
+   "s": "TEH1",
+   "gNa": 54,
+   "gKdr": 0.1,
+   "Rsello": 2479.6999364174485,
+   "union": 354.4382958181677,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -19.712505139196317,
+   "I": 72,
+   "n": 1,
+   "vBase": -63.80137159031961,
+   "Ih": -1.5481466589166253,
+   "anchura": null,
+   "altura": 8.656837359854045,
+   "pico": -19.777524771534004,
+   "comienzo": -28.43436213138805,
+   "dVdtMax": 2.148315204734537,
+   "lp_parcial": -1000008.5012814882
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

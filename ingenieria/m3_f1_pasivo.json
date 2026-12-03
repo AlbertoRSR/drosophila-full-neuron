@@ -1,0 +1,563 @@
+{
+ "guion": "ingenieria/m3_f1_pasivo.py",
+ "C_total_pF": 497.7,
+ "C_prox_pF": 9.4,
+ "C_zona_pF": 10.0,
+ "variantes": {
+  "U": {
+   "tau_ms_parametros": [
+    1.595
+   ],
+   "Rm_kOhmcm2_con_Cm1": [
+    1.595
+   ],
+   "medidas": {
+    "R": 67.09,
+    "tau_lenta": 1.69,
+    "tau_rapida": 0.617,
+    "frac_rapida": 0.922,
+    "dAIC": 4769.9,
+    "tau_1exp": 0.712,
+    "tau0_modelo": 1.595,
+    "misma_senal": true
+   },
+   "z": {
+    "R": -0.0,
+    "tau_lenta": -3.96,
+    "frac_rapida": 6.06,
+    "tau_rapida_log": -4.01
+   },
+   "transferencia_MOhm": {
+    "R_soma": 67.1,
+    "soma_a_lejos": 5.0,
+    "ramas_a_lejos": 3.1,
+    "ramas_a_soma": 1.8
+   },
+   "subida3C_fraccion_K05": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "subida3C_fraccion_K1": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "T": {
+   "tau_ms_parametros": [
+    0.451,
+    1999.939
+   ],
+   "Rm_kOhmcm2_con_Cm1": [
+    0.451,
+    1999.939
+   ],
+   "medidas": {
+    "R": 107.047,
+    "tau_lenta": 25.251,
+    "tau_rapida": 0.832,
+    "frac_rapida": 0.784,
+    "dAIC": 8077.1,
+    "tau_1exp": 16.191,
+    "tau0_modelo": 210.694,
+    "misma_senal": true
+   },
+   "z": {
+    "R": 3.18,
+    "tau_lenta": -2.02,
+    "frac_rapida": 2.22,
+    "tau_rapida_log": -3.2
+   },
+   "transferencia_MOhm": {
+    "R_soma": 107.0,
+    "soma_a_lejos": 21.1,
+    "ramas_a_lejos": 50.7,
+    "ramas_a_soma": 32.9
+   },
+   "subida3C_fraccion_K05": [
+    0.852,
+    0.903,
+    0.958
+   ],
+   "subida3C_fraccion_K1": [
+    0.92,
+    0.958,
+    0.988
+   ]
+  },
+  "S": {
+   "tau_ms_parametros": [
+    0.794,
+    383.246
+   ],
+   "Rm_kOhmcm2_con_Cm1": [
+    0.794,
+    383.246
+   ],
+   "medidas": {
+    "R": 79.56,
+    "tau_lenta": 48.865,
+    "tau_rapida": 0.75,
+    "frac_rapida": 0.734,
+    "dAIC": 4241.9,
+    "tau_1exp": 41.286,
+    "tau0_modelo": 176.713,
+    "misma_senal": true
+   },
+   "z": {
+    "R": 0.99,
+    "tau_lenta": -0.07,
+    "frac_rapida": 0.83,
+    "tau_rapida_log": -3.48
+   },
+   "transferencia_MOhm": {
+    "R_soma": 79.6,
+    "soma_a_lejos": 61.5,
+    "ramas_a_lejos": 174.6,
+    "ramas_a_soma": 55.6
+   },
+   "subida3C_fraccion_K05": [
+    0.756,
+    0.81,
+    0.884
+   ],
+   "subida3C_fraccion_K1": [
+    0.83,
+    0.884,
+    0.943
+   ]
+  },
+  "v2": {
+   "tau_ms_parametros": [
+    26.505
+   ],
+   "Rm_kOhmcm2_con_Cm1": [
+    26.505
+   ],
+   "medidas": {
+    "R": 192.869,
+    "tau_lenta": 22.433,
+    "tau_rapida": 1.097,
+    "frac_rapida": 0.551,
+    "dAIC": 10555.9,
+    "tau_1exp": 18.627,
+    "tau0_modelo": 26.505,
+    "misma_senal": true
+   },
+   "z": {
+    "R": 10.02,
+    "tau_lenta": -2.25,
+    "frac_rapida": -4.25,
+    "tau_rapida_log": -2.45
+   },
+   "transferencia_MOhm": {
+    "R_soma": 192.9,
+    "soma_a_lejos": 72.3,
+    "ramas_a_lejos": 53.0,
+    "ramas_a_soma": 50.4
+   },
+   "subida3C_fraccion_K05": [
+    0.744,
+    0.837,
+    0.943
+   ],
+   "subida3C_fraccion_K1": [
+    0.869,
+    0.943,
+    0.992
+   ]
+  }
+ },
+ "reparto": {
+  "U": {
+   "celulas": {
+    "N4": {
+     "R_real": 44.5,
+     "tau_lenta_real": 20.32,
+     "cociente_real_383_498": [
+      0.84,
+      1.09
+     ],
+     "param_ms": 0.708,
+     "tau_lenta_modelo": 6.231,
+     "cociente_modelo_383_498": [
+      2.74,
+      3.56
+     ]
+    },
+    "N5": {
+     "R_real": 116.3,
+     "tau_lenta_real": 60.928,
+     "cociente_real_383_498": [
+      0.73,
+      0.95
+     ],
+     "param_ms": 7.231,
+     "tau_lenta_modelo": 6.466,
+     "cociente_modelo_383_498": [
+      6.89,
+      8.96
+     ]
+    },
+    "N6": {
+     "R_real": 106.9,
+     "tau_lenta_real": 23.014,
+     "cociente_real_383_498": [
+      1.78,
+      2.31
+     ],
+     "param_ms": 5.641,
+     "tau_lenta_modelo": 5.086,
+     "cociente_modelo_383_498": [
+      8.05,
+      10.47
+     ]
+    },
+    "N7": {
+     "R_real": 46.3,
+     "tau_lenta_real": 59.125,
+     "cociente_real_383_498": [
+      0.3,
+      0.39
+     ],
+     "param_ms": 0.756,
+     "tau_lenta_modelo": 3.736,
+     "cociente_modelo_383_498": [
+      4.74,
+      6.17
+     ]
+    },
+    "N8": {
+     "R_real": 76.5,
+     "tau_lenta_real": 29.004,
+     "cociente_real_383_498": [
+      1.01,
+      1.31
+     ],
+     "param_ms": 2.193,
+     "tau_lenta_modelo": 2.096,
+     "cociente_modelo_383_498": [
+      13.98,
+      18.17
+     ]
+    },
+    "N9": {
+     "R_real": 34.2,
+     "tau_lenta_real": 112.394,
+     "cociente_real_383_498": [
+      0.12,
+      0.15
+     ],
+     "param_ms": 0.461,
+     "tau_lenta_modelo": 0.431,
+     "cociente_modelo_383_498": [
+      30.39,
+      39.51
+     ]
+    },
+    "n10": {
+     "R_real": 44.9,
+     "tau_lenta_real": 43.435,
+     "cociente_real_383_498": [
+      0.4,
+      0.51
+     ],
+     "param_ms": 0.718,
+     "tau_lenta_modelo": 5.419,
+     "cociente_modelo_383_498": [
+      3.17,
+      4.13
+     ]
+    }
+   },
+   "signo_correcto": {
+    "N6": true,
+    "N8": true,
+    "N7": false,
+    "n10": false
+   },
+   "cumple": false
+  },
+  "T": {
+   "celulas": {
+    "N4": {
+     "R_real": 44.5,
+     "tau_lenta_real": 20.32,
+     "cociente_real_383_498": [
+      0.84,
+      1.09
+     ],
+     "param_ms": 0.085,
+     "tau_lenta_modelo": 14.23,
+     "cociente_modelo_383_498": [
+      1.2,
+      1.56
+     ]
+    },
+    "N5": {
+     "R_real": 116.3,
+     "tau_lenta_real": 60.928,
+     "cociente_real_383_498": [
+      0.73,
+      0.95
+     ],
+     "param_ms": 0.519,
+     "tau_lenta_modelo": 27.473,
+     "cociente_modelo_383_498": [
+      1.62,
+      2.11
+     ]
+    },
+    "N6": {
+     "R_real": 106.9,
+     "tau_lenta_real": 23.014,
+     "cociente_real_383_498": [
+      1.78,
+      2.31
+     ],
+     "param_ms": 0.45,
+     "tau_lenta_modelo": 25.218,
+     "cociente_modelo_383_498": [
+      1.62,
+      2.11
+     ]
+    },
+    "N7": {
+     "R_real": 46.3,
+     "tau_lenta_real": 59.125,
+     "cociente_real_383_498": [
+      0.3,
+      0.39
+     ],
+     "param_ms": 0.092,
+     "tau_lenta_modelo": 14.331,
+     "cociente_modelo_383_498": [
+      1.24,
+      1.61
+     ]
+    },
+    "N8": {
+     "R_real": 76.5,
+     "tau_lenta_real": 29.004,
+     "cociente_real_383_498": [
+      1.01,
+      1.31
+     ],
+     "param_ms": 0.249,
+     "tau_lenta_modelo": 18.774,
+     "cociente_modelo_383_498": [
+      1.56,
+      2.03
+     ]
+    },
+    "N9": {
+     "R_real": 34.2,
+     "tau_lenta_real": 112.394,
+     "cociente_real_383_498": [
+      0.12,
+      0.15
+     ],
+     "param_ms": 0.048,
+     "tau_lenta_modelo": 15.368,
+     "cociente_modelo_383_498": [
+      0.85,
+      1.11
+     ]
+    },
+    "n10": {
+     "R_real": 44.9,
+     "tau_lenta_real": 43.435,
+     "cociente_real_383_498": [
+      0.4,
+      0.51
+     ],
+     "param_ms": 0.087,
+     "tau_lenta_modelo": 14.248,
+     "cociente_modelo_383_498": [
+      1.21,
+      1.57
+     ]
+    }
+   },
+   "signo_correcto": {
+    "N6": true,
+    "N8": true,
+    "N7": false,
+    "n10": false
+   },
+   "cumple": false
+  },
+  "S": {
+   "celulas": {
+    "N4": {
+     "R_real": 44.5,
+     "tau_lenta_real": 20.32,
+     "cociente_real_383_498": [
+      0.84,
+      1.09
+     ],
+     "param_ms": 0.425,
+     "tau_lenta_modelo": 37.94,
+     "cociente_modelo_383_498": [
+      0.45,
+      0.58
+     ]
+    },
+    "N5": {
+     "R_real": 116.3,
+     "tau_lenta_real": 60.928,
+     "cociente_real_383_498": [
+      0.73,
+      0.95
+     ],
+     "param_ms": 1.211,
+     "tau_lenta_modelo": 59.959,
+     "cociente_modelo_383_498": [
+      0.74,
+      0.97
+     ]
+    },
+    "N6": {
+     "R_real": 106.9,
+     "tau_lenta_real": 23.014,
+     "cociente_real_383_498": [
+      1.78,
+      2.31
+     ],
+     "param_ms": 1.101,
+     "tau_lenta_modelo": 57.138,
+     "cociente_modelo_383_498": [
+      0.72,
+      0.93
+     ]
+    },
+    "N7": {
+     "R_real": 46.3,
+     "tau_lenta_real": 59.125,
+     "cociente_real_383_498": [
+      0.3,
+      0.39
+     ],
+     "param_ms": 0.443,
+     "tau_lenta_modelo": 38.488,
+     "cociente_modelo_383_498": [
+      0.46,
+      0.6
+     ]
+    },
+    "N8": {
+     "R_real": 76.5,
+     "tau_lenta_real": 29.004,
+     "cociente_real_383_498": [
+      1.01,
+      1.31
+     ],
+     "param_ms": 0.761,
+     "tau_lenta_modelo": 47.925,
+     "cociente_modelo_383_498": [
+      0.61,
+      0.79
+     ]
+    },
+    "N9": {
+     "R_real": 34.2,
+     "tau_lenta_real": 112.394,
+     "cociente_real_383_498": [
+      0.12,
+      0.15
+     ],
+     "param_ms": 0.321,
+     "tau_lenta_modelo": 34.573,
+     "cociente_modelo_383_498": [
+      0.38,
+      0.49
+     ]
+    },
+    "n10": {
+     "R_real": 44.9,
+     "tau_lenta_real": 43.435,
+     "cociente_real_383_498": [
+      0.4,
+      0.51
+     ],
+     "param_ms": 0.429,
+     "tau_lenta_modelo": 38.056,
+     "cociente_modelo_383_498": [
+      0.45,
+      0.59
+     ]
+    }
+   },
+   "signo_correcto": {
+    "N6": false,
+    "N8": false,
+    "N7": true,
+    "n10": true
+   },
+   "cumple": false
+  }
+ },
+ "sensibilidad": {
+  "U": {
+   "Cm077": {
+    "R": 74.795,
+    "tau_lenta": 1.686,
+    "tau_rapida": 0.537,
+    "frac_rapida": 0.918
+   },
+   "Ri103": {
+    "R": 50.822,
+    "tau_lenta": 1.672,
+    "tau_rapida": 0.478,
+    "frac_rapida": 0.913
+   },
+   "Ri266": {
+    "R": 86.496,
+    "tau_lenta": 1.643,
+    "tau_rapida": 0.77,
+    "frac_rapida": 0.918
+   }
+  },
+  "T": {
+   "Cm077": {
+    "R": 125.211,
+    "tau_lenta": 23.284,
+    "tau_rapida": 0.751,
+    "frac_rapida": 0.738
+   },
+   "Ri103": {
+    "R": 89.206,
+    "tau_lenta": 22.173,
+    "tau_rapida": 0.707,
+    "frac_rapida": 0.699
+   },
+   "Ri266": {
+    "R": 131.733,
+    "tau_lenta": 30.728,
+    "tau_rapida": 1.043,
+    "frac_rapida": 0.86
+   }
+  },
+  "S": {
+   "Cm077": {
+    "R": 102.479,
+    "tau_lenta": 47.823,
+    "tau_rapida": 0.882,
+    "frac_rapida": 0.653
+   },
+   "Ri103": {
+    "R": 78.47,
+    "tau_lenta": 48.658,
+    "tau_rapida": 1.531,
+    "frac_rapida": 0.529
+   },
+   "Ri266": {
+    "R": 81.056,
+    "tau_lenta": 52.762,
+    "tau_rapida": 0.701,
+    "frac_rapida": 0.834
+   }
+  }
+ }
+}

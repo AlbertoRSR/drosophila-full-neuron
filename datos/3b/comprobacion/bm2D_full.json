@@ -1,0 +1,177 @@
+{
+ "SELLADO": "Datos de comprobación (bloque A, A2-grad). Los modeladores no leen esto hasta la Fase 3 (M3B-02).",
+ "fuente": "Barth-Maron et al. 2023, Curr Biol 33:5109, Fig. 2D fila LN2F_b, PDF pág. 4 (vector)",
+ "guion": "datos/3b/guiones/leer_2D.py",
+ "marca": "🟡",
+ "leyenda_n_celulas": {
+  "1e-6": 6,
+  "1e-4": 14,
+  "1e-2": 17
+ },
+ "nota_n": "En el dibujo hay 13 líneas grises: 6 con los tres puntos y 7 solo con 1e-4 y 1e-2. Las células con un solo punto no dibujan línea; la diferencia con la leyenda (6/14/17) no se puede recuperar de la figura.",
+ "calibracion": {
+  "marcas_pt_mV": [
+   [
+    276.437,
+    0.0
+   ],
+   [
+    264.204,
+    4.0
+   ],
+   [
+    252.21,
+    8.0
+   ],
+   [
+    240.216,
+    12.0
+   ],
+   [
+    228.222,
+    16.0
+   ],
+   [
+    216.229,
+    20.0
+   ]
+  ],
+  "mV_por_pt": -0.33255,
+  "residuo_mV": [
+   0.038,
+   -0.03,
+   -0.019,
+   -0.008,
+   0.004,
+   0.015
+  ]
+ },
+ "sigma_lectura_mV": 0.084,
+ "unidades": "mV de cambio de voltaje (Δvoltage) respecto al reposo, tal como la figura",
+ "media_dibujada_negra": {
+  "dibujo": 441,
+  "color": "negro",
+  "1e-6": 6.78,
+  "1e-4": 10.64,
+  "1e-2": 14.01
+ },
+ "celulas": [
+  {
+   "dibujo": 440,
+   "color": "gris",
+   "1e-6": 4.68,
+   "1e-4": 7.09,
+   "1e-2": 8.73
+  },
+  {
+   "dibujo": 439,
+   "color": "gris",
+   "1e-6": 7.41,
+   "1e-4": 11.04,
+   "1e-2": 14.6
+  },
+  {
+   "dibujo": 435,
+   "color": "gris",
+   "1e-6": 6.26,
+   "1e-4": 11.24,
+   "1e-2": 14.67
+  },
+  {
+   "dibujo": 438,
+   "color": "gris",
+   "1e-6": 3.92,
+   "1e-4": 10.28,
+   "1e-2": 14.76
+  },
+  {
+   "dibujo": 437,
+   "color": "gris",
+   "1e-6": 10.4,
+   "1e-4": 13.48,
+   "1e-2": 16.58
+  },
+  {
+   "dibujo": 436,
+   "color": "gris",
+   "1e-6": 8.03,
+   "1e-4": 14.12,
+   "1e-2": 18.14
+  },
+  {
+   "dibujo": 428,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 8.1,
+   "1e-2": 11.08
+  },
+  {
+   "dibujo": 434,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 10.55,
+   "1e-2": 12.54
+  },
+  {
+   "dibujo": 432,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 10.14,
+   "1e-2": 13.38
+  },
+  {
+   "dibujo": 431,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 11.04,
+   "1e-2": 15.03
+  },
+  {
+   "dibujo": 433,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 11.52,
+   "1e-2": 15.96
+  },
+  {
+   "dibujo": 430,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 12.73,
+   "1e-2": 16.25
+  },
+  {
+   "dibujo": 429,
+   "color": "gris",
+   "1e-6": null,
+   "1e-4": 13.72,
+   "1e-2": 16.89
+  }
+ ],
+ "resumen_por_concentracion": {
+  "1e-6": {
+   "n_lineas": 6,
+   "media": 6.78,
+   "DE": 2.36,
+   "mediana": 6.83,
+   "min": 3.92,
+   "max": 10.4
+  },
+  "1e-4": {
+   "n_lineas": 13,
+   "media": 11.16,
+   "DE": 2.07,
+   "mediana": 11.04,
+   "min": 7.09,
+   "max": 14.12
+  },
+  "1e-2": {
+   "n_lineas": 13,
+   "media": 14.51,
+   "DE": 2.57,
+   "mediana": 14.76,
+   "min": 8.73,
+   "max": 18.14
+  }
+ }
+}

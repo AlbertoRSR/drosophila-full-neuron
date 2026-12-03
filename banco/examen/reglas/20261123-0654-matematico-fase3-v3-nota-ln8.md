@@ -1,0 +1,1 @@
+- **Decisión del director (PLAN §14.35):** se MANTIENE el «+ ln 8 = 2,08» de la adenda 8 en los modelos de la ronda 3c, que el revisor había aprobado como honrado. El punto 1 de la adenda 8b (retirar el ln 8) queda anulado. El resto de la 8b sigue en vigor: ln 31, k_a/τ de B1-m3, filtro de reposo, entrega del §14.33 y 44 corridas.

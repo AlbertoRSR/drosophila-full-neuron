@@ -1,0 +1,3 @@
+# Regla: ¿artefacto de resistencia de acceso (I·Ra) en la Fig. 3C? Escrita antes de medir.
+Qué: en el trazo vectorial de la 3C (vértices del contorno, no la tinta rasterizada), el cambio de voltaje en los primeros ≤ 3 ms tras el salto de SUBIDA y tras el de BAJADA del escalón, comparado con la subida/bajada exponencial siguiente (τ ≈ 66 ms).
+Decisión: si hay un salto instantáneo ≥ 1 mV en los DOS bordes, de tamaño parecido (±50 %) y signo opuesto → hay artefacto I·Ra de ese tamaño: se corrige ΔV (y D3) restando el salto y se rehacen sello y R. Si < 1 mV o no simétrico → no hay artefacto detectable; se dice el límite de detección (la pluma).

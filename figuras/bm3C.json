@@ -1,0 +1,239 @@
+{
+ "figura": "Barth-Maron et al. 2023 (Cell Reports), Fig. 3C, trazo «Full»; escalón de corriente (50 pA según el equipo)",
+ "clase": "🟡 leído de figura",
+ "origen_tiempos": "t = 0 en el salto del VOLTAJE al empezar el escalón (la línea de corriente dibujada empieza 24 ms antes)",
+ "metodos": {
+  "principal": "vector del PDF (bm3C_leer.py + bm3C_analisis.py), rasterizado a 100 px/pt",
+  "segundo": "JPEG del editor gr3_lrg.jpg (bm3C_jpeg_leer.py), otra maquetación, centroides de gris",
+  "limite": "los dos salen del mismo dibujo del artículo: confirman la lectura, no una posible errata del rótulo de la barra"
+ },
+ "calibracion": {
+  "voltaje_mV_por_pt": 1.74893,
+  "residuo_marcas_pt_max": 0.0006,
+  "error_escala_voltaje": "< 0,01 %",
+  "tiempo_s_por_pt": 0.13895,
+  "barra_1s": "de centro a centro de las patitas: 7,197 pt (PDF), 49,96 px (JPEG)",
+  "error_escala_tiempo": "± 1,2 % (Fig. 3B: barra del olor 1,975 s en el PDF y 1,977 s en el JPEG frente a 2 s del pie)",
+  "resolucion_vector": {
+   "columna_ms": 1.39,
+   "pixel_mV": 0.017
+  },
+  "resolucion_jpeg": {
+   "columna_ms": 20.0,
+   "pixel_mV": 0.252
+  },
+  "pluma": {
+   "grosor_pt": 0.413,
+   "mV": 0.72,
+   "ms": 57.4,
+   "nota": "uniones redondas: la tinta es la traza engordada con una elipse de semiejes 28,7 ms × 0,36 mV; detalles < 57 ms se pierden"
+  }
+ },
+ "escalon": {
+  "duracion_s": 6.0,
+  "vector_s": 6.005,
+  "jpeg_s": 6.002,
+  "error_s": 0.07,
+  "linea_corriente_s": {
+   "vector": 5.992,
+   "jpeg": 5.993
+  },
+  "nota": "El pie dice 3 s; la figura, con su barra (comprobada con la 3B), dice 6,0 s. Con el exterior de la barra saldría 5,67 s (es lo que daba el .npy antiguo)."
+ },
+ "disparos": [
+  {
+   "n": 1,
+   "t_vector_pico_s": 0.166,
+   "t_vector_banda_s": 0.1688,
+   "t_jpeg_s": 0.1688,
+   "t_s": 0.169,
+   "V_pico_mV": 2.9,
+   "base_previa_mV": -25.6,
+   "altura_mV": 28.5,
+   "ancho_tinta_ms": 63.9
+  },
+  {
+   "n": 2,
+   "t_vector_pico_s": 0.5871,
+   "t_vector_banda_s": 0.594,
+   "t_jpeg_s": 0.5949,
+   "t_s": 0.594,
+   "V_pico_mV": 5.2,
+   "base_previa_mV": -24.1,
+   "altura_mV": 29.3,
+   "ancho_tinta_ms": 63.9
+  },
+  {
+   "n": 3,
+   "t_vector_pico_s": 0.8622,
+   "t_vector_banda_s": 0.8705,
+   "t_jpeg_s": 0.8694,
+   "t_s": 0.87,
+   "V_pico_mV": 4.7,
+   "base_previa_mV": -22.8,
+   "altura_mV": 27.5,
+   "ancho_tinta_ms": 63.9
+  },
+  {
+   "n": 4,
+   "t_vector_pico_s": 0.9997,
+   "t_vector_banda_s": 1.0053,
+   "t_jpeg_s": 1.0036,
+   "t_s": 1.004,
+   "V_pico_mV": 6.4,
+   "base_previa_mV": -22.3,
+   "altura_mV": 28.7,
+   "ancho_tinta_ms": 63.9
+  },
+  {
+   "n": 5,
+   "t_vector_pico_s": 2.0738,
+   "t_vector_banda_s": 2.0814,
+   "t_jpeg_s": 2.0816,
+   "t_s": 2.081,
+   "V_pico_mV": 6.7,
+   "base_previa_mV": -24.0,
+   "altura_mV": 30.7,
+   "ancho_tinta_ms": 65.3
+  },
+  {
+   "n": 6,
+   "t_vector_pico_s": 2.8797,
+   "t_vector_banda_s": 2.8852,
+   "t_jpeg_s": 2.8849,
+   "t_s": 2.885,
+   "V_pico_mV": 7.7,
+   "base_previa_mV": -20.8,
+   "altura_mV": 28.5,
+   "ancho_tinta_ms": 63.9
+  },
+  {
+   "n": 7,
+   "t_vector_pico_s": 4.215,
+   "t_vector_banda_s": 4.2212,
+   "t_jpeg_s": 4.2219,
+   "t_s": 4.222,
+   "V_pico_mV": 7.3,
+   "base_previa_mV": -22.1,
+   "altura_mV": 29.4,
+   "ancho_tinta_ms": 65.3
+  },
+  {
+   "n": 8,
+   "t_vector_pico_s": 5.9782,
+   "t_vector_banda_s": 5.981,
+   "t_jpeg_s": 5.9818,
+   "t_s": 5.981,
+   "V_pico_mV": 6.6,
+   "base_previa_mV": -23.5,
+   "altura_mV": 30.2,
+   "ancho_tinta_ms": 66.7
+  }
+ ],
+ "disparos_nota": "t_s = media de la banda del vector y el JPEG; diferencia entre métodos ≤ 2 ms (banda) y 3–9 ms (pico del borde superior); a eso se suma ± 1,2 % de escala (± 0,05 s a 4 s). Altura = vértice del dibujo − base 100–40 ms antes; la anchura real NO es medible (pluma de 57 ms).",
+ "octavo_evento": {
+  "veredicto": "DISPARO (🟡)",
+  "t_s": 5.981,
+  "antes_del_salto_de_bajada_ms": 24,
+  "altura_mV": 30.2,
+  "ancho_tinta_ms": 66.7,
+  "patchy_mismo_protocolo": [
+   {
+    "max_meseta_4p5_5p8": -40.13623484360445,
+    "max_fin_5p85_6p10": -39.7030539789295,
+    "max_inicio_m0p05_0p15": -39.906903797600066
+   },
+   {
+    "max_meseta_4p5_5p8": -23.915100857209996,
+    "max_fin_5p85_6p10": -25.839830747227992,
+    "max_inicio_m0p05_0p15": -26.670901574871415
+   },
+   {
+    "max_meseta_4p5_5p8": -10.492834451576377,
+    "max_fin_5p85_6p10": -11.023992429802489,
+    "max_inicio_m0p05_0p15": -11.129865134921882
+   },
+   {
+    "max_meseta_4p5_5p8": 3.4800896508533676,
+    "max_fin_5p85_6p10": 2.1688232996514736,
+    "max_inicio_m0p05_0p15": 3.8447224250950764
+   }
+  ],
+  "full_fin": {
+   "max_meseta_4p5_5p8": -15.670083339271034,
+   "max_fin_5p85_6p10": 6.96273737308245
+  }
+ },
+ "D1_antes": {
+  "ventana_s": [
+   -1.8,
+   -0.04
+  ],
+  "mitad_mV": -45.32,
+  "borde_inferior_mV": -46.41,
+  "borde_superior_mV": -44.22,
+  "jpeg_mitad_mV": -45.31,
+  "jpeg_borde_inferior_mV": -46.46
+ },
+ "D3_meseta": {
+  "ventana_s": [
+   0.3,
+   5.5
+  ],
+  "excluye": "± 60 ms de cada disparo",
+  "mitad_mV": -23.57,
+  "mediana_mitad_mV": -23.7,
+  "borde_inferior_mV": -25.12,
+  "borde_superior_mV": -22.02,
+  "jpeg_mitad_mV": -23.57,
+  "jpeg_borde_inferior_mV": -25.2
+ },
+ "salto_escalon_mV": {
+  "mitad": 21.74,
+  "borde_inferior": 21.29
+ },
+ "D4_subida_mitad_mV": {
+  "V_30ms": -29.49,
+  "V_48ms": -27.45,
+  "V_50ms": -27.23,
+  "V_67ms": -26.34,
+  "V_100ms": -25.54
+ },
+ "D4_nota": "antes de 29 ms tras el salto la mitad no vale (pluma); a 150–200 ms la tapa el 1.er disparo",
+ "D6_ruido_meseta": {
+  "sd_mV": 1.71,
+  "autocorr_19_38_57_95ms": [
+   0.93,
+   0.77,
+   0.57,
+   0.23
+  ],
+  "jpeg_sd_mV": 1.69,
+  "nota": "la autocorrelación a 19 ms la impone en parte la pluma (filtro de 57 ms)"
+ },
+ "D13_ruido_antes": {
+  "sd_mV": 1.24,
+  "autocorr_19_38_57_95ms": [
+   0.92,
+   0.79,
+   0.63,
+   0.41
+  ],
+  "jpeg_sd_mV": 1.22
+ },
+ "D11_max_sin_disparo": {
+  "mitad_mV": -17.6,
+  "t_s": 1.43,
+  "borde_superior_menos_media_pluma_mV": -15.5
+ },
+ "D15_tras_quitar": {
+  "referencia_s": 6.005,
+  "V_mas_0p1s": -44.9,
+  "min_0p05_0p4s": -46.1,
+  "media_0p8_1p8s": -45.9,
+  "media_1p8s_al_final": -47.4,
+  "loma_mV": -35.7,
+  "loma_t_tras_fin_s": 0.43
+ },
+ "pendiente": "cotas de la línea real bajo la tinta (erosión con la elipse) para D4, D11 y ruido sin filtro de pluma"
+}

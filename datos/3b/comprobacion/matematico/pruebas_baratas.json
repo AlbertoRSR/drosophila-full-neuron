@@ -1,0 +1,2775 @@
+{
+ "SELLADO": "Bloque S (M3B-02): los modeladores no leen esto hasta la Fase 3.",
+ "guion": "banco/m3b/fase0/pruebas_baratas.py",
+ "huella": "5f4528763222",
+ "fi": {
+  "A-N2": {
+   "celula": "A-N2",
+   "reobase_pA": 2450,
+   "max_dI_probado": 2450,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 23,
+   "tasa_max_Hz": 2.0,
+   "total_disparos": 1,
+   "tabla": {
+    "50": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 11,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 6,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "190": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 12,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 16,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "390": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 9,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "590": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 15,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 8,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "790": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "800": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 6,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "990": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1000": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1190": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1200": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1390": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1400": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1500": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1800": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "2100": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "2450": {
+     "n": 1,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "A-N4": {
+   "celula": "A-N4",
+   "reobase_pA": 1000,
+   "max_dI_probado": 1230,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 32,
+   "tasa_max_Hz": 8.0,
+   "total_disparos": 18,
+   "tabla": {
+    "20": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "40": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "50": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "70": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 14,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "130": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "140": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 8,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "160": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "170": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 13,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "210": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "240": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "280": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 18,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "340": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 6,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "380": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 12,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "420": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "460": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "490": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 10,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "510": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "520": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "550": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "570": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 15,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "640": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "680": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 10,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "720": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "760": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "790": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "850": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "880": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "890": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1000": {
+     "n": 1,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    },
+    "1020": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 5,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 0.6
+    },
+    "1060": {
+     "n": 1,
+     "media_Hz": 4.0,
+     "frac_con_disparo": 1.0
+    },
+    "1150": {
+     "n": 1,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    },
+    "1190": {
+     "n": 1,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    },
+    "1230": {
+     "n": 1,
+     "media_Hz": 8.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "A-N5": {
+   "celula": "A-N5",
+   "reobase_pA": 80,
+   "max_dI_probado": 700,
+   "tasa_250_350_Hz": 15.11,
+   "tasa_250_350_IC": [
+    13.11,
+    17.0
+   ],
+   "n_250_350": 18,
+   "tasa_max_Hz": 34.0,
+   "total_disparos": 272,
+   "tabla": {
+    "20": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "30": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "40": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "50": {
+     "n": 6,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "60": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "80": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "90": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 8,
+     "media_Hz": 1.75,
+     "frac_con_disparo": 0.75
+    },
+    "120": {
+     "n": 3,
+     "media_Hz": 2.67,
+     "frac_con_disparo": 1.0
+    },
+    "140": {
+     "n": 1,
+     "media_Hz": 4.0,
+     "frac_con_disparo": 1.0
+    },
+    "150": {
+     "n": 7,
+     "media_Hz": 4.86,
+     "frac_con_disparo": 0.86
+    },
+    "160": {
+     "n": 1,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    },
+    "180": {
+     "n": 1,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    },
+    "200": {
+     "n": 8,
+     "media_Hz": 7.75,
+     "frac_con_disparo": 0.88
+    },
+    "210": {
+     "n": 1,
+     "media_Hz": 8.0,
+     "frac_con_disparo": 1.0
+    },
+    "240": {
+     "n": 1,
+     "media_Hz": 8.0,
+     "frac_con_disparo": 1.0
+    },
+    "250": {
+     "n": 6,
+     "media_Hz": 12.33,
+     "frac_con_disparo": 1.0
+    },
+    "280": {
+     "n": 1,
+     "media_Hz": 12.0,
+     "frac_con_disparo": 1.0
+    },
+    "300": {
+     "n": 6,
+     "media_Hz": 15.67,
+     "frac_con_disparo": 1.0
+    },
+    "350": {
+     "n": 5,
+     "media_Hz": 18.4,
+     "frac_con_disparo": 1.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 24.0,
+     "frac_con_disparo": 1.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 28.0,
+     "frac_con_disparo": 1.0
+    },
+    "600": {
+     "n": 1,
+     "media_Hz": 34.0,
+     "frac_con_disparo": 1.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 34.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "A-N6": {
+   "celula": "A-N6",
+   "reobase_pA": 300,
+   "max_dI_probado": 700,
+   "tasa_250_350_Hz": 0.4,
+   "tasa_250_350_IC": [
+    0.0,
+    0.9
+   ],
+   "n_250_350": 20,
+   "tasa_max_Hz": 10.0,
+   "total_disparos": 28,
+   "tabla": {
+    "30": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "50": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "60": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "80": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "120": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "130": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "180": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "230": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "240": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "280": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 8,
+     "media_Hz": 0.25,
+     "frac_con_disparo": 0.12
+    },
+    "330": {
+     "n": 1,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    },
+    "350": {
+     "n": 5,
+     "media_Hz": 0.8,
+     "frac_con_disparo": 0.2
+    },
+    "360": {
+     "n": 1,
+     "media_Hz": 4.0,
+     "frac_con_disparo": 1.0
+    },
+    "400": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "420": {
+     "n": 1,
+     "media_Hz": 8.0,
+     "frac_con_disparo": 1.0
+    },
+    "500": {
+     "n": 2,
+     "media_Hz": 3.0,
+     "frac_con_disparo": 0.5
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 5.0,
+     "frac_con_disparo": 1.0
+    },
+    "700": {
+     "n": 2,
+     "media_Hz": 10.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "A-N7": {
+   "celula": "A-N7",
+   "reobase_pA": 300,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.1,
+   "tasa_250_350_IC": [
+    0.0,
+    0.29
+   ],
+   "n_250_350": 21,
+   "tasa_max_Hz": 3.0,
+   "total_disparos": 18,
+   "tabla": {
+    "50": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "80": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "160": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 7,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "240": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 9,
+     "media_Hz": 0.22,
+     "frac_con_disparo": 0.11
+    },
+    "320": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 4,
+     "media_Hz": 0.5,
+     "frac_con_disparo": 0.25
+    },
+    "450": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "480": {
+     "n": 2,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    },
+    "500": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "560": {
+     "n": 2,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    },
+    "600": {
+     "n": 4,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "700": {
+     "n": 2,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 0.5
+    },
+    "750": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "900": {
+     "n": 2,
+     "media_Hz": 3.0,
+     "frac_con_disparo": 1.0
+    },
+    "1050": {
+     "n": 2,
+     "media_Hz": 3.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "A-N8": {
+   "celula": "A-N8",
+   "reobase_pA": 300,
+   "max_dI_probado": 700,
+   "tasa_250_350_Hz": 0.21,
+   "tasa_250_350_IC": [
+    0.05,
+    0.41
+   ],
+   "n_250_350": 39,
+   "tasa_max_Hz": 14.0,
+   "total_disparos": 33,
+   "tabla": {
+    "30": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "50": {
+     "n": 10,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "60": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "80": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 12,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "120": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "130": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 10,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "180": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 12,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "230": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "240": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 10,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "280": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 15,
+     "media_Hz": 0.13,
+     "frac_con_disparo": 0.07
+    },
+    "330": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 10,
+     "media_Hz": 0.6,
+     "frac_con_disparo": 0.3
+    },
+    "360": {
+     "n": 3,
+     "media_Hz": 1.33,
+     "frac_con_disparo": 0.67
+    },
+    "400": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "420": {
+     "n": 3,
+     "media_Hz": 1.33,
+     "frac_con_disparo": 0.67
+    },
+    "500": {
+     "n": 2,
+     "media_Hz": 3.0,
+     "frac_con_disparo": 1.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 7.0,
+     "frac_con_disparo": 1.0
+    },
+    "700": {
+     "n": 2,
+     "media_Hz": 14.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "S-N1": {
+   "celula": "S-N1",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N10": {
+   "celula": "S-N10",
+   "reobase_pA": 700,
+   "max_dI_probado": 700,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 1.0,
+   "total_disparos": 1,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    }
+   }
+  },
+  "S-N2": {
+   "celula": "S-N2",
+   "reobase_pA": 200,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 2.0,
+   "tasa_250_350_IC": [
+    0.67,
+    3.33
+   ],
+   "n_250_350": 6,
+   "tasa_max_Hz": 28.0,
+   "total_disparos": 79,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 3,
+     "media_Hz": 0.67,
+     "frac_con_disparo": 0.33
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 4,
+     "media_Hz": 2.5,
+     "frac_con_disparo": 0.75
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 2.0,
+     "frac_con_disparo": 1.0
+    },
+    "400": {
+     "n": 2,
+     "media_Hz": 5.0,
+     "frac_con_disparo": 1.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    },
+    "500": {
+     "n": 2,
+     "media_Hz": 5.0,
+     "frac_con_disparo": 1.0
+    },
+    "600": {
+     "n": 3,
+     "media_Hz": 8.0,
+     "frac_con_disparo": 1.0
+    },
+    "700": {
+     "n": 2,
+     "media_Hz": 12.0,
+     "frac_con_disparo": 1.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 18.0,
+     "frac_con_disparo": 1.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 24.0,
+     "frac_con_disparo": 1.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 28.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  },
+  "S-N3": {
+   "celula": "S-N3",
+   "reobase_pA": null,
+   "max_dI_probado": 2100,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 6,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1200": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1800": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "2100": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N4": {
+   "celula": "S-N4",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N5": {
+   "celula": "S-N5",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N6": {
+   "celula": "S-N6",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N7": {
+   "celula": "S-N7",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N8": {
+   "celula": "S-N8",
+   "reobase_pA": null,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 5,
+   "tasa_max_Hz": 0.0,
+   "total_disparos": 0,
+   "tabla": {
+    "50": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "1050": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    }
+   }
+  },
+  "S-N9": {
+   "celula": "S-N9",
+   "reobase_pA": 900,
+   "max_dI_probado": 1050,
+   "tasa_250_350_Hz": 0.0,
+   "tasa_250_350_IC": [
+    0.0,
+    0.0
+   ],
+   "n_250_350": 13,
+   "tasa_max_Hz": 6.0,
+   "total_disparos": 7,
+   "tabla": {
+    "50": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "70": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "100": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "120": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "140": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "150": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "200": {
+     "n": 3,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "210": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "240": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "250": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "280": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "300": {
+     "n": 5,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "350": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "360": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "400": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "420": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "450": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "480": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "490": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "500": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "600": {
+     "n": 4,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "700": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "720": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "750": {
+     "n": 2,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "840": {
+     "n": 1,
+     "media_Hz": 0.0,
+     "frac_con_disparo": 0.0
+    },
+    "900": {
+     "n": 2,
+     "media_Hz": 1.0,
+     "frac_con_disparo": 0.5
+    },
+    "1050": {
+     "n": 2,
+     "media_Hz": 6.0,
+     "frac_con_disparo": 1.0
+    }
+   }
+  }
+ },
+ "fi_frente_a_R": {
+  "celulas": [
+   "A-N2",
+   "A-N4",
+   "A-N5",
+   "A-N6",
+   "A-N7",
+   "A-N8",
+   "S-N1",
+   "S-N10",
+   "S-N2",
+   "S-N3",
+   "S-N4",
+   "S-N5",
+   "S-N6",
+   "S-N7",
+   "S-N8",
+   "S-N9"
+  ],
+  "R": [
+   102.7,
+   41.8,
+   112.3,
+   112.4,
+   47.3,
+   78.9,
+   20.8,
+   47.0,
+   62.1,
+   19.8,
+   44.9,
+   28.4,
+   28.1,
+   16.5,
+   48.9,
+   31.1
+  ],
+  "reobase": [
+   2450.0,
+   1000.0,
+   80.0,
+   300.0,
+   300.0,
+   300.0,
+   null,
+   700.0,
+   200.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   900.0
+  ],
+  "tasa_250_350": [
+   0.0,
+   0.0,
+   15.11,
+   0.4,
+   0.1,
+   0.21,
+   0.0,
+   0.0,
+   2.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "rho_R_tasa": {
+   "rho": 0.7,
+   "IC": [
+    0.37,
+    0.88
+   ],
+   "n": 16
+  },
+  "rho_R_menos_reobase": {
+   "rho": 0.76,
+   "IC": [
+    0.39,
+    0.92
+   ],
+   "n": 16
+  },
+  "R_mediana_disparan": 62.1,
+  "R_mediana_no": 28.1,
+  "dif_R_disparan_menos_no": 34.0,
+  "dif_IC": [
+   2.4,
+   83.9
+  ],
+  "n_disparan": 9,
+  "n_no": 7
+ },
+ "umbral_salman": {
+  "A-N2": {
+   "celula": "A-N2",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "A-N4": {
+   "celula": "A-N4",
+   "n": 17,
+   "n_barridos": 8,
+   "n_barridos_con_2": 6,
+   "pend_bruta": 1.09,
+   "pend_bruta_IC": [
+    0.81,
+    1.31
+   ],
+   "pend_dentro": 0.74,
+   "pend_dentro_IC": [
+    0.6,
+    1.49
+   ],
+   "pend_dentro_con_orden": -0.21,
+   "pend_dentro_con_orden_IC": [
+    -0.38,
+    1.23
+   ],
+   "umbral_mediano_bruto_mV": -8.09,
+   "v_previo_mediano_mV": -13.03,
+   "rango_v_previo_dentro_mV": 1.76
+  },
+  "A-N5": {
+   "celula": "A-N5",
+   "n": 217,
+   "n_barridos": 50,
+   "n_barridos_con_2": 42,
+   "pend_bruta": 0.75,
+   "pend_bruta_IC": [
+    0.73,
+    0.81
+   ],
+   "pend_dentro": 0.46,
+   "pend_dentro_IC": [
+    0.33,
+    0.58
+   ],
+   "pend_dentro_con_orden": 0.28,
+   "pend_dentro_con_orden_IC": [
+    0.19,
+    0.4
+   ],
+   "umbral_mediano_bruto_mV": -8.95,
+   "v_previo_mediano_mV": -19.39,
+   "rango_v_previo_dentro_mV": 2.67
+  },
+  "A-N6": {
+   "celula": "A-N6",
+   "n": 28,
+   "n_barridos": 10,
+   "n_barridos_con_2": 7,
+   "pend_bruta": 1.02,
+   "pend_bruta_IC": [
+    0.96,
+    1.06
+   ],
+   "pend_dentro": 1.07,
+   "pend_dentro_IC": [
+    0.87,
+    1.14
+   ],
+   "pend_dentro_con_orden": 1.29,
+   "pend_dentro_con_orden_IC": [
+    0.46,
+    1.61
+   ],
+   "umbral_mediano_bruto_mV": -3.89,
+   "v_previo_mediano_mV": -9.25,
+   "rango_v_previo_dentro_mV": 5.42
+  },
+  "A-N7": {
+   "celula": "A-N7",
+   "n": 6,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "A-N8": {
+   "celula": "A-N8",
+   "n": 19,
+   "n_barridos": 10,
+   "n_barridos_con_2": 3,
+   "pend_bruta": 0.94,
+   "pend_bruta_IC": [
+    0.92,
+    0.98
+   ],
+   "pend_dentro": 0.16,
+   "pend_dentro_IC": [
+    -0.05,
+    0.28
+   ],
+   "pend_dentro_con_orden": 0.09,
+   "pend_dentro_con_orden_IC": [
+    -0.9,
+    0.36
+   ],
+   "umbral_mediano_bruto_mV": 7.27,
+   "v_previo_mediano_mV": 0.89,
+   "rango_v_previo_dentro_mV": 2.32
+  },
+  "S-N1": {
+   "celula": "S-N1",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N10": {
+   "celula": "S-N10",
+   "n": 1,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N2": {
+   "celula": "S-N2",
+   "n": 50,
+   "n_barridos": 15,
+   "n_barridos_con_2": 10,
+   "pend_bruta": 0.65,
+   "pend_bruta_IC": [
+    0.6,
+    0.71
+   ],
+   "pend_dentro": 0.54,
+   "pend_dentro_IC": [
+    0.4,
+    0.77
+   ],
+   "pend_dentro_con_orden": 0.24,
+   "pend_dentro_con_orden_IC": [
+    -0.08,
+    0.54
+   ],
+   "umbral_mediano_bruto_mV": 4.25,
+   "v_previo_mediano_mV": -3.94,
+   "rango_v_previo_dentro_mV": 2.01
+  },
+  "S-N3": {
+   "celula": "S-N3",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N4": {
+   "celula": "S-N4",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N5": {
+   "celula": "S-N5",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N6": {
+   "celula": "S-N6",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N7": {
+   "celula": "S-N7",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N8": {
+   "celula": "S-N8",
+   "n": 0,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  },
+  "S-N9": {
+   "celula": "S-N9",
+   "n": 7,
+   "nota": "menos de 15 disparos válidos: no se estima"
+  }
+ },
+ "umbral_3C": {
+  "n": 8,
+  "v_previo_mV": [
+   -30.81,
+   -24.49,
+   -22.71,
+   -21.03,
+   -23.59,
+   -21.17,
+   -22.58,
+   -23.35
+  ],
+  "percentil_en_meseta": [
+   0.0,
+   0.33,
+   0.84,
+   0.94,
+   0.64,
+   0.93,
+   0.85,
+   0.68
+  ],
+  "media_percentil": 0.65,
+  "media_percentil_IC": [
+   0.43,
+   0.84
+  ],
+  "meseta_media_mV": -23.83,
+  "meseta_DE_mV": 1.42,
+  "nota": "La pluma de la figura mide ≈ 40 ms y el muestreo de la lectura 1,4 ms: el umbral de cada disparo NO se puede leer; solo el voltaje previo (ventana 60–200 ms antes) frente al de la meseta."
+ },
+ "rebote": {
+  "A-N2": {
+   "celula": "A-N2",
+   "n_neg": 43,
+   "n_ctl": 20,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -20.0,
+   "sub_rebote_mV": -0.25,
+   "sub_rebote_IC": [
+    -0.48,
+    -0.01
+   ]
+  },
+  "A-N4": {
+   "celula": "A-N4",
+   "n_neg": 43,
+   "n_ctl": 21,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -7.42,
+   "sub_rebote_mV": -0.22,
+   "sub_rebote_IC": [
+    -0.38,
+    -0.0
+   ]
+  },
+  "A-N5": {
+   "celula": "A-N5",
+   "n_neg": 10,
+   "n_ctl": 10,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -13.48,
+   "sub_rebote_mV": -3.96,
+   "sub_rebote_IC": [
+    -5.74,
+    -2.3
+   ]
+  },
+  "A-N6": {
+   "celula": "A-N6",
+   "n_neg": 11,
+   "n_ctl": 8,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -11.5,
+   "sub_rebote_mV": -0.71,
+   "sub_rebote_IC": [
+    -0.97,
+    -0.41
+   ]
+  },
+  "A-N7": {
+   "celula": "A-N7",
+   "n_neg": 16,
+   "n_ctl": 11,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -6.25,
+   "sub_rebote_mV": -0.3,
+   "sub_rebote_IC": [
+    -0.71,
+    0.09
+   ]
+  },
+  "A-N8": {
+   "celula": "A-N8",
+   "n_neg": 19,
+   "n_ctl": 15,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -8.33,
+   "sub_rebote_mV": -0.71,
+   "sub_rebote_IC": [
+    -1.58,
+    0.08
+   ]
+  },
+  "S-N1": {
+   "celula": "S-N1",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -3.27,
+   "sub_rebote_mV": -0.16,
+   "sub_rebote_IC": [
+    -0.38,
+    0.06
+   ]
+  },
+  "S-N10": {
+   "celula": "S-N10",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -5.21,
+   "sub_rebote_mV": -0.33,
+   "sub_rebote_IC": [
+    -0.61,
+    -0.04
+   ]
+  },
+  "S-N2": {
+   "celula": "S-N2",
+   "n_neg": 7,
+   "n_ctl": 4,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -10.37,
+   "sub_rebote_mV": -1.67,
+   "sub_rebote_IC": [
+    -2.9,
+    -0.51
+   ]
+  },
+  "S-N3": {
+   "celula": "S-N3",
+   "n_neg": 7,
+   "n_ctl": 4,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -3.75,
+   "sub_rebote_mV": -0.06,
+   "sub_rebote_IC": [
+    -0.26,
+    0.14
+   ]
+  },
+  "S-N4": {
+   "celula": "S-N4",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -7.81,
+   "sub_rebote_mV": -0.73,
+   "sub_rebote_IC": [
+    -1.23,
+    -0.34
+   ]
+  },
+  "S-N5": {
+   "celula": "S-N5",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -4.74,
+   "sub_rebote_mV": -0.26,
+   "sub_rebote_IC": [
+    -0.45,
+    -0.08
+   ]
+  },
+  "S-N6": {
+   "celula": "S-N6",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -4.53,
+   "sub_rebote_mV": -0.32,
+   "sub_rebote_IC": [
+    -0.49,
+    -0.15
+   ]
+  },
+  "S-N7": {
+   "celula": "S-N7",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -2.01,
+   "sub_rebote_mV": -0.15,
+   "sub_rebote_IC": [
+    -0.65,
+    0.32
+   ]
+  },
+  "S-N8": {
+   "celula": "S-N8",
+   "n_neg": 5,
+   "n_ctl": 3,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -7.8,
+   "sub_rebote_mV": -0.08,
+   "sub_rebote_IC": [
+    -0.48,
+    0.3
+   ]
+  },
+  "S-N9": {
+   "celula": "S-N9",
+   "n_neg": 12,
+   "n_ctl": 8,
+   "disparos_tras_neg": 0,
+   "disparos_tras_ctl": 0,
+   "tasa_neg_Hz": 0.0,
+   "tasa_ctl_Hz": 0.0,
+   "exceso_Hz": 0.0,
+   "exceso_IC": [
+    0.0,
+    0.0
+   ],
+   "tasa_basal_pre_Hz": 0.0,
+   "hiperpol_mediana_mV": -4.8,
+   "sub_rebote_mV": -0.29,
+   "sub_rebote_IC": [
+    -0.52,
+    -0.08
+   ]
+  }
+ },
+ "escala": {
+  "v_base_bruto_a_menos60pA": {
+   "A-N2": -103.8,
+   "A-N4": -53.5,
+   "A-N5": -48.6,
+   "A-N6": -61.96,
+   "A-N7": -45.38,
+   "A-N8": -49.69,
+   "S-N1": -35.71,
+   "S-N10": -52.53,
+   "S-N2": -44.22,
+   "S-N3": -47.68,
+   "S-N4": -64.04,
+   "S-N5": -70.23,
+   "S-N6": -35.14,
+   "S-N7": -49.43,
+   "S-N8": -45.61,
+   "S-N9": -51.91
+  },
+  "v_reposo_I0_estimado_bruto": {
+   "A-N2": -97.64,
+   "A-N4": -50.99,
+   "A-N5": -41.86,
+   "A-N6": -55.22,
+   "A-N7": -42.54,
+   "A-N8": -44.96,
+   "S-N1": -34.46,
+   "S-N10": -49.71,
+   "S-N2": -40.49,
+   "S-N3": -46.49,
+   "S-N4": -61.35,
+   "S-N5": -68.53,
+   "S-N6": -33.45,
+   "S-N7": -48.44,
+   "S-N8": -42.68,
+   "S-N9": -50.04
+  },
+  "mediana_I0_bruto": -47.47,
+  "mediana_IC": [
+   -50.99,
+   -42.54
+  ],
+  "rango": [
+   -97.64,
+   -33.45
+  ],
+  "escenarios": {
+   "sin_corregir_(LJP=0)": -47.47,
+   "corregido_-13mV_(como_Barth-Maron)": -60.47
+  },
+  "ref_3C_mV": -45.3,
+  "nota": "Salman: solución interna y corrección NO COMPROBABLES (documentalista, 04/12); los STEPS llevan −60 pA de base; el canal Im_scaled de los registros de olor copia el voltaje (no sirve para medir la corriente)."
+ },
+ "fi_frente_a_R_covariables": {
+  "reposo_libre_mV": {
+   "A-N2": -62.12,
+   "A-N4": -55.24,
+   "A-N5": -47.79,
+   "A-N6": -53.16,
+   "A-N7": -56.78,
+   "A-N8": -36.65,
+   "S-N1": -34.42,
+   "S-N10": -52.34,
+   "S-N2": -15.62,
+   "S-N3": -42.57,
+   "S-N4": -67.23,
+   "S-N5": -48.52,
+   "S-N6": -36.01,
+   "S-N7": -59.27,
+   "S-N8": -43.7,
+   "S-N9": -57.5
+  },
+  "rho_R_menos_reobase_por_tanda": {
+   "A": {
+    "rho": 0.39,
+    "IC": [
+     -0.57,
+     0.98
+    ],
+    "n": 6
+   },
+   "S": {
+    "rho": 0.68,
+    "IC": [
+     0.18,
+     0.97
+    ],
+    "n": 10
+   }
+  },
+  "rho_parcial_R_menos_reobase_sin_reposo": {
+   "rho": 0.76,
+   "IC": [
+    0.42,
+    0.92
+   ],
+   "n": 16
+  },
+  "rho_R_reposo": {
+   "rho": -0.04,
+   "IC": [
+    -0.54,
+    0.5
+   ],
+   "n": 16
+  },
+  "nota": "reobase censurada (no dispara) = mayor que lo máximo probado; −reobase para que + = dispara más fácil"
+ },
+ "umbral_salman_resumen": {
+  "n_celulas": 5,
+  "celulas": [
+   "A-N4",
+   "A-N5",
+   "A-N6",
+   "A-N8",
+   "S-N2"
+  ],
+  "mediana_pend_dentro": 0.54,
+  "IC_celulas": [
+   0.16,
+   1.07
+  ],
+  "n_IC_mayor_0": 4,
+  "mediana_pend_con_orden": 0.24,
+  "IC_con_orden": [
+   -0.21,
+   1.29
+  ],
+  "n_IC_mayor_0_con_orden": 2
+ },
+ "clases_de_disparo": {
+  "A-N2": {
+   "n_pequenos": 1,
+   "n_grandes": 0,
+   "amp_mediana_mV": 4.43
+  },
+  "A-N4": {
+   "n_pequenos": 18,
+   "n_grandes": 0,
+   "amp_mediana_mV": 4.88
+  },
+  "A-N5": {
+   "n_pequenos": 0,
+   "n_grandes": 272,
+   "amp_mediana_mV": 31.83
+  },
+  "A-N6": {
+   "n_pequenos": 28,
+   "n_grandes": 0,
+   "amp_mediana_mV": 3.47
+  },
+  "A-N7": {
+   "n_pequenos": 0,
+   "n_grandes": 18,
+   "amp_mediana_mV": 27.27
+  },
+  "A-N8": {
+   "n_pequenos": 0,
+   "n_grandes": 33,
+   "amp_mediana_mV": 20.06
+  },
+  "S-N1": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N10": {
+   "n_pequenos": 1,
+   "n_grandes": 0,
+   "amp_mediana_mV": 2.94
+  },
+  "S-N2": {
+   "n_pequenos": 2,
+   "n_grandes": 77,
+   "amp_mediana_mV": 20.09
+  },
+  "S-N3": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N4": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N5": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N6": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N7": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N8": {
+   "n_pequenos": 0,
+   "n_grandes": 0,
+   "amp_mediana_mV": null
+  },
+  "S-N9": {
+   "n_pequenos": 7,
+   "n_grandes": 0,
+   "amp_mediana_mV": 7.08
+  }
+ },
+ "fi_frente_a_R_solo_grandes": {
+  "rho_R_menos_reobase": {
+   "rho": 0.51,
+   "IC": [
+    -0.05,
+    0.87
+   ],
+   "n": 16
+  },
+  "n_celulas_con_grandes": 4
+ }
+}

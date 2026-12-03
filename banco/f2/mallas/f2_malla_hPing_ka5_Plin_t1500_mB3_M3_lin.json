@@ -1,0 +1,92 @@
+{
+ "fecha": "2026-11-23T00:39:59.785Z",
+ "shas": {
+  "full2": "864035c09cc80d33f159764aacdcde085604abf448004e54a406c9b31708f299",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": null
+ },
+ "combo": {
+  "h": "Ping",
+  "ka": 5,
+  "P": "lin",
+  "tau": 1500
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 0.1,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 0.1,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 0.3,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 0.3,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 1,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 1,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 3,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 3,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 10,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 10,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 90.51,
+   "gKdr": 30,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.05e+0 pA; V -73.00 / -73.00 / -63.00 mV)"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 127.999,
+   "gKdr": 30,
+   "imposible": "full2: estado estacionario SIN CONVERGER (residuo 2.31e+0 pA; V -74.31 / -74.31 / -63.00 mV)"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

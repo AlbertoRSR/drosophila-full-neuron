@@ -1,0 +1,145 @@
+{
+ "regla": "banco/examen/reglas/20261122-032545-lector-deriva-seki.md",
+ "clase": "🟡 leído de figura",
+ "voltajes": "sin corregir",
+ "hora_lectura": "2026-11-22 03:33",
+ "trazos": {
+  "+30pA": {
+   "inicio": {
+    "t_s": -6.884487683716006e-08,
+    "V_inf_mV": -39.96734759880477
+   },
+   "fin": {
+    "t_s": 3.0173806589706436,
+    "V_inf_ultimas_5col_mV": [
+     -37.05,
+     -37.82,
+     -38.74,
+     -39.81,
+     -39.97
+    ]
+   },
+   "base_antes_despues": "NO medible: el trazo empieza con el escalón y acaba en el salto de bajada, cortado en −40 mV (borde del eje)",
+   "serie": "mitad de columna, sin disparos (± 180 ms)",
+   "ventana_s": [
+    0.454,
+    2.9
+   ],
+   "pendiente": {
+    "total": [
+     -0.7476756846520914,
+     0.13248514957875063
+    ],
+    "primera_mitad": [
+     -1.1302614860540814,
+     0.47428913753174073
+    ],
+    "segunda_mitad": [
+     -0.23339779164104354,
+     0.16154132002752677
+    ],
+    "cociente_2a_1a": 0.20649893367230582
+   },
+   "exponencial": {
+    "tau_s": 0.7,
+    "V_inf": -26.809558117563732,
+    "rms": 0.6888806982871228
+   },
+   "recta": {
+    "rms": 0.7188098970636178
+   },
+   "media_mV": -26.17979483030704
+  },
+  "+50pA": {
+   "inicio": {
+    "t_s": -6.884487683716006e-08,
+    "V_inf_mV": -39.96933354897322
+   },
+   "fin": {
+    "t_s": 3.0173806589706436,
+    "V_inf_ultimas_5col_mV": [
+     -34.46,
+     -36.44,
+     -37.67,
+     -39.05,
+     -39.97
+    ]
+   },
+   "base_antes_despues": "NO medible: el trazo empieza con el escalón y acaba en el salto de bajada, cortado en −40 mV (borde del eje)",
+   "serie": "mitad de columna, sin disparos (± 180 ms)",
+   "ventana_s": [
+    0.616,
+    2.9
+   ],
+   "pendiente": {
+    "total": [
+     -1.1771009844604128,
+     0.25693212828861905
+    ],
+    "primera_mitad": [
+     -1.0917530757706315,
+     0.7996538952829622
+    ],
+    "segunda_mitad": [
+     -0.6060252476070903,
+     0.1437265165961111
+    ],
+    "cociente_2a_1a": 0.5550936938550117
+   },
+   "exponencial": {
+    "tau_s": 3.1499999999999995,
+    "V_inf": -20.796561262852684,
+    "rms": 1.3918388194969797
+   },
+   "recta": {
+    "rms": 1.3945281610185736
+   },
+   "media_mV": -16.859958237485927
+  },
+  "+70pA": {
+   "inicio": {
+    "t_s": -6.884487683716006e-08,
+    "V_inf_mV": -39.965383583639074
+   },
+   "fin": {
+    "t_s": 3.0115870746873035,
+    "V_inf_ultimas_5col_mV": [
+     -20.98,
+     -33.84,
+     -36.44,
+     -38.13,
+     -39.97
+    ]
+   },
+   "base_antes_despues": "NO medible: el trazo empieza con el escalón y acaba en el salto de bajada, cortado en −40 mV (borde del eje)",
+   "serie": "valles entre disparos (mínimo del borde inferior cada 100 ms)",
+   "ventana_s": [
+    0.5,
+    2.95
+   ],
+   "pendiente": {
+    "total": [
+     -0.42351865463511784,
+     0.1019249572766177
+    ],
+    "primera_mitad": [
+     -0.4267489080618213,
+     0.32701928373841804
+    ],
+    "segunda_mitad": [
+     -0.1473309849108348,
+     0.3423724686516861
+    ],
+    "cociente_2a_1a": 0.34524044965919765
+   },
+   "media_valles_mV": -17.36297733319351,
+   "frecuencia_Hz_por_0p5s": [
+    34,
+    34,
+    28,
+    26,
+    22
+   ]
+  }
+ }
+}

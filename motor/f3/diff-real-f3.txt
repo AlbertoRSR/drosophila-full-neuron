@@ -1,0 +1,85 @@
+0a1,4
+> // FASE 3 del Equipo Full (23/11/2026, técnico; PLAN §14; autorizado por Alberto para ESTOS cambios): (1) A, B y E admiten la conductancia en nS (A.nS, B.nS, E.nS:
+> //   número o lista por neurona) en lugar de rho «× 1/R»: con rho, si se cambia la R de una neurona (p. ej. la Full con R 630), su B y su E cambian con 1/R (E quedaba
+> //   × 1,9 de su densidad medida). Sin esas claves, todo como antes. (2) GANCHO `full2` (apagado por defecto): las neuronas de full2.idx usan la neurona dedicada de
+> //   full2.js (motor2 del equipo; aquí al lado, lab/motor/full2.js) con la misma interfaz. Apagado = mismas cifras bit a bit (igualdad del equipo).
+203c207
+< function createBrainReal(membrana, conectoma = null, { dt = 0.1, clases = null, paSinapsis = PA_SINAPSIS, cansancio = 'dos_poblaciones', sinCansancio = null, electricas = null, adapt = null, propia = null, pasoDormida = 5, cansancioLN = null, cansancioORN = null, disparo = null, presinaptica = null, parcheLNPN = 1, inhibicion = null, entrada = null, espontanea = null, ruidoEntrada = 1.5, seed = 12345, retardos = null } = {}) {
+---
+> function createBrainReal(membrana, conectoma = null, { dt = 0.1, clases = null, paSinapsis = PA_SINAPSIS, cansancio = 'dos_poblaciones', sinCansancio = null, electricas = null, adapt = null, propia = null, pasoDormida = 5, cansancioLN = null, cansancioORN = null, disparo = null, presinaptica = null, parcheLNPN = 1, inhibicion = null, entrada = null, espontanea = null, ruidoEntrada = 1.5, seed = 12345, retardos = null, full2 = null } = {}) {
+271c275
+<   const rhoA = AA ? arrDe(AA.rho) : null, Ca = AA ? new Float64Array(N) : null
+---
+>   const rhoA = AA ? (AA.nS != null ? Float32Array.from(arrDe(AA.nS), (g, i) => g * R[i] / 1000) : arrDe(AA.rho)) : null, Ca = AA ? new Float64Array(N) : null
+275c279
+<   const rhoB = BB ? arrDe(BB.rho) : null
+---
+>   const rhoB = BB ? (BB.nS != null ? Float32Array.from(arrDe(BB.nS), (g, i) => g * R[i] / 1000) : arrDe(BB.rho)) : null
+301c305
+<   const rhoE = EE ? (EE.nSporPF != null ? Float32Array.from(C, (c, i) => EE.nSporPF * c * R[i] / 1000) : arrDe(EE.rho)) : null
+---
+>   const rhoE = EE ? (EE.nS != null ? Float32Array.from(arrDe(EE.nS), (g, i) => g * R[i] / 1000) : EE.nSporPF != null ? Float32Array.from(C, (c, i) => EE.nSporPF * c * R[i] / 1000) : arrDe(EE.rho)) : null
+567c571
+<   function emitir(i, cuando) { spikeCount[i]++; if (SOMA !== null && conSoma[i]) SOMA[i] -= dHue[i]; gastar(i, cuando); anillo[(paso + (PR !== null ? PR[i] : pasosRetardo)) % anillo.length].push(i, fRap, fLen, fLN); for (let L = 0; L < listeners.length; L++) listeners[L](i, cuando, fRap, fLen) }
+---
+>   function emitir(i, cuando) { spikeCount[i]++; if (SOMA !== null && conSoma[i] && !(F2 !== null && F2.es[i])) SOMA[i] -= dHue[i]; gastar(i, cuando); anillo[(paso + (PR !== null ? PR[i] : pasosRetardo)) % anillo.length].push(i, fRap, fLen, fLN); for (let L = 0; L < listeners.length; L++) listeners[L](i, cuando, fRap, fLen) }
+579a584,607
+>   // ---- GANCHO DE LA FULL DEDICADA (fase 2; técnico del Equipo Full, 22/11/2026; plano informes/ingenieria-fase2.md §1.3). APAGADO POR DEFECTO: sin la opción
+>   //   `full2` (o con full2.idx vacío) F2 = null y NADA de esto interviene (igualdad bit a bit con el motor de partida, prueba I0).
+>   //   full2 = { idx: [neuronas], param: tabla de motor2/parametros-full2.json (ya pasada por full2.rPasivaPara) o lista por idx, dtSub (0,025), theta (0,5), modulo (opcional) }.
+>   //   Esas neuronas dejan de usar la neurona de umbral (membrana, adaptación A–F, disparo, segmento, rTotal…: se IGNORAN para ellas) y usan motor2/full2.js:
+>   //   reciben lo mismo que ya calcula el motor (A1/A3/A80 con su forma, A25, las conductancias inhibidoras GCd/GCr, GLd/GLr, GBd/GBr con su E, Igap, Iext + Iprop)
+>   //   y devuelven sus disparos con emitir(i, tn) (rejilla del motor). Nunca se duermen. V[i] (y V2/SOMA si existen) guarda el voltaje de las RAMAS (lo ven las
+>   //   uniones eléctricas y corriente(i)); v(i) da el cuerpo, vZona(i) la SIZ, v2(i) las ramas.
+>   let F2 = null
+>   if (full2 && full2.idx && full2.idx.length) {
+>     const mod = full2.modulo || require('./full2.js'), idx = Array.from(full2.idx)
+>     const pob = mod.crearPoblacion(idx, full2.param, { dt, dtSub: full2.dtSub ?? 0.025, theta: full2.theta ?? 0.5, tausExc: [TAU_SUBIDA, TAU_ACH, TAU_ACH_LENTA], tauInhI: TAU_INH, V0ref: idx.map(i => V0[i]), Enic: E_NICOTINICO })
+>     const es = new Uint8Array(N), sl = new Int32Array(N).fill(-1); idx.forEach((i, q) => { if (!(i >= 0 && i < N)) throw new Error('full2: índice fuera de rango ' + i); if (es[i]) throw new Error('full2: índice repetido ' + i); es[i] = 1; sl[i] = q; })
+>     F2 = { pob, es, sl, idx, ent: { Iel: 0, Igap: 0, exc: new Float64Array(3), inhI: 0, nCond: 0, cond: new Float64Array(18) }, version: pob.version }
+>     const pon = i => { const n = pob.neus[sl[i]], vr = n.V[n.M.kSin]; V[i] = vr; if (hayDos && dos[i]) V2[i] = vr; if (SOMA !== null && conSoma[i]) { SOMA[i] = vr; if (SOMA2 !== null) SOMA2[i] = vr } }
+>     F2.pon = pon; F2.despertar = () => { for (const i of idx) { pon(i); despertar(i) } }; F2.despertar() }
+>   function pasoF2(i, tn, a1, a3, a80, a25) {   // un paso del motor de una neurona full2
+>     const n = F2.pob.neus[F2.sl[i]], e = F2.ent; e.Iel = Iext[i] + Iprop[i]; e.Igap = Igap[i]; e.exc[0] = a1; e.exc[1] = a3; e.exc[2] = a80; e.inhI = a25; e.nCond = 0
+>     if (INH) { const c = e.cond, E = EClN[i]; let q = 0
+>       c[q++] = GCd[i]; c[q++] = iTC; c[q++] = E; c[q++] = GCr[i]; c[q++] = iTS; c[q++] = E
+>       if (GLd !== null) { c[q++] = GLd[i]; c[q++] = LL.td; c[q++] = E; c[q++] = GLr[i]; c[q++] = LL.tr; c[q++] = E }
+>       if (GBd !== null) { c[q++] = GBd[i]; c[q++] = bTC; c[q++] = EKB; c[q++] = GBr[i]; c[q++] = bTS; c[q++] = EKB }
+>       e.nCond = q / 3 }
+>     const k = n.paso(e); F2.pon(i)
+>     for (let r = 0; r < k; r++) emitir(i, tn) }
+616c644,645
+<       if (hayAd && conAd[i]) {
+---
+>       if (F2 !== null && F2.es[i]) pasoF2(i, tn, a1, a3, a80, a25)   // opción `full2` (gancho de la Full dedicada; sin ella F2 = null)
+>       else if (hayAd && conAd[i]) {
+628c657
+<       if (SOMA !== null && conSoma[i] && !dz) pasoSoma(i, a1, a3, a80, a25)
+---
+>       if (SOMA !== null && conSoma[i] && !dz && !(F2 !== null && F2.es[i])) pasoSoma(i, a1, a3, a80, a25)
+631c660
+<       if ((!KD || pend[i] === 0) && Iext[i] === 0 && Iprop[i] === 0 && Math.abs(Igap[i]) < EPS_I && !(tn < Ref[i]) && Math.abs(V[i] - V0[i]) < EPS_V && (!hayDos || !dos[i] || Math.abs(V2[i] - V0[i]) < EPS_V) && Math.abs(A1[i]) < EPS_I && Math.abs(A3[i]) < EPS_I && Math.abs(A80[i]) < EPS_I && Math.abs(A25[i]) < EPS_I && (!hayAd || !conAd[i] || adQuieta(i)) && (!INH || !inhActiva(i)) && (SOMA === null || !conSoma[i] || somaQuieta(i))) {
+---
+>       if ((F2 === null || !F2.es[i]) && (!KD || pend[i] === 0) && Iext[i] === 0 && Iprop[i] === 0 && Math.abs(Igap[i]) < EPS_I && !(tn < Ref[i]) && Math.abs(V[i] - V0[i]) < EPS_V && (!hayDos || !dos[i] || Math.abs(V2[i] - V0[i]) < EPS_V) && Math.abs(A1[i]) < EPS_I && Math.abs(A3[i]) < EPS_I && Math.abs(A80[i]) < EPS_I && Math.abs(A25[i]) < EPS_I && (!hayAd || !conAd[i] || adQuieta(i)) && (!INH || !inhActiva(i)) && (SOMA === null || !conSoma[i] || somaQuieta(i))) {
+647,648c676,677
+<     v: i => (SOMA !== null && conSoma[i] ? SOMA[i] : V[i]),                // voltaje que ve el electrodo (parte cercana; con la opción `disparo`, el soma)
+<     vZona: i => V[i],                                                      // voltaje de la zona de disparo (la variable que integra y se reinicia)
+---
+>     v: i => (F2 !== null && F2.es[i] ? F2.pob.neus[F2.sl[i]].V[F2.pob.neus[F2.sl[i]].M.kEl] : SOMA !== null && conSoma[i] ? SOMA[i] : V[i]),                // voltaje que ve el electrodo (parte cercana; con la opción `disparo`, el soma)
+>     vZona: i => (F2 !== null && F2.es[i] ? F2.pob.neus[F2.sl[i]].V[F2.pob.neus[F2.sl[i]].M.kDis] : V[i]),                                                      // voltaje de la zona de disparo (la variable que integra y se reinicia)
+650c679,683
+<     v2: i => (hayDos && dos[i] ? V2[i] : V[i]),                            // voltaje del resto de la neurona
+---
+>     v2: i => (F2 !== null && F2.es[i] ? F2.pob.neus[F2.sl[i]].V[F2.pob.neus[F2.sl[i]].M.kSin] : hayDos && dos[i] ? V2[i] : V[i]),
+>     // opción full2 (solo lectura): voltaje de cada compartimento, corrientes y compuertas (con el P usado), instantes exactos de los cruces, versión de full2.js
+>     full2: i => { if (F2 === null || !F2.es[i]) return null; const n = F2.pob.neus[F2.sl[i]]; return { version: F2.version, V: Object.fromEntries(n.M.nom.map((nm, k) => [nm, n.V[k]])), corrientes: n.corrientes(), cruces: n.tCruces.slice(), reposo: Array.from(n.Vreposo) } },
+>     // corriente en un compartimento de una neurona full2 ('cuerpo' | 'siz' | 'ramas'); 'electrodo' = setCurrent
+>     setCurrentEn(i, donde, pA) { if (donde === 'electrodo') return this.setCurrent(i, pA); if (!(F2 !== null && F2.es[i])) throw new Error('setCurrentEn: en este motor solo para neuronas full2 (o «electrodo»)'); const n = F2.pob.neus[F2.sl[i]]; n.Isitio[n.M.ix(donde)] = pA },                            // voltaje del resto de la neurona
+659c692
+<     reset() { V.set(V0); if (hayDos) V2.set(V0); if (SOMA !== null) { SOMA.set(V0); if (SOMA2 !== null) SOMA2.set(V0) } Iext.fill(0); Ref.fill(-1); A1.fill(0); A3.fill(0); A80.fill(0); A25.fill(0); if (INH) { GCd.fill(0); GCr.fill(0); if (GLd !== null) { GLd.fill(0); GLr.fill(0); FLL.fill(1); TLL.fill(-1e12) } if (GBd !== null) { GBd.fill(0); GBr.fill(0) } } slot.fill(-1); nD = 0; anillo.forEach(a => { a.length = 0 }); spikeCount.fill(0); Xa.fill(1); Xb.fill(1); if (Xr) Xr.fill(ORNres.N); if (Dd) Dd.fill(1); Tult.fill(-1e12); if (XLN) XLN.fill(1); preInicio(); Igap.fill(0); if (hayAd) for (let i = 0; i < N; i++) adReposo(i); if (pend) pend.fill(0); if (KD) { enRel.fill(0); cubos.forEach(c => { c.length = 0 }); nRel = 0 } t = 0; paso = 0; despertarPropias() },
+---
+>     reset() { V.set(V0); if (hayDos) V2.set(V0); if (SOMA !== null) { SOMA.set(V0); if (SOMA2 !== null) SOMA2.set(V0) } Iext.fill(0); Ref.fill(-1); A1.fill(0); A3.fill(0); A80.fill(0); A25.fill(0); if (INH) { GCd.fill(0); GCr.fill(0); if (GLd !== null) { GLd.fill(0); GLr.fill(0); FLL.fill(1); TLL.fill(-1e12) } if (GBd !== null) { GBd.fill(0); GBr.fill(0) } } slot.fill(-1); nD = 0; anillo.forEach(a => { a.length = 0 }); spikeCount.fill(0); Xa.fill(1); Xb.fill(1); if (Xr) Xr.fill(ORNres.N); if (Dd) Dd.fill(1); Tult.fill(-1e12); if (XLN) XLN.fill(1); preInicio(); Igap.fill(0); if (hayAd) for (let i = 0; i < N; i++) adReposo(i); if (pend) pend.fill(0); if (KD) { enRel.fill(0); cubos.forEach(c => { c.length = 0 }); nRel = 0 } t = 0; paso = 0; despertarPropias(); if (F2 !== null) { for (const n of F2.pob.neus) n.reposo(); F2.despertar() } },
+663c696
+<     membrana: i => (hayDos && dos[i]
+---
+>     membrana: i => (F2 !== null && F2.es[i] ? (n => ({ partes: n.M.nc, full2: F2.version, nombres: n.M.nom, C_pF: Array.from(n.M.C), uniones_nS: Array.from(n.M.gu), fuga_nS: Array.from(n.M.gL), reposo_mV: Array.from(n.Vreposo), ignorado: 'membrana de la tabla de uso, adaptación A–F, umbral y disparo de esta neurona' }))(F2.pob.neus[F2.sl[i]]) : hayDos && dos[i]

@@ -1,0 +1,11 @@
+# Detalles del banco para la réplica de POBLACIÓN (regla v6 del director, 20261122-022434). Escritos ANTES de correr.
+
+*Banco, hora en el nombre. Motor 2a173a72. Sin ruido. C absoluta; V1 (curva de Wang) y las 4 admisibles (lenta de DUM).*
+
+1. **Tabla base → efectivo** por (variante, A): protocolo de Seki del banco (`banco_seki.js`: misma célula, EK −84,9, partida −63,8 con corriente fija, ΔI 8 pA, pulsos de 3 s cada 11 s, umbral efectivo = media del primer trazo con disparo), umbral base de −60 a −20 mV de 1 en 1, sin ruido.
+2. **Conversión de un umbral efectivo θ a base:** recorriendo la tabla de la base más baja a la más alta, la primera pareja de bases consecutivas cuyos efectivos encierran θ; interpolación lineal entre ellas. Si θ cae fuera del rango de la tabla, se usa el extremo (−60 o −20) y se cuenta cuántas células lo necesitaron.
+3. **Rejilla de células:** como sin ruido la célula depende solo de su umbral base, se simula una rejilla de umbrales base de −60 a −20 cada 0,5 mV ⚪ (resolución ≪ DE 7,9) y cada célula de la población toma la curva del umbral de la rejilla más cercano.
+4. **Escalones de cada célula:** serie creciente desde la partida, potenciales de base (sin disparos) −50, −42,5, −35, −27,5, −20, −12,5 mV sin corregir (saltos de 7,5 mV, decide); corriente de cada potencial por bisección sin disparos (rejilla de 2,5 mV de −50 a −10, calculada una vez). Pulsos de 3 s con 11 s entre pulsos, empezando con la célula asentada 8 s. Información: saltos de 5 y de 10 mV (misma rejilla).
+5. **Por célula:** inicial = disparos en [t₁, t₁ + 0,2 s) / 0,2 (0 sin disparo); tardía = [2,0; 2,2) s / 0,2. Interpolación lineal en el potencial (sin corregir) a −50, −45 … −15. Media de las 6 células de cada réplica.
+6. **Población:** 50 réplicas × 6 células; umbral efectivo de cada célula ~ N(−36,0; 7,9) con generador fijo (mulberry32, semilla 20261122 + réplica), el mismo para todas las variantes y A.
+7. **Calibración (inicial):** E(A) = media sobre los 8 puntos del error relativo al cuadrado entre la MEDIANA de las 50 réplicas y D4 ■ (puntos con 0 Hz: (f/f_ref)², f_ref = 1,05 Hz). **Margen de A = A cuyas réplicas (p5–p95) contienen la real en ≥ 6 de los 8 puntos.** Malla 0,25 · 0,5 · 1 · 2 · 3 · 4 · 6 · 8 · 12 · 20 (ampliable a 0,1 y 50 si el mejor E cae en un borde). Comprobación: la tardía □ igual, sin tocar A.

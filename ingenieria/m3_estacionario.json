@@ -1,0 +1,1054 @@
+{
+ "fecha": "2026-11-28T16:48:02.417Z",
+ "guion": "ingenieria/m3_estacionario.js",
+ "contexto": "3c (EK −97,9; aislada, sin ruido)",
+ "candidatos": [
+  {
+   "nombre": "finalista v6t_R200_na60_k150 (TEH1-s)",
+   "parametros": "entrega/full-v2/parametros.json",
+   "pasivo": {
+    "tau": 26.504732863194832,
+    "E": -65.37193298339844,
+    "de": "banco/resultados/f2c_v6_v6t_R200_na60_k150_pdV_dur3_20261127-030252-ac1a99.json (= …v9a_K70_t230…574f1b, …v9b_sk3nS…dfd959)"
+   },
+   "reposo_soma_mV": -65,
+   "reposo_zona_mV": -65.011,
+   "disponibilidad": [
+    {
+     "V_soma": -65,
+     "h_inf": 0.985,
+     "s_inf_s1_igual_s2": 0.723,
+     "hs_formula": 0.712,
+     "V_zona": -65.01,
+     "hs_zona": 0.712,
+     "gNa_disponible_nS": 425.7,
+     "I_soma_pA": 0
+    },
+    {
+     "V_soma": -61.8,
+     "h_inf": 0.974,
+     "s_inf_s1_igual_s2": 0.579,
+     "hs_formula": 0.564,
+     "V_zona": -63.09,
+     "hs_zona": 0.629,
+     "gNa_disponible_nS": 376,
+     "I_soma_pA": 15.9
+    },
+    {
+     "V_soma": -59.4,
+     "h_inf": 0.962,
+     "s_inf_s1_igual_s2": 0.46,
+     "hs_formula": 0.443,
+     "V_zona": -61.64,
+     "hs_zona": 0.561,
+     "gNa_disponible_nS": 335.1,
+     "I_soma_pA": 27.7
+    },
+    {
+     "V_soma": -47.5,
+     "h_inf": 0.777,
+     "s_inf_s1_igual_s2": 0.073,
+     "hs_formula": 0.057,
+     "V_zona": -54.49,
+     "hs_zona": 0.263,
+     "gNa_disponible_nS": 156.9,
+     "I_soma_pA": 87.4
+    },
+    {
+     "V_soma": -45.3,
+     "h_inf": 0.708,
+     "s_inf_s1_igual_s2": 0.048,
+     "hs_formula": 0.034,
+     "V_zona": -53.17,
+     "hs_zona": 0.226,
+     "gNa_disponible_nS": 135,
+     "I_soma_pA": 98.9
+    },
+    {
+     "V_soma": -43,
+     "h_inf": 0.622,
+     "s_inf_s1_igual_s2": 0.031,
+     "hs_formula": 0.019,
+     "V_zona": -51.81,
+     "hs_zona": 0.193,
+     "gNa_disponible_nS": 115.6,
+     "I_soma_pA": 111.2
+    },
+    {
+     "V_soma": -23.6,
+     "h_inf": 0.061,
+     "s_inf_s1_igual_s2": 0.00066,
+     "hs_formula": 0.00004,
+     "V_zona": -40.69,
+     "hs_zona": 0.059,
+     "gNa_disponible_nS": 35.2,
+     "I_soma_pA": 230.4
+    }
+   ],
+   "gNa_total_zona_nS": 597,
+   "manera_b_corriente_pA": 98.92,
+   "manera_a_sello_nS": 2.184,
+   "manera_a_R_sello_MOhm": 458,
+   "comprobacion_45": {
+    "a_V_soma": -45.3,
+    "b_V_soma": -45.3,
+    "V_zona": -53.17
+   },
+   "espera": {
+    "s_inf_45": 0.048,
+    "s2_tras_12s": 0.072,
+    "s_total_tras_12s": 0.053,
+    "s_total_tras_20s": 0.049,
+    "exceso_12s_pct": 9.3
+   },
+   "R_efectiva_MOhm": {
+    "reposo_65_eq": 200.9,
+    "reposo_65_s_congelada": 204.7,
+    "b_45_eq": 189.7,
+    "b_45_s_congelada": 238.2,
+    "a_45_eq": 134.1,
+    "a_45_s_congelada": 156.7
+   },
+   "P2_38": {
+    "g_derivacion_para_46MOhm_nS": 16.76,
+    "reposo_con_ella_mV": -65.29,
+    "misma_g_hacia_0mV_reposo_mV": -17.33
+   },
+   "umbral": {
+    "eq_desde_65": {
+     "hay": false,
+     "I_max_en_rango_pA": 484.6,
+     "Vhasta": -5
+    },
+    "s_desde_65": {
+     "hay": true,
+     "V_soma": -50,
+     "I_pA": 53,
+     "V_zona": -55.22
+    },
+    "hs_desde_65": {
+     "hay": true,
+     "V_soma": -51.5,
+     "I_pA": 47.5,
+     "V_zona": -56.16
+    },
+    "b_s_desde_45": {
+     "hay": true,
+     "V_soma": -34.3,
+     "I_pA": 129.8,
+     "V_zona": -45.14
+    },
+    "b_hs_desde_45": {
+     "hay": true,
+     "V_soma": -39.3,
+     "I_pA": 112.1,
+     "V_zona": -48.81
+    },
+    "a_s_desde_45": {
+     "hay": true,
+     "V_soma": -33.8,
+     "I_pA": 55.8,
+     "V_zona": -44.58
+    },
+    "a_hs_desde_45": {
+     "hay": true,
+     "V_soma": -38.3,
+     "I_pA": 27.6,
+     "V_zona": -47.91
+    }
+   },
+   "escalon_necesario_pA": {
+    "s_desde_65": 53,
+    "hs_desde_65": 47.5,
+    "b_s": 30.9,
+    "b_hs": 13.2,
+    "a_s": 55.8,
+    "a_hs": 27.6
+   },
+   "meseta": {
+    "a_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.21,
+     "eq_soma": -32.46,
+     "eq_zona": -45.66,
+     "hs_zona_eq": 0.099,
+     "m3_zona_eq": 0.022,
+     "res": 3.1e-10
+    },
+    "b_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -28,
+     "eq_zona": -43.13,
+     "hs_zona_eq": 0.076,
+     "m3_zona_eq": 0.046,
+     "res": 8.8e-11
+    },
+    "a_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -29.47,
+     "eq_zona": -43.96,
+     "hs_zona_eq": 0.083,
+     "m3_zona_eq": 0.036,
+     "res": 5.5e-10
+    },
+    "b_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -24.45,
+     "eq_zona": -41.16,
+     "hs_zona_eq": 0.062,
+     "m3_zona_eq": 0.078,
+     "res": 7.9e-11
+    },
+    "dV_desde_65_100pA_s_congelada": {
+     "soma": -53,
+     "zona": -53.17
+    }
+   },
+   "conductancias_65": {
+    "shab": {
+     "g_nS": 0.027,
+     "I_pA": 0.87,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 2.6e-9,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 3.1e-12,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.039,
+     "I_pA": -4.26,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 3.39,
+     "empuja_hacia_mV": -65.4
+    }
+   },
+   "conductancias_45": {
+    "shab": {
+     "g_nS": 0.106,
+     "I_pA": 4.85,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 0.0000071,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 7.7e-8,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.14,
+     "I_pA": -13.62,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 107.69,
+     "empuja_hacia_mV": -65.4
+    }
+   }
+  },
+  {
+   "nombre": "V9-A K70 τ230 (TEH1-s)",
+   "parametros": "entrega/full-v2/alternativas/v9a_K70_t230/parametros.json",
+   "pasivo": {
+    "tau": 26.504732863194832,
+    "E": -65.37193298339844,
+    "de": "banco/resultados/f2c_v6_v6t_R200_na60_k150_pdV_dur3_20261127-030252-ac1a99.json (= …v9a_K70_t230…574f1b, …v9b_sk3nS…dfd959)"
+   },
+   "reposo_soma_mV": -65,
+   "reposo_zona_mV": -65.011,
+   "disponibilidad": [
+    {
+     "V_soma": -65,
+     "h_inf": 0.985,
+     "s_inf_s1_igual_s2": 0.723,
+     "hs_formula": 0.712,
+     "V_zona": -65.01,
+     "hs_zona": 0.712,
+     "gNa_disponible_nS": 425.7,
+     "I_soma_pA": 0
+    },
+    {
+     "V_soma": -61.8,
+     "h_inf": 0.974,
+     "s_inf_s1_igual_s2": 0.579,
+     "hs_formula": 0.564,
+     "V_zona": -63.09,
+     "hs_zona": 0.629,
+     "gNa_disponible_nS": 376,
+     "I_soma_pA": 15.9
+    },
+    {
+     "V_soma": -59.4,
+     "h_inf": 0.962,
+     "s_inf_s1_igual_s2": 0.46,
+     "hs_formula": 0.443,
+     "V_zona": -61.64,
+     "hs_zona": 0.561,
+     "gNa_disponible_nS": 335.1,
+     "I_soma_pA": 27.7
+    },
+    {
+     "V_soma": -47.5,
+     "h_inf": 0.777,
+     "s_inf_s1_igual_s2": 0.073,
+     "hs_formula": 0.057,
+     "V_zona": -54.49,
+     "hs_zona": 0.263,
+     "gNa_disponible_nS": 156.9,
+     "I_soma_pA": 87.4
+    },
+    {
+     "V_soma": -45.3,
+     "h_inf": 0.708,
+     "s_inf_s1_igual_s2": 0.048,
+     "hs_formula": 0.034,
+     "V_zona": -53.17,
+     "hs_zona": 0.226,
+     "gNa_disponible_nS": 135,
+     "I_soma_pA": 98.9
+    },
+    {
+     "V_soma": -43,
+     "h_inf": 0.622,
+     "s_inf_s1_igual_s2": 0.031,
+     "hs_formula": 0.019,
+     "V_zona": -51.81,
+     "hs_zona": 0.193,
+     "gNa_disponible_nS": 115.6,
+     "I_soma_pA": 111.2
+    },
+    {
+     "V_soma": -23.6,
+     "h_inf": 0.061,
+     "s_inf_s1_igual_s2": 0.00066,
+     "hs_formula": 0.00004,
+     "V_zona": -40.69,
+     "hs_zona": 0.059,
+     "gNa_disponible_nS": 35.2,
+     "I_soma_pA": 230.4
+    }
+   ],
+   "gNa_total_zona_nS": 597,
+   "manera_b_corriente_pA": 98.92,
+   "manera_a_sello_nS": 2.184,
+   "manera_a_R_sello_MOhm": 458,
+   "comprobacion_45": {
+    "a_V_soma": -45.3,
+    "b_V_soma": -45.3,
+    "V_zona": -53.17
+   },
+   "espera": {
+    "s_inf_45": 0.048,
+    "s2_tras_12s": 0.072,
+    "s_total_tras_12s": 0.053,
+    "s_total_tras_20s": 0.049,
+    "exceso_12s_pct": 9.3
+   },
+   "R_efectiva_MOhm": {
+    "reposo_65_eq": 200.9,
+    "reposo_65_s_congelada": 204.7,
+    "b_45_eq": 189.7,
+    "b_45_s_congelada": 238.2,
+    "a_45_eq": 134.1,
+    "a_45_s_congelada": 156.7
+   },
+   "P2_38": {
+    "g_derivacion_para_46MOhm_nS": 16.76,
+    "reposo_con_ella_mV": -65.29,
+    "misma_g_hacia_0mV_reposo_mV": -17.33
+   },
+   "umbral": {
+    "eq_desde_65": {
+     "hay": false,
+     "I_max_en_rango_pA": 484.6,
+     "Vhasta": -5
+    },
+    "s_desde_65": {
+     "hay": true,
+     "V_soma": -50,
+     "I_pA": 53,
+     "V_zona": -55.22
+    },
+    "hs_desde_65": {
+     "hay": true,
+     "V_soma": -51.5,
+     "I_pA": 47.5,
+     "V_zona": -56.16
+    },
+    "b_s_desde_45": {
+     "hay": true,
+     "V_soma": -34.3,
+     "I_pA": 129.8,
+     "V_zona": -45.14
+    },
+    "b_hs_desde_45": {
+     "hay": true,
+     "V_soma": -39.3,
+     "I_pA": 112.1,
+     "V_zona": -48.81
+    },
+    "a_s_desde_45": {
+     "hay": true,
+     "V_soma": -33.8,
+     "I_pA": 55.8,
+     "V_zona": -44.58
+    },
+    "a_hs_desde_45": {
+     "hay": true,
+     "V_soma": -38.3,
+     "I_pA": 27.6,
+     "V_zona": -47.91
+    }
+   },
+   "escalon_necesario_pA": {
+    "s_desde_65": 53,
+    "hs_desde_65": 47.5,
+    "b_s": 30.9,
+    "b_hs": 13.2,
+    "a_s": 55.8,
+    "a_hs": 27.6
+   },
+   "meseta": {
+    "a_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.21,
+     "eq_soma": -32.46,
+     "eq_zona": -45.66,
+     "hs_zona_eq": 0.099,
+     "m3_zona_eq": 0.022,
+     "res": 3.1e-10
+    },
+    "b_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -28,
+     "eq_zona": -43.13,
+     "hs_zona_eq": 0.076,
+     "m3_zona_eq": 0.046,
+     "res": 8.8e-11
+    },
+    "a_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -29.47,
+     "eq_zona": -43.96,
+     "hs_zona_eq": 0.083,
+     "m3_zona_eq": 0.036,
+     "res": 5.5e-10
+    },
+    "b_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -24.45,
+     "eq_zona": -41.16,
+     "hs_zona_eq": 0.062,
+     "m3_zona_eq": 0.078,
+     "res": 7.9e-11
+    },
+    "dV_desde_65_100pA_s_congelada": {
+     "soma": -53,
+     "zona": -53.17
+    }
+   },
+   "conductancias_65": {
+    "shab": {
+     "g_nS": 0.027,
+     "I_pA": 0.87,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 2.6e-9,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 3.1e-12,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.039,
+     "I_pA": -4.26,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 3.39,
+     "empuja_hacia_mV": -65.4
+    }
+   },
+   "conductancias_45": {
+    "shab": {
+     "g_nS": 0.106,
+     "I_pA": 4.85,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 0.0000071,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 7.7e-8,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.14,
+     "I_pA": -13.62,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 107.69,
+     "empuja_hacia_mV": -65.4
+    }
+   }
+  },
+  {
+   "nombre": "V9-B SK 3 nS (TEH1-s)",
+   "parametros": "entrega/full-v2/alternativas/v9b_sk3nS/parametros.json",
+   "pasivo": {
+    "tau": 26.504732863194832,
+    "E": -65.37193298339844,
+    "de": "banco/resultados/f2c_v6_v6t_R200_na60_k150_pdV_dur3_20261127-030252-ac1a99.json (= …v9a_K70_t230…574f1b, …v9b_sk3nS…dfd959)"
+   },
+   "reposo_soma_mV": -65,
+   "reposo_zona_mV": -65.011,
+   "disponibilidad": [
+    {
+     "V_soma": -65,
+     "h_inf": 0.985,
+     "s_inf_s1_igual_s2": 0.723,
+     "hs_formula": 0.712,
+     "V_zona": -65.01,
+     "hs_zona": 0.712,
+     "gNa_disponible_nS": 425.7,
+     "I_soma_pA": 0
+    },
+    {
+     "V_soma": -61.8,
+     "h_inf": 0.974,
+     "s_inf_s1_igual_s2": 0.579,
+     "hs_formula": 0.564,
+     "V_zona": -63.09,
+     "hs_zona": 0.629,
+     "gNa_disponible_nS": 376,
+     "I_soma_pA": 15.9
+    },
+    {
+     "V_soma": -59.4,
+     "h_inf": 0.962,
+     "s_inf_s1_igual_s2": 0.46,
+     "hs_formula": 0.443,
+     "V_zona": -61.64,
+     "hs_zona": 0.561,
+     "gNa_disponible_nS": 335.1,
+     "I_soma_pA": 27.7
+    },
+    {
+     "V_soma": -47.5,
+     "h_inf": 0.777,
+     "s_inf_s1_igual_s2": 0.073,
+     "hs_formula": 0.057,
+     "V_zona": -54.49,
+     "hs_zona": 0.263,
+     "gNa_disponible_nS": 156.9,
+     "I_soma_pA": 87.4
+    },
+    {
+     "V_soma": -45.3,
+     "h_inf": 0.708,
+     "s_inf_s1_igual_s2": 0.048,
+     "hs_formula": 0.034,
+     "V_zona": -53.17,
+     "hs_zona": 0.226,
+     "gNa_disponible_nS": 135,
+     "I_soma_pA": 98.9
+    },
+    {
+     "V_soma": -43,
+     "h_inf": 0.622,
+     "s_inf_s1_igual_s2": 0.031,
+     "hs_formula": 0.019,
+     "V_zona": -51.81,
+     "hs_zona": 0.193,
+     "gNa_disponible_nS": 115.6,
+     "I_soma_pA": 111.2
+    },
+    {
+     "V_soma": -23.6,
+     "h_inf": 0.061,
+     "s_inf_s1_igual_s2": 0.00066,
+     "hs_formula": 0.00004,
+     "V_zona": -40.69,
+     "hs_zona": 0.059,
+     "gNa_disponible_nS": 35.2,
+     "I_soma_pA": 230.4
+    }
+   ],
+   "gNa_total_zona_nS": 597,
+   "manera_b_corriente_pA": 98.92,
+   "manera_a_sello_nS": 2.184,
+   "manera_a_R_sello_MOhm": 458,
+   "comprobacion_45": {
+    "a_V_soma": -45.3,
+    "b_V_soma": -45.3,
+    "V_zona": -53.17
+   },
+   "espera": {
+    "s_inf_45": 0.048,
+    "s2_tras_12s": 0.072,
+    "s_total_tras_12s": 0.053,
+    "s_total_tras_20s": 0.049,
+    "exceso_12s_pct": 9.3
+   },
+   "R_efectiva_MOhm": {
+    "reposo_65_eq": 200.9,
+    "reposo_65_s_congelada": 204.7,
+    "b_45_eq": 189.7,
+    "b_45_s_congelada": 238.2,
+    "a_45_eq": 134.1,
+    "a_45_s_congelada": 156.7
+   },
+   "P2_38": {
+    "g_derivacion_para_46MOhm_nS": 16.76,
+    "reposo_con_ella_mV": -65.29,
+    "misma_g_hacia_0mV_reposo_mV": -17.33
+   },
+   "umbral": {
+    "eq_desde_65": {
+     "hay": false,
+     "I_max_en_rango_pA": 484.6,
+     "Vhasta": -5
+    },
+    "s_desde_65": {
+     "hay": true,
+     "V_soma": -50,
+     "I_pA": 53,
+     "V_zona": -55.22
+    },
+    "hs_desde_65": {
+     "hay": true,
+     "V_soma": -51.5,
+     "I_pA": 47.5,
+     "V_zona": -56.16
+    },
+    "b_s_desde_45": {
+     "hay": true,
+     "V_soma": -34.3,
+     "I_pA": 129.8,
+     "V_zona": -45.14
+    },
+    "b_hs_desde_45": {
+     "hay": true,
+     "V_soma": -39.3,
+     "I_pA": 112.1,
+     "V_zona": -48.81
+    },
+    "a_s_desde_45": {
+     "hay": true,
+     "V_soma": -33.8,
+     "I_pA": 55.8,
+     "V_zona": -44.58
+    },
+    "a_hs_desde_45": {
+     "hay": true,
+     "V_soma": -38.3,
+     "I_pA": 27.6,
+     "V_zona": -47.91
+    }
+   },
+   "escalon_necesario_pA": {
+    "s_desde_65": 53,
+    "hs_desde_65": 47.5,
+    "b_s": 30.9,
+    "b_hs": 13.2,
+    "a_s": 55.8,
+    "a_hs": 27.6
+   },
+   "meseta": {
+    "a_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.21,
+     "eq_soma": -32.46,
+     "eq_zona": -45.66,
+     "hs_zona_eq": 0.099,
+     "m3_zona_eq": 0.022,
+     "res": 3.1e-10
+    },
+    "b_100pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -28,
+     "eq_zona": -43.13,
+     "hs_zona_eq": 0.076,
+     "m3_zona_eq": 0.046,
+     "res": 8.8e-11
+    },
+    "a_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -29.47,
+     "eq_zona": -43.96,
+     "hs_zona_eq": 0.083,
+     "m3_zona_eq": 0.036,
+     "res": 5.5e-10
+    },
+    "b_125pA": {
+     "s_congelada_soma": -36.3,
+     "s_congelada_zona": -44.17,
+     "eq_soma": -24.45,
+     "eq_zona": -41.16,
+     "hs_zona_eq": 0.062,
+     "m3_zona_eq": 0.078,
+     "res": 7.9e-11
+    },
+    "dV_desde_65_100pA_s_congelada": {
+     "soma": -53,
+     "zona": -53.17
+    }
+   },
+   "conductancias_65": {
+    "shab": {
+     "g_nS": 0.027,
+     "I_pA": 0.87,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 2.6e-9,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 3.1e-12,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.039,
+     "I_pA": -4.26,
+     "empuja_hacia_mV": 45
+    },
+    "kca_A": {
+     "g_nS": 0,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 3.39,
+     "empuja_hacia_mV": -65.4
+    }
+   },
+   "conductancias_45": {
+    "shab": {
+     "g_nS": 0.106,
+     "I_pA": 4.85,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 0.0000071,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 7.7e-8,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.14,
+     "I_pA": -13.62,
+     "empuja_hacia_mV": 45
+    },
+    "kca_A": {
+     "g_nS": 0,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "fuga": {
+     "g_nS": 18.777,
+     "I_pA": 107.69,
+     "empuja_hacia_mV": -65.4
+    }
+   }
+  },
+  {
+   "nombre": "control v6 (s∞ Wang)",
+   "parametros": "candidatos/v6_wang/parametros.json",
+   "pasivo": {
+    "tau": 25.243947007885016,
+    "E": -65.5172348022461,
+    "de": "banco/resultados/f2c_v6_v6_pdV_dur3_20261127-001848-2a50b7.json"
+   },
+   "reposo_soma_mV": -65,
+   "reposo_zona_mV": -65.016,
+   "disponibilidad": [
+    {
+     "V_soma": -65,
+     "h_inf": 0.985,
+     "s_inf_s1_igual_s2": 0.975,
+     "hs_formula": 0.96,
+     "V_zona": -65.02,
+     "hs_zona": 0.96,
+     "gNa_disponible_nS": 573.7,
+     "I_soma_pA": 0
+    },
+    {
+     "V_soma": -61.8,
+     "h_inf": 0.974,
+     "s_inf_s1_igual_s2": 0.956,
+     "hs_formula": 0.932,
+     "V_zona": -63.06,
+     "hs_zona": 0.945,
+     "gNa_disponible_nS": 564.6,
+     "I_soma_pA": 15.2
+    },
+    {
+     "V_soma": -59.4,
+     "h_inf": 0.962,
+     "s_inf_s1_igual_s2": 0.935,
+     "hs_formula": 0.899,
+     "V_zona": -61.57,
+     "hs_zona": 0.929,
+     "gNa_disponible_nS": 555.1,
+     "I_soma_pA": 25.9
+    },
+    {
+     "V_soma": -47.5,
+     "h_inf": 0.777,
+     "s_inf_s1_igual_s2": 0.631,
+     "hs_formula": 0.49,
+     "V_zona": -53.01,
+     "hs_zona": 0.724,
+     "gNa_disponible_nS": 432.7,
+     "I_soma_pA": 50.9
+    },
+    {
+     "V_soma": -45.3,
+     "h_inf": 0.708,
+     "s_inf_s1_igual_s2": 0.536,
+     "hs_formula": 0.379,
+     "V_zona": -50.39,
+     "hs_zona": 0.618,
+     "gNa_disponible_nS": 369.1,
+     "I_soma_pA": 42.4
+    },
+    {
+     "V_soma": -43,
+     "h_inf": 0.622,
+     "s_inf_s1_igual_s2": 0.433,
+     "hs_formula": 0.27,
+     "V_zona": -50.11,
+     "hs_zona": 0.603,
+     "gNa_disponible_nS": 360.3,
+     "I_soma_pA": 81.4
+    },
+    {
+     "V_soma": -23.6,
+     "h_inf": 0.061,
+     "s_inf_s1_igual_s2": 0.023,
+     "hs_formula": 0.0014,
+     "V_zona": -46.51,
+     "hs_zona": 0.507,
+     "gNa_disponible_nS": 303.2,
+     "I_soma_pA": 498.4
+    }
+   ],
+   "gNa_total_zona_nS": 597,
+   "manera_b_corriente_pA": 42.44,
+   "manera_a_sello_nS": 0.937,
+   "manera_a_R_sello_MOhm": 1067,
+   "comprobacion_45": {
+    "a_V_soma": -45.3,
+    "b_V_soma": -45.3,
+    "V_zona": -50.39
+   },
+   "espera": {
+    "s_inf_45": 0.536,
+    "s2_tras_12s": 0.551,
+    "s_total_tras_12s": 0.539,
+    "s_total_tras_20s": 0.536,
+    "exceso_12s_pct": 0.5
+   },
+   "R_efectiva_MOhm": {
+    "reposo_65_eq": 204.6,
+    "reposo_65_s_congelada": 205,
+    "b_45_eq": -78.1,
+    "b_45_s_congelada": 179.7,
+    "a_45_eq": -85,
+    "a_45_s_congelada": 284.2
+   },
+   "P2_38": {
+    "g_derivacion_para_46MOhm_nS": 16.82,
+    "reposo_con_ella_mV": -65.4,
+    "misma_g_hacia_0mV_reposo_mV": -50
+   },
+   "umbral": {
+    "eq_desde_65": {
+     "hay": true,
+     "V_soma": -49.25,
+     "I_pA": 52.2,
+     "V_zona": -54.53
+    },
+    "s_desde_65": {
+     "hay": true,
+     "V_soma": -51.75,
+     "I_pA": 45.6,
+     "V_zona": -56.3
+    },
+    "hs_desde_65": {
+     "hay": true,
+     "V_soma": -53,
+     "I_pA": 41.1,
+     "V_zona": -57.08
+    },
+    "b_s_desde_45": {
+     "hay": true,
+     "V_soma": -45.3,
+     "I_pA": 48.1,
+     "V_zona": -51.06
+    },
+    "b_hs_desde_45": {
+     "hay": true,
+     "V_soma": -45.3,
+     "I_pA": 54.1,
+     "V_zona": -51.63
+    },
+    "a_s_desde_45": {
+     "hay": true,
+     "V_soma": -45.3,
+     "I_pA": 5.7,
+     "V_zona": -51.06
+    },
+    "a_hs_desde_45": {
+     "hay": true,
+     "V_soma": -45.3,
+     "I_pA": 11.7,
+     "V_zona": -51.63
+    }
+   },
+   "escalon_necesario_pA": {
+    "s_desde_65": 45.6,
+    "hs_desde_65": 41.1,
+    "b_s": 5.7,
+    "b_hs": 11.7,
+    "a_s": 5.7,
+    "a_hs": 11.7
+   },
+   "meseta": {
+    "a_100pA": {
+     "s_congelada_soma": -43.8,
+     "s_congelada_zona": -49.79,
+     "eq_soma": -45.3,
+     "eq_zona": -50.39,
+     "hs_zona_eq": 0.618,
+     "m3_zona_eq": 0.0035,
+     "res": 100
+    },
+    "b_100pA": {
+     "s_congelada_soma": -43.8,
+     "s_congelada_zona": -49.79,
+     "eq_soma": -45.3,
+     "eq_zona": -50.39,
+     "hs_zona_eq": 0.618,
+     "m3_zona_eq": 0.0035,
+     "res": 100
+    },
+    "a_125pA": {
+     "s_congelada_soma": -43.8,
+     "s_congelada_zona": -49.79,
+     "eq_soma": -45.3,
+     "eq_zona": -50.39,
+     "hs_zona_eq": 0.618,
+     "m3_zona_eq": 0.0035,
+     "res": 130
+    },
+    "b_125pA": {
+     "s_congelada_soma": -43.8,
+     "s_congelada_zona": -49.79,
+     "eq_soma": -45.3,
+     "eq_zona": -50.39,
+     "hs_zona_eq": 0.618,
+     "m3_zona_eq": 0.0035,
+     "res": 130
+    },
+    "dV_desde_65_100pA_s_congelada": {
+     "soma": -50,
+     "zona": -54.46
+    }
+   },
+   "conductancias_65": {
+    "shab": {
+     "g_nS": 0.027,
+     "I_pA": 0.87,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 2.6e-9,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 3.1e-12,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 0.052,
+     "I_pA": -5.74,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 19.715,
+     "I_pA": 4.86,
+     "empuja_hacia_mV": -65.5
+    }
+   },
+   "conductancias_45": {
+    "shab": {
+     "g_nS": 0.129,
+     "I_pA": 6.24,
+     "empuja_hacia_mV": -97.9
+    },
+    "shaker": {
+     "g_nS": 0.000015,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "shal": {
+     "g_nS": 7.7e-8,
+     "I_pA": 0,
+     "empuja_hacia_mV": -97.9
+    },
+    "para": {
+     "g_nS": 1.103,
+     "I_pA": -103.4,
+     "empuja_hacia_mV": 45
+    },
+    "fuga": {
+     "g_nS": 19.715,
+     "I_pA": 139.6,
+     "empuja_hacia_mV": -65.5
+    }
+   }
+  }
+ ]
+}

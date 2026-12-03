@@ -1,0 +1,473 @@
+{
+ "que": "Espontánea NATIVA de los receptores (ORN) por glomérulo y media ponderada como en la red (PLAN-2 §P2-41).",
+ "resumen": {
+  "n_glomerulos": 53,
+  "nORN_total": 2275,
+  "media_red_hz": 11.87,
+  "con_nativo": {
+   "n_glomerulos": 28,
+   "nORN": 1235,
+   "fraccion_ORN": 0.543,
+   "media_nativa": 12.58,
+   "media_red_mismos": 11.94
+  },
+  "solo_vistos": {
+   "n_glomerulos": 8,
+   "nORN": 466,
+   "media_nativa": 7.12,
+   "media_red_mismos": 7.12
+  },
+  "mezcla_nativo_y_red_donde_no_hay": 12.22,
+  "mezcla_nativo_y_8Hz_donde_no_hay": 10.49,
+  "mezcla_con_DL1_6Hz": 11.88,
+  "de_Bruyne_1999_2001_sin_ponderar": {
+   "n_neuronas": 22,
+   "media": 8.36
+  }
+ },
+ "glomerulos": [
+  {
+   "glomerulo": "D",
+   "nORN": 31,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DA1",
+   "nORN": 126,
+   "hz_red": 1.5,
+   "nativo_hz": 1.5,
+   "marca": "🟡",
+   "fuente": "Jeanne y Wilson 2015 Fig. 1H (machos con ChR2, a oscuras); ≈ 1 Hz típico (Kurtovic 2007 vía búsqueda, no visto)"
+  },
+  {
+   "glomerulo": "DA2",
+   "nORN": 39,
+   "hz_red": 3,
+   "nativo_hz": 3.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT ab4B/ab4B = 3.0"
+  },
+  {
+   "glomerulo": "DA3",
+   "nORN": 30,
+   "hz_red": 9,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DA4l",
+   "nORN": 40,
+   "hz_red": 21,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DA4m",
+   "nORN": 40,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DC1",
+   "nORN": 39,
+   "hz_red": 29,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DC2",
+   "nORN": 20,
+   "hz_red": 14,
+   "nativo_hz": 14.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or13a/ab6A = 14.0"
+  },
+  {
+   "glomerulo": "DC3",
+   "nORN": 33,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DC4",
+   "nORN": 22,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DL1",
+   "nORN": 69,
+   "hz_red": 17.200000000000024,
+   "nativo_hz": 17.2,
+   "marca": "🟡",
+   "fuente": "Olsen 2007 Fig. 2B: 17,2 ± 0,6 (n = 10); de Bruyne 2001 da 6 (DoOR, no visto)",
+   "otras_nativas_DoOR": [
+    "Bruyne.2001.WT = 6.0"
+   ]
+  },
+  {
+   "glomerulo": "DL2d",
+   "nORN": 14,
+   "hz_red": 16,
+   "nativo_hz": 16.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Yao.2005.WT ac3A/ac3A = 16.0"
+  },
+  {
+   "glomerulo": "DL2v",
+   "nORN": 18,
+   "hz_red": 16,
+   "nativo_hz": 16.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Yao.2005.WT ac3A/ac3A = 16.0"
+  },
+  {
+   "glomerulo": "DL3",
+   "nORN": 79,
+   "hz_red": 18,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DL4",
+   "nORN": 52,
+   "hz_red": 7,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DL5",
+   "nORN": 42,
+   "hz_red": 17,
+   "nativo_hz": 16.95,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or7a/ab4A = 14.0; Hallem.2004.WT Or7a/ab4A = 19.907"
+  },
+  {
+   "glomerulo": "DM1",
+   "nORN": 68,
+   "hz_red": 11,
+   "nativo_hz": 11.0,
+   "marca": "🟡",
+   "fuente": "Bhandawat 2007 Fig. 2c (línea de base del PSTH); de Bruyne 2001 da 9 (DoOR)",
+   "otras_nativas_DoOR": [
+    "Bruyne.2001.WT = 9.0"
+   ]
+  },
+  {
+   "glomerulo": "DM2",
+   "nORN": 54,
+   "hz_red": 4,
+   "nativo_hz": 5.46,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or22a/ab3A = 4.0; Hallem.2004.WT Or22a/ab3A = 6.915"
+  },
+  {
+   "glomerulo": "DM3",
+   "nORN": 61,
+   "hz_red": 1,
+   "nativo_hz": 2.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT ab5B/ab5B = 2.0"
+  },
+  {
+   "glomerulo": "DM4",
+   "nORN": 40,
+   "hz_red": 3.4399999999999986,
+   "nativo_hz": 3.44,
+   "marca": "🟢",
+   "fuente": "Kazama y Wilson 2009 p. 5: 3,44 ± 0,16 Hz (SEM), n = 11",
+   "otras_nativas_DoOR": [
+    "Bruyne.2001.WT = 5.0",
+    "Hallem.2004.WT = 11.091"
+   ]
+  },
+  {
+   "glomerulo": "DM5",
+   "nORN": 42,
+   "hz_red": 14,
+   "nativo_hz": 1.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT ab2B/ab2B = 1.0"
+  },
+  {
+   "glomerulo": "DM6",
+   "nORN": 52,
+   "hz_red": 11,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DP1l",
+   "nORN": 24,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "DP1m",
+   "nORN": 32,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "V",
+   "nORN": 67,
+   "hz_red": 8,
+   "nativo_hz": 15.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Gr21a.Gr63a/ab1C = 15.0"
+  },
+  {
+   "glomerulo": "VA1d",
+   "nORN": 97,
+   "hz_red": 26,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VA1v",
+   "nORN": 94,
+   "hz_red": 47,
+   "nativo_hz": 61.09,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Hallem.2004.WT Or47b/at4A = 61.091"
+  },
+  {
+   "glomerulo": "VA2",
+   "nORN": 67,
+   "hz_red": 5.800000000000006,
+   "nativo_hz": 5.8,
+   "marca": "🟡",
+   "fuente": "Bhandawat 2007 Fig. 2b; de Bruyne 2001 da 3 (DoOR)",
+   "otras_nativas_DoOR": [
+    "Bruyne.2001.WT = 3.0"
+   ]
+  },
+  {
+   "glomerulo": "VA3",
+   "nORN": 29,
+   "hz_red": 12,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VA4",
+   "nORN": 31,
+   "hz_red": 9,
+   "nativo_hz": 9.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.1999.WT Or85d/pb3B = 9.0"
+  },
+  {
+   "glomerulo": "VA5",
+   "nORN": 12,
+   "hz_red": 8,
+   "nativo_hz": 6.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or49b/ab6B = 6.0"
+  },
+  {
+   "glomerulo": "VA6",
+   "nORN": 60,
+   "hz_red": 16,
+   "nativo_hz": 9.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or82a/ab5A = 9.0"
+  },
+  {
+   "glomerulo": "VA7l",
+   "nORN": 16,
+   "hz_red": 32,
+   "nativo_hz": 32.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.1999.WT Or46a/pb2B = 32.0"
+  },
+  {
+   "glomerulo": "VA7m",
+   "nORN": 22,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VC1",
+   "nORN": 26,
+   "hz_red": 3,
+   "nativo_hz": 3.0,
+   "marca": "🟢",
+   "fuente": "Olsen y Wilson 2008, Methods: «VC1 ORNs fire spontaneously at 3 spikes/sec» (vecina VA7l eliminada)",
+   "otras_nativas_DoOR": [
+    "Bruyne.1999.WT = 7.0"
+   ]
+  },
+  {
+   "glomerulo": "VC2",
+   "nORN": 29,
+   "hz_red": 6,
+   "nativo_hz": 6.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.1999.WT Or71a/pb1B = 6.0"
+  },
+  {
+   "glomerulo": "VC3",
+   "nORN": 31,
+   "hz_red": 17,
+   "nativo_hz": 26.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Yao.2005.WT ac3B/ac3B = 26.0"
+  },
+  {
+   "glomerulo": "VC4",
+   "nORN": 23,
+   "hz_red": 6,
+   "nativo_hz": 3.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or67c/ab7B = 3.0"
+  },
+  {
+   "glomerulo": "VC5",
+   "nORN": 25,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VL1",
+   "nORN": 78,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VL2a",
+   "nORN": 71,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VL2p",
+   "nORN": 27,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM1",
+   "nORN": 25,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM2",
+   "nORN": 37,
+   "hz_red": 7,
+   "nativo_hz": 7.0,
+   "marca": "🟢",
+   "fuente": "Kazama y Wilson 2008: «about 7 spikes/s»; 7,1 ± 1,3 (n = 14) en Olsen 2007 Fig. 2B 🟡"
+  },
+  {
+   "glomerulo": "VM3",
+   "nORN": 37,
+   "hz_red": 3,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM4",
+   "nORN": 75,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM5d",
+   "nORN": 67,
+   "hz_red": 13,
+   "nativo_hz": 8.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or85b/ab3B = 8.0"
+  },
+  {
+   "glomerulo": "VM5v",
+   "nORN": 23,
+   "hz_red": 12,
+   "nativo_hz": 11.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.2001.WT Or98a/ab7A = 11.0"
+  },
+  {
+   "glomerulo": "VM6l",
+   "nORN": 21,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM6m",
+   "nORN": 33,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM6v",
+   "nORN": 26,
+   "hz_red": 8,
+   "nativo_hz": null,
+   "marca": "—",
+   "fuente": "sin medida nativa"
+  },
+  {
+   "glomerulo": "VM7d",
+   "nORN": 33,
+   "hz_red": 10,
+   "nativo_hz": 10.0,
+   "marca": "🟢",
+   "fuente": "Olsen y Wilson 2008, Methods: «VM7 ORNs fire spontaneously at 10 spikes/sec»",
+   "otras_nativas_DoOR": [
+    "Bruyne.1999.WT = 11.0"
+   ]
+  },
+  {
+   "glomerulo": "VM7v",
+   "nORN": 26,
+   "hz_red": 6,
+   "nativo_hz": 6.0,
+   "marca": "⚪",
+   "fuente": "DoOR 2.0, fuentes en sensila nativa (original no visto): Bruyne.1999.WT Or59c/pb3A = 6.0"
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "SELLADO": "Bloque N. Los modeladores no leen esto hasta la Fase 3 (M3B-02).",
+ "fuente": "Nagel KI, Wilson RI (2016) J Neurosci 36(15):4325–4338; PDF ~/proyectos/mosca-lecturas/pdf/Nagel_Wilson_2016.pdf",
+ "guion": "datos/3b/guiones/leer_nagel2016.py",
+ "marca": "🟡 leído de figura (vector)",
+ "preparacion_segun_articulo": "LN del lóbulo antenal registradas en célula entera (mosca adulta in vivo; el tipo de LN no es la Full)",
+ "potencial_union": "el texto no menciona corrección del potencial de unión (búsqueda de «junction» sin resultados): no comprobable",
+ "Fig7B": {
+  "pie": "Rebote medido en los 2 s tras quitar la corriente hiperpolarizante, respecto a los 2 s antes; corriente −20 pA (Fig. 7A); 8 de 8 LN con rebote (texto).",
+  "7B_izq_potencial": {
+   "unidad": "mV",
+   "calibracion_y": {
+    "marcas": [
+     [
+      387.915,
+      -5.0
+     ],
+     [
+      357.473,
+      0.0
+     ],
+     [
+      326.709,
+      5.0
+     ],
+     [
+      296.215,
+      10.0
+     ]
+    ],
+    "unidad_por_pt": -0.16347,
+    "residuo": [
+     -0.007,
+     0.017,
+     -0.012,
+     0.003
+    ]
+   },
+   "calibracion_x_log10": {
+    "marcas": [
+     [
+      164.053,
+      -0.699
+     ],
+     [
+      213.751,
+      0.301
+     ],
+     [
+      247.665,
+      1.0
+     ]
+    ],
+    "residuo": [
+     0.0026,
+     -0.0065,
+     0.0039
+    ]
+   },
+   "n_puntos": 24,
+   "n_celulas": 8,
+   "celulas": [
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -0.52
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 1.21
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 4.77
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -0.63
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 0.67
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 3.47
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -6.13
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": -4.08
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 9.4
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 0.67
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 2.07
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 6.38
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -3.64
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 0.13
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 2.18
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -2.35
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": -0.63
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 4.77
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -1.49
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 1.96
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 3.26
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -2.78
+     },
+     {
+      "duracion_s": 1.99,
+      "valor": 0.56
+     },
+     {
+      "duracion_s": 9.87,
+      "valor": 6.82
+     }
+    ]
+   ]
+  },
+  "7B_der_tasa": {
+   "unidad": "disparos/s",
+   "calibracion_y": {
+    "marcas": [
+     [
+      395.369,
+      0.0
+     ],
+     [
+      367.639,
+      5.0
+     ],
+     [
+      340.284,
+      10.0
+     ],
+     [
+      312.555,
+      15.0
+     ]
+    ],
+    "unidad_por_pt": -0.18129,
+    "residuo": [
+     0.007,
+     -0.02,
+     0.02,
+     -0.007
+    ]
+   },
+   "calibracion_x_log10": {
+    "marcas": [
+     [
+      326.905,
+      -0.699
+     ],
+     [
+      376.603,
+      0.301
+     ],
+     [
+      410.516,
+      1.0
+     ]
+    ],
+    "residuo": [
+     0.0026,
+     -0.0065,
+     0.0039
+    ]
+   },
+   "n_puntos": 24,
+   "n_celulas": 8,
+   "celulas": [
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 2.72
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 9.3
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 12.41
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 1.76
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 4.04
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 7.62
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -1.94
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 1.17
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 16.47
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 3.68
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 5.83
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 12.53
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -1.23
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 1.05
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 2.6
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 1.05
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 6.67
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 15.16
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": 0.09
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 3.68
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 4.63
+     }
+    ],
+    [
+     {
+      "duracion_s": 0.2,
+      "valor": -1.35
+     },
+     {
+      "duracion_s": 1.95,
+      "valor": 1.4
+     },
+     {
+      "duracion_s": 9.71,
+      "valor": 8.82
+     }
+    ]
+   ]
+  }
+ },
+ "Fig8CDE": {
+  "pie": "n = 14 LN; respuesta a 100 ms de 20–30 pA despolarizantes",
+  "8C": {
+   "x": "log(burst index)",
+   "y": "duración evocada (ms)",
+   "n_puntos": 14,
+   "calibracion": {
+    "y_marcas": [
+     [
+      431.519,
+      100.0
+     ],
+     [
+      403.868,
+      200.0
+     ],
+     [
+      376.216,
+      300.0
+     ],
+     [
+      348.564,
+      400.0
+     ]
+    ],
+    "y_residuo": [
+     -0.001,
+     0.001,
+     0.0,
+     -0.001
+    ],
+    "x_marcas": [
+     [
+      142.751,
+      1.0
+     ],
+     [
+      175.785,
+      2.0
+     ],
+     [
+      208.82,
+      3.0
+     ]
+    ],
+    "x_residuo": [
+     -0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "puntos": [
+    [
+     0.224,
+     97.001
+    ],
+    [
+     0.23,
+     94.999
+    ],
+    [
+     0.26,
+     109.0
+    ],
+    [
+     0.287,
+     111.0
+    ],
+    [
+     0.394,
+     102.999
+    ],
+    [
+     0.493,
+     107.002
+    ],
+    [
+     0.538,
+     97.001
+    ],
+    [
+     0.76,
+     94.0
+    ],
+    [
+     1.167,
+     121.998
+    ],
+    [
+     1.51,
+     164.001
+    ],
+    [
+     1.641,
+     203.998
+    ],
+    [
+     1.928,
+     362.003
+    ],
+    [
+     2.492,
+     170.002
+    ],
+    [
+     2.754,
+     210.0
+    ]
+   ]
+  },
+  "8D": {
+   "x": "potencial de reposo (mV)",
+   "y": "log(burst index)",
+   "n_puntos": 14,
+   "calibracion": {
+    "y_marcas": [
+     [
+      413.06,
+      1.0
+     ],
+     [
+      380.8,
+      2.0
+     ],
+     [
+      348.539,
+      3.0
+     ]
+    ],
+    "y_residuo": [
+     -0.0,
+     0.0,
+     -0.0
+    ],
+    "x_marcas": [
+     [
+      267.958,
+      -50.0
+     ],
+     [
+      308.219,
+      -40.0
+     ],
+     [
+      348.481,
+      -30.0
+     ]
+    ],
+    "x_residuo": [
+     -0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "puntos": [
+    [
+     -51.314,
+     1.51
+    ],
+    [
+     -49.155,
+     2.492
+    ],
+    [
+     -47.999,
+     1.641
+    ],
+    [
+     -47.306,
+     1.928
+    ],
+    [
+     -45.313,
+     2.754
+    ],
+    [
+     -43.539,
+     1.167
+    ],
+    [
+     -39.956,
+     0.26
+    ],
+    [
+     -38.214,
+     0.538
+    ],
+    [
+     -38.195,
+     0.23
+    ],
+    [
+     -37.583,
+     0.394
+    ],
+    [
+     -37.478,
+     0.287
+    ],
+    [
+     -36.637,
+     0.493
+    ],
+    [
+     -35.62,
+     0.76
+    ],
+    [
+     -33.487,
+     0.224
+    ]
+   ]
+  },
+  "8E": {
+   "x": "potencial de reposo (mV)",
+   "y": "duración evocada (ms)",
+   "n_puntos": 14,
+   "calibracion": {
+    "y_marcas": [
+     [
+      431.519,
+      100.0
+     ],
+     [
+      403.868,
+      200.0
+     ],
+     [
+      376.216,
+      300.0
+     ],
+     [
+      348.564,
+      400.0
+     ]
+    ],
+    "y_residuo": [
+     -0.001,
+     0.001,
+     0.0,
+     -0.001
+    ],
+    "x_marcas": [
+     [
+      415.207,
+      -50.0
+     ],
+     [
+      454.85,
+      -40.0
+     ],
+     [
+      494.491,
+      -30.0
+     ]
+    ],
+    "x_residuo": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "puntos": [
+    [
+     -51.314,
+     164.001
+    ],
+    [
+     -49.156,
+     170.002
+    ],
+    [
+     -47.999,
+     203.998
+    ],
+    [
+     -47.306,
+     362.003
+    ],
+    [
+     -45.314,
+     210.0
+    ],
+    [
+     -43.539,
+     121.998
+    ],
+    [
+     -39.956,
+     109.0
+    ],
+    [
+     -38.214,
+     97.001
+    ],
+    [
+     -38.195,
+     94.999
+    ],
+    [
+     -37.582,
+     102.999
+    ],
+    [
+     -37.478,
+     111.0
+    ],
+    [
+     -36.637,
+     107.002
+    ],
+    [
+     -35.62,
+     94.0
+    ],
+    [
+     -33.487,
+     97.001
+    ]
+   ]
+  }
+ }
+}

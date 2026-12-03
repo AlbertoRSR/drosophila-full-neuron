@@ -1,0 +1,255 @@
+{
+ "uso_MISION": "J5: curvas de canales como valores de partida CON MARGEN, no como números libres (MISION §2.2)",
+ "guion": "datos/3b/guiones/transcribir_tablas.py",
+ "Wang2013_Para": {
+  "fuente": "Wang L, Nomura Y, Du Y, Dong K (2013) PLoS ONE 8(7):e67551, Tabla 1 (texto PMC3715519 en ~/proyectos/mosca-lecturas/texto/Wang_2013.txt, l. 108–145)",
+  "marca": "🟢 medido en ovocitos de Xenopus (⚪ de origen 🟢 si se usa en la Full)",
+  "unidades": "media ± EEM, 12–20 ovocitos; Boltzmann G/Gmax o I/Imax = 1/(1+exp((V−V1/2)/k)) (Métodos, l. 62–65)",
+  "protocolos": {
+   "activacion": "conductancia de pico (Métodos l. 61–63)",
+   "inactivacion_rapida": "prepulsos de 100 ms (−120 a 0 mV), test a −10 mV",
+   "inactivacion_lenta": "prepulsos de 60 s (−100 a 0 mV), 100 ms a −120 mV, test a −10 mV"
+  },
+  "nota": "TipE y TEH1 son subunidades auxiliares; las variantes son de corte y empalme de para (DmNav). Cuál corresponde a la Full: sin dato (biólogo).",
+  "tabla": {
+   "DmNav9-1": {
+    "activacion": {
+     "V12_mV": -29.0,
+     "V12_EEM": 1.1,
+     "k_mV": 5.5,
+     "k_EEM": 0.7
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -41.4,
+     "V12_EEM": 0.8,
+     "k_mV": 4.8,
+     "k_EEM": 0.2
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -44.5,
+     "V12_EEM": 1.8,
+     "k_mV": 5.6,
+     "k_EEM": 0.8
+    }
+   },
+   "DmNav9-1 + TipE": {
+    "activacion": {
+     "V12_mV": -26.2,
+     "V12_EEM": 0.5,
+     "k_mV": 5.2,
+     "k_EEM": 0.2
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -42.1,
+     "V12_EEM": 0.7,
+     "k_mV": 5.1,
+     "k_EEM": 0.1
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -44.9,
+     "V12_EEM": 1.4,
+     "k_mV": 5.5,
+     "k_EEM": 0.2
+    }
+   },
+   "DmNav9-1 + TEH1": {
+    "activacion": {
+     "V12_mV": -41.1,
+     "V12_EEM": 1.1,
+     "k_mV": 4.6,
+     "k_EEM": 0.2
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -51.7,
+     "V12_EEM": 0.6,
+     "k_mV": 5.0,
+     "k_EEM": 0.1
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -60.2,
+     "V12_EEM": 0.5,
+     "k_mV": 5.0,
+     "k_EEM": 0.3
+    }
+   },
+   "DmNav26": {
+    "activacion": {
+     "V12_mV": -25.7,
+     "V12_EEM": 0.2,
+     "k_mV": 3.4,
+     "k_EEM": 0.3
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -34.1,
+     "V12_EEM": 0.1,
+     "k_mV": 4.1,
+     "k_EEM": 0.2
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -45.6,
+     "V12_EEM": 0.2,
+     "k_mV": 5.0,
+     "k_EEM": 0.3
+    }
+   },
+   "DmNav26 + TipE": {
+    "activacion": {
+     "V12_mV": -24.7,
+     "V12_EEM": 0.6,
+     "k_mV": 3.4,
+     "k_EEM": 0.4
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -40.8,
+     "V12_EEM": 0.4,
+     "k_mV": 4.2,
+     "k_EEM": 0.2
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -44.1,
+     "V12_EEM": 0.7,
+     "k_mV": 4.5,
+     "k_EEM": 0.4
+    }
+   },
+   "DmNav26 + TEH1": {
+    "activacion": {
+     "V12_mV": -33.6,
+     "V12_EEM": 0.6,
+     "k_mV": 3.1,
+     "k_EEM": 0.4
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -42.6,
+     "V12_EEM": 0.6,
+     "k_mV": 4.6,
+     "k_EEM": 0.1
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -50.6,
+     "V12_EEM": 0.3,
+     "k_mV": 4.5,
+     "k_EEM": 0.5
+    }
+   },
+   "DmNav22": {
+    "activacion": {
+     "V12_mV": -26.7,
+     "V12_EEM": 1.1,
+     "k_mV": 5.8,
+     "k_EEM": 0.5
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -40.7,
+     "V12_EEM": 0.6,
+     "k_mV": 4.8,
+     "k_EEM": 0.1
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -49.2,
+     "V12_EEM": 0.2,
+     "k_mV": 3.7,
+     "k_EEM": 0.2
+    }
+   },
+   "DmNav22 + TipE": {
+    "activacion": {
+     "V12_mV": -25.1,
+     "V12_EEM": 1.2,
+     "k_mV": 7.2,
+     "k_EEM": 0.5
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -38.9,
+     "V12_EEM": 0.5,
+     "k_mV": 4.8,
+     "k_EEM": 0.2
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -45.5,
+     "V12_EEM": 0.8,
+     "k_mV": 5.3,
+     "k_EEM": 0.2
+    }
+   },
+   "DmNav22 + TEH1": {
+    "activacion": {
+     "V12_mV": -32.1,
+     "V12_EEM": 0.7,
+     "k_mV": 6.2,
+     "k_EEM": 0.3
+    },
+    "inactivacion_rapida": {
+     "V12_mV": -48.3,
+     "V12_EEM": 0.6,
+     "k_mV": 5.2,
+     "k_EEM": 0.1
+    },
+    "inactivacion_lenta": {
+     "V12_mV": -57.9,
+     "V12_EEM": 0.7,
+     "k_mV": 4.8,
+     "k_EEM": 0.1
+    }
+   }
+  },
+  "otros": "Cinética de entrada/recuperación de la inactivación rápida (Fig. 5) y recuperación de la lenta (Tabla 2): en el mismo texto; no transcritas aquí (se piden si el modelador A las necesita)."
+ },
+ "ODowd1988_inactivacion_rapida": {
+  "fuente": "O'Dowd DK, Aldrich RW (1988) J Neurosci 8(10):3633–3643, Tabla 1 (pág. 7 del PDF, pág. 3639 de la revista) y Fig. 5B (pág. 5, pág. 3637)",
+  "imagen_de_comprobacion": "datos/3b/figuras/odowd1988_tabla1.png",
+  "marca": "🟢 medido en neuronas de embrión de Drosophila en cultivo, temperatura ambiente (⚪ de origen 🟢 en la Full)",
+  "inactivacion_estado_estacionario_silvestre": {
+   "V12_mV": -40,
+   "V12_EEM": 1,
+   "z_carga": 4.2,
+   "z_EEM": 0.2,
+   "n": 15,
+   "k_mV_derivado": 6.05,
+   "nota": "ecuación 1 del artículo: I/I0 = 1/(1+exp((V−V1/2)/Y)), Y = kT/ze, kT/e = 25,4 mV; prepulso de 500 ms. «−40 ± 1» leído en la imagen de la tabla (el texto extraído sale corrupto)"
+  },
+  "recuperacion_de_la_inactivacion": {
+   "tau_ms": 4.6,
+   "V_recuperacion_mV": -70,
+   "n": 1,
+   "nota": "una célula de ejemplo, ajuste «a ojo» (Fig. 5B y texto pág. 3637)"
+  },
+  "otras_variantes_tabla1": {
+   "napts": [
+    -40,
+    2,
+    4.3,
+    0.2,
+    11
+   ],
+   "seits1": [
+    -38,
+    2,
+    4.4,
+    0.3,
+    7
+   ],
+   "seits2": [
+    -43,
+    3,
+    3.8,
+    0.3,
+    7
+   ],
+   "tip-E": [
+    -45,
+    4,
+    3.7,
+    0.2,
+    7
+   ],
+   "columnas": [
+    "V12_mV",
+    "EEM",
+    "z",
+    "EEM",
+    "n"
+   ]
+  }
+ }
+}

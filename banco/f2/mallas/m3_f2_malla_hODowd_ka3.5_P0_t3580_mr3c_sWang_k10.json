@@ -1,0 +1,106 @@
+{
+ "fecha": "2026-11-23T06:27:06.472Z",
+ "shas": {
+  "full2": "42b1beefe39c254e344018250246e548cf0ade849b8f2f3664bee767fd7f03ed",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": null,
+  "motor": "motor3",
+  "full3": "bff9ad39e6d89446b5037d0a84430b90a52f76ff8f152cd8ecfb8c130a5f5635",
+  "arbol": "a178391a5adf0e0e97b0e6199218601a75eea2bd2c02bfa2aa0400ba84b22f98",
+  "parametros_full3": "247dcf3f55fb595b2650fcbc55f0ee5792ad2c8b3367602efb93ba8382884644",
+  "m3_variantes": null
+ },
+ "combo": {
+  "h": "ODowd",
+  "ka": 3.5,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "Wang",
+   "gNa": 30,
+   "gKdr": 10,
+   "Rsello": 2621.3414967671424,
+   "union": 155.46342753482827,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -29.88885026163748,
+   "I": 24,
+   "n": 2,
+   "vBase": -63.80002978267154,
+   "Ih": -2.1240290962943407,
+   "anchura": 2.649833660296281,
+   "altura": 28.437769024333836,
+   "pico": -3.453071494738976,
+   "comienzo": -31.89084051907281,
+   "dVdtMax": 33.914627437803134,
+   "lp_parcial": -4.705846573105738
+  },
+  {
+   "s": "Wang",
+   "gNa": 34,
+   "gKdr": 10,
+   "Rsello": 3295.8293478556725,
+   "union": 153.94930510952014,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -28.013364898861603,
+   "I": 24,
+   "n": 1,
+   "vBase": -63.8000350961549,
+   "Ih": -2.1968836578760578,
+   "anchura": 2.3947879916449892,
+   "altura": 32.118530418837146,
+   "pico": 0.28536004554588545,
+   "comienzo": -31.83317037329126,
+   "dVdtMax": 43.62623103200362,
+   "lp_parcial": -2.9879619052603656
+  },
+  {
+   "s": "Wang",
+   "gNa": 38,
+   "gKdr": 10,
+   "Rsello": 5940.352764889103,
+   "union": 158.70876238205844,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.36152244766281,
+   "I": 24,
+   "n": 1,
+   "vBase": -63.80004305619338,
+   "Ih": -2.228096400596579,
+   "anchura": 2.225902136968216,
+   "altura": 35.781257853671676,
+   "pico": 3.8036867957735736,
+   "comienzo": -31.9775710578981,
+   "dVdtMax": 53.82830793143806,
+   "lp_parcial": -3.1172857843438817
+  },
+  {
+   "s": "Wang",
+   "gNa": 42,
+   "gKdr": 10,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  },
+  {
+   "s": "Wang",
+   "gNa": 46,
+   "gKdr": 10,
+   "imposible": "full3: el respaldo pasivoBanco de motor2 (unión despejada) no aplica al motor 3; aquí lo que se despeja es τ_fuga y full3.rPasivaPara ya dijo que no hay solución (célula imposible con estas densidades)"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

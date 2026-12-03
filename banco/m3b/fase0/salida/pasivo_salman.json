@@ -1,0 +1,519 @@
+{
+ "guion": "banco/m3b/fase0/pruebas_baratas.py",
+ "huella": "5f4528763222",
+ "marca": "🟢 medido (ABF en bruto, escala del registro sin corregir)",
+ "celulas": {
+  "A-N2": {
+   "celula": "A-N2",
+   "n_archivos": 21,
+   "R_MOhm": 102.7,
+   "R_IC": [
+    101.2,
+    103.8
+   ],
+   "R_por_archivo": [
+    85.9,
+    88.6,
+    94.7,
+    101.4,
+    104.0,
+    101.3,
+    101.2,
+    102.9,
+    102.7,
+    104.7,
+    105.3,
+    108.2,
+    109.3,
+    102.7,
+    103.9,
+    -0.9,
+    103.8,
+    -0.2,
+    -2.3,
+    103.3,
+    103.3
+   ],
+   "v_base_mV": -103.8,
+   "v_base_rango": [
+    -109.13,
+    -53.29
+   ],
+   "sag_MOhm": 2.3,
+   "n_barridos_neg": 37,
+   "tau_rapida_ms": 4.11,
+   "R_rapida_MOhm": 82.7,
+   "tau_lenta_ms": 125.0,
+   "R_lenta_MOhm": 2.0,
+   "rms_ajuste_MOhm": 0.85,
+   "fraccion_rapida": 0.977
+  },
+  "A-N4": {
+   "celula": "A-N4",
+   "n_archivos": 23,
+   "R_MOhm": 41.8,
+   "R_IC": [
+    40.9,
+    44.0
+   ],
+   "R_por_archivo": [
+    51.4,
+    60.1,
+    57.5,
+    59.6,
+    59.2,
+    31.6,
+    36.1,
+    37.0,
+    35.6,
+    39.3,
+    41.6,
+    39.8,
+    40.9,
+    43.6,
+    41.9,
+    45.6,
+    41.8,
+    41.2,
+    41.9,
+    41.8,
+    41.4,
+    43.7,
+    44.0
+   ],
+   "v_base_mV": -53.5,
+   "v_base_rango": [
+    -58.22,
+    -44.66
+   ],
+   "sag_MOhm": 2.6,
+   "n_barridos_neg": 46,
+   "tau_rapida_ms": 1.8,
+   "R_rapida_MOhm": 29.0,
+   "tau_lenta_ms": 21.2,
+   "R_lenta_MOhm": 15.2,
+   "rms_ajuste_MOhm": 0.26,
+   "fraccion_rapida": 0.657
+  },
+  "A-N5": {
+   "celula": "A-N5",
+   "n_archivos": 10,
+   "R_MOhm": 112.3,
+   "R_IC": [
+    95.0,
+    139.4
+   ],
+   "R_por_archivo": [
+    81.9,
+    67.4,
+    104.1,
+    102.7,
+    108.2,
+    132.4,
+    139.4,
+    144.2,
+    116.4,
+    141.7
+   ],
+   "v_base_mV": -48.6,
+   "v_base_rango": [
+    -55.98,
+    -44.28
+   ],
+   "sag_MOhm": 14.9,
+   "n_barridos_neg": 22,
+   "tau_rapida_ms": 1.46,
+   "R_rapida_MOhm": 45.6,
+   "tau_lenta_ms": 63.8,
+   "R_lenta_MOhm": 72.9,
+   "rms_ajuste_MOhm": 2.12,
+   "fraccion_rapida": 0.385
+  },
+  "A-N6": {
+   "celula": "A-N6",
+   "n_archivos": 9,
+   "R_MOhm": 112.4,
+   "R_IC": [
+    104.3,
+    114.0
+   ],
+   "R_por_archivo": [
+    90.1,
+    104.3,
+    112.4,
+    113.4,
+    111.1,
+    114.0,
+    114.0,
+    104.4,
+    117.4
+   ],
+   "v_base_mV": -61.96,
+   "v_base_rango": [
+    -64.72,
+    -55.43
+   ],
+   "sag_MOhm": 7.2,
+   "n_barridos_neg": 19,
+   "tau_rapida_ms": 3.63,
+   "R_rapida_MOhm": 74.3,
+   "tau_lenta_ms": 24.3,
+   "R_lenta_MOhm": 33.0,
+   "rms_ajuste_MOhm": 1.14,
+   "fraccion_rapida": 0.692
+  },
+  "A-N7": {
+   "celula": "A-N7",
+   "n_archivos": 11,
+   "R_MOhm": 47.3,
+   "R_IC": [
+    36.9,
+    52.3
+   ],
+   "R_por_archivo": [
+    30.2,
+    28.7,
+    36.9,
+    42.2,
+    43.7,
+    47.3,
+    50.8,
+    51.0,
+    53.3,
+    52.3,
+    53.7
+   ],
+   "v_base_mV": -45.38,
+   "v_base_rango": [
+    -55.72,
+    -35.02
+   ],
+   "sag_MOhm": 3.8,
+   "n_barridos_neg": 22,
+   "tau_rapida_ms": 1.73,
+   "R_rapida_MOhm": 28.4,
+   "tau_lenta_ms": 54.4,
+   "R_lenta_MOhm": 17.1,
+   "rms_ajuste_MOhm": 0.64,
+   "fraccion_rapida": 0.625
+  },
+  "A-N8": {
+   "celula": "A-N8",
+   "n_archivos": 17,
+   "R_MOhm": 78.9,
+   "R_IC": [
+    75.2,
+    81.1
+   ],
+   "R_por_archivo": [
+    78.9,
+    71.4,
+    65.4,
+    63.5,
+    58.0,
+    122.8,
+    75.2,
+    80.8,
+    83.7,
+    79.3,
+    77.0,
+    124.4,
+    84.9,
+    77.1,
+    78.7,
+    81.1,
+    81.1
+   ],
+   "v_base_mV": -49.69,
+   "v_base_rango": [
+    -57.11,
+    -44.09
+   ],
+   "sag_MOhm": 20.1,
+   "n_barridos_neg": 36,
+   "tau_rapida_ms": 2.5,
+   "R_rapida_MOhm": 57.8,
+   "tau_lenta_ms": 33.3,
+   "R_lenta_MOhm": 18.5,
+   "rms_ajuste_MOhm": 2.0,
+   "fraccion_rapida": 0.757
+  },
+  "S-N1": {
+   "celula": "S-N1",
+   "n_archivos": 3,
+   "R_MOhm": 20.8,
+   "R_IC": [
+    17.1,
+    21.4
+   ],
+   "R_por_archivo": [
+    17.1,
+    20.8,
+    21.4
+   ],
+   "v_base_mV": -35.71,
+   "v_base_rango": [
+    -35.95,
+    -35.04
+   ],
+   "sag_MOhm": 2.3,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 1.47,
+   "R_rapida_MOhm": 18.5,
+   "tau_lenta_ms": 41.8,
+   "R_lenta_MOhm": 1.5,
+   "rms_ajuste_MOhm": 0.54,
+   "fraccion_rapida": 0.924
+  },
+  "S-N10": {
+   "celula": "S-N10",
+   "n_archivos": 3,
+   "R_MOhm": 47.0,
+   "R_IC": [
+    41.6,
+    52.7
+   ],
+   "R_por_archivo": [
+    41.6,
+    52.7,
+    47.0
+   ],
+   "v_base_mV": -52.53,
+   "v_base_rango": [
+    -53.29,
+    -51.52
+   ],
+   "sag_MOhm": 2.9,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 7.18,
+   "R_rapida_MOhm": 34.0,
+   "tau_lenta_ms": 32.8,
+   "R_lenta_MOhm": 12.4,
+   "rms_ajuste_MOhm": 0.74,
+   "fraccion_rapida": 0.732
+  },
+  "S-N2": {
+   "celula": "S-N2",
+   "n_archivos": 4,
+   "R_MOhm": 62.1,
+   "R_IC": [
+    52.6,
+    72.1
+   ],
+   "R_por_archivo": [
+    52.6,
+    60.6,
+    63.7,
+    72.1
+   ],
+   "v_base_mV": -44.22,
+   "v_base_rango": [
+    -45.92,
+    -14.79
+   ],
+   "sag_MOhm": 2.1,
+   "n_barridos_neg": 8,
+   "tau_rapida_ms": 1.38,
+   "R_rapida_MOhm": 22.4,
+   "tau_lenta_ms": 36.3,
+   "R_lenta_MOhm": 35.3,
+   "rms_ajuste_MOhm": 1.19,
+   "fraccion_rapida": 0.388
+  },
+  "S-N3": {
+   "celula": "S-N3",
+   "n_archivos": 4,
+   "R_MOhm": 19.8,
+   "R_IC": [
+    17.9,
+    20.9
+   ],
+   "R_por_archivo": [
+    17.9,
+    18.7,
+    20.9,
+    20.9
+   ],
+   "v_base_mV": -47.68,
+   "v_base_rango": [
+    -48.37,
+    -46.85
+   ],
+   "sag_MOhm": 1.6,
+   "n_barridos_neg": 7,
+   "tau_rapida_ms": 1.45,
+   "R_rapida_MOhm": 19.1,
+   "tau_lenta_ms": 500.0,
+   "R_lenta_MOhm": 0.5,
+   "rms_ajuste_MOhm": 0.41,
+   "fraccion_rapida": 0.976
+  },
+  "S-N4": {
+   "celula": "S-N4",
+   "n_archivos": 3,
+   "R_MOhm": 44.9,
+   "R_IC": [
+    37.4,
+    51.7
+   ],
+   "R_por_archivo": [
+    37.4,
+    44.9,
+    51.7
+   ],
+   "v_base_mV": -64.04,
+   "v_base_rango": [
+    -64.32,
+    -60.34
+   ],
+   "sag_MOhm": 1.3,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 2.15,
+   "R_rapida_MOhm": 29.2,
+   "tau_lenta_ms": 41.1,
+   "R_lenta_MOhm": 14.2,
+   "rms_ajuste_MOhm": 0.77,
+   "fraccion_rapida": 0.673
+  },
+  "S-N5": {
+   "celula": "S-N5",
+   "n_archivos": 3,
+   "R_MOhm": 28.4,
+   "R_IC": [
+    21.8,
+    29.7
+   ],
+   "R_por_archivo": [
+    21.8,
+    28.4,
+    29.7
+   ],
+   "v_base_mV": -70.23,
+   "v_base_rango": [
+    -71.99,
+    -68.56
+   ],
+   "sag_MOhm": 3.8,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 1.45,
+   "R_rapida_MOhm": 26.9,
+   "tau_lenta_ms": 500.0,
+   "R_lenta_MOhm": 2.2,
+   "rms_ajuste_MOhm": 0.69,
+   "fraccion_rapida": 0.925
+  },
+  "S-N6": {
+   "celula": "S-N6",
+   "n_archivos": 3,
+   "R_MOhm": 28.1,
+   "R_IC": [
+    26.1,
+    30.1
+   ],
+   "R_por_archivo": [
+    26.1,
+    28.1,
+    30.1
+   ],
+   "v_base_mV": -35.14,
+   "v_base_rango": [
+    -35.27,
+    -33.63
+   ],
+   "sag_MOhm": 3.2,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 1.62,
+   "R_rapida_MOhm": 25.0,
+   "tau_lenta_ms": 23.6,
+   "R_lenta_MOhm": 2.4,
+   "rms_ajuste_MOhm": 0.79,
+   "fraccion_rapida": 0.912
+  },
+  "S-N7": {
+   "celula": "S-N7",
+   "n_archivos": 3,
+   "R_MOhm": 16.5,
+   "R_IC": [
+    15.2,
+    17.3
+   ],
+   "R_por_archivo": [
+    15.2,
+    17.3,
+    16.5
+   ],
+   "v_base_mV": -49.43,
+   "v_base_rango": [
+    -51.09,
+    -47.15
+   ],
+   "sag_MOhm": 5.7,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 0.83,
+   "R_rapida_MOhm": 12.5,
+   "tau_lenta_ms": 125.3,
+   "R_lenta_MOhm": 2.4,
+   "rms_ajuste_MOhm": 1.22,
+   "fraccion_rapida": 0.84
+  },
+  "S-N8": {
+   "celula": "S-N8",
+   "n_archivos": 3,
+   "R_MOhm": 48.9,
+   "R_IC": [
+    48.4,
+    55.4
+   ],
+   "R_por_archivo": [
+    48.9,
+    55.4,
+    48.4
+   ],
+   "v_base_mV": -45.61,
+   "v_base_rango": [
+    -46.95,
+    -45.51
+   ],
+   "sag_MOhm": 5.3,
+   "n_barridos_neg": 6,
+   "tau_rapida_ms": 2.85,
+   "R_rapida_MOhm": 43.8,
+   "tau_lenta_ms": 13.6,
+   "R_lenta_MOhm": 6.1,
+   "rms_ajuste_MOhm": 0.87,
+   "fraccion_rapida": 0.878
+  },
+  "S-N9": {
+   "celula": "S-N9",
+   "n_archivos": 8,
+   "R_MOhm": 31.1,
+   "R_IC": [
+    28.3,
+    32.1
+   ],
+   "R_por_archivo": [
+    28.3,
+    28.1,
+    30.7,
+    29.1,
+    32.4,
+    31.5,
+    32.7,
+    31.9
+   ],
+   "v_base_mV": -51.91,
+   "v_base_rango": [
+    -57.4,
+    -49.76
+   ],
+   "sag_MOhm": 1.8,
+   "n_barridos_neg": 16,
+   "tau_rapida_ms": 2.13,
+   "R_rapida_MOhm": 17.2,
+   "tau_lenta_ms": 34.0,
+   "R_lenta_MOhm": 16.0,
+   "rms_ajuste_MOhm": 0.48,
+   "fraccion_rapida": 0.517
+  }
+ }
+}

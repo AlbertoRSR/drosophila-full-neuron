@@ -1,0 +1,6 @@
+{
+ "_que": "Recuento de números libres del control full-v3 (MISION §2.6). Va aparte para no tocar parametros.json, que es copia byte a byte de entrega/full-v3/. Lo cuenta y firma el matemático (Fase 1); el técnico no lo cuenta.",
+ "n": null,
+ "cuales": [],
+ "pendiente": "matemático"
+}

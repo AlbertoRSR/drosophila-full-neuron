@@ -1,0 +1,14 @@
+{
+  "_que": "JUEGO DE PRUEBA (técnico, 22/11/2026): números de JUGUETE para rellenar los MARCADORES de parametros-full2.json y poder probar la fontanería (P0, P1, P2). NO son valores del modelo, NO se han elegido mirando ninguna diana y NO se usan fuera de motor2/pruebas/. P3 no los usa (cada módulo se prueba con sus propias curvas).",
+  "parche": {
+    "uniones": [ { "R_MOhm": 51 }, { "nS": 1.64 } ],
+    "ECa_mV": 120,
+    "canales": { "kcnq": { "grupos": [ { "forma": "suma", "pesos": [0.5, 0.5], "compuertas": ["wr", "wl"] } ] } },
+    "densidades_nSporPF": {
+      "cuerpo": { "shab": 0.5, "kca_A": 0, "kcnq": 0 },
+      "siz": { "para": 80, "shab": 20, "kca_A": 0 },
+      "ramas": { "shal": 0 }
+    },
+    "depositos": { "calcio": { "activo": false } }
+  }
+}

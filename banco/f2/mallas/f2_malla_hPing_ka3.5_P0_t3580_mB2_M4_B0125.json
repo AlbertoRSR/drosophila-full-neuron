@@ -1,0 +1,506 @@
+{
+ "fecha": "2026-11-22T23:52:22.190Z",
+ "shas": {
+  "full2": "54e6c0b23b34e7220800e822b10ed3e5f074706b4bd059c22f0c4a63a13daede",
+  "tabla": "001c8c60f2b581de72618c52f67e067c5d0fd30f24be976ba51e9965d53de96b",
+  "mod": "{\"variantes\":[\"B_0125\"]}"
+ },
+ "combo": {
+  "h": "Ping",
+  "ka": 3.5,
+  "P": 0,
+  "tau": 3580
+ },
+ "extra": [],
+ "A": 3,
+ "puntos": [
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 0.1,
+   "Rsello": 2239.3800289167266,
+   "union": 1.1470314798434662,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -45.30841846647049,
+   "I": 16,
+   "n": 1,
+   "vBase": -63.80045867973647,
+   "Ih": -1.2198154139053146,
+   "anchura": 2.976750006011571,
+   "altura": 31.025101728565318,
+   "pico": -5.625464111876055,
+   "comienzo": -36.650565840441374,
+   "dVdtMax": 40.89689124863154,
+   "lp_parcial": -11.951948534691596
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 0.1,
+   "Rsello": 2772.500920980522,
+   "union": 0.8954342652418572,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -47.32236419762351,
+   "I": 8,
+   "n": 1,
+   "vBase": -63.800979778676236,
+   "Ih": -1.2061831414271178,
+   "anchura": 2.674014669574717,
+   "altura": 32.08802508607937,
+   "pico": -5.023903647264025,
+   "comienzo": -37.1119287333434,
+   "dVdtMax": 44.20461959533858,
+   "lp_parcial": -7.944838756291023
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 0.1,
+   "Rsello": 4432.035882182675,
+   "union": 0.527719455545615,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.624824033567023,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.803396529640374,
+   "Ih": -1.1650978813184614,
+   "anchura": 2.0301762425087873,
+   "altura": 42.78780232109401,
+   "pico": 3.5351929373187483,
+   "comienzo": -39.252609383775265,
+   "dVdtMax": 69.5534133702054,
+   "lp_parcial": -2.9175154161395063
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 0.1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.71 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 0.1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 8.410e-2 nS) ΔV ya es 20.59 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 0.3,
+   "Rsello": 2240.6491385572176,
+   "union": 1.1459020997795502,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -45.31687963064214,
+   "I": 16,
+   "n": 1,
+   "vBase": -63.80045908002579,
+   "Ih": -1.2189768044176845,
+   "anchura": 2.9624129370313312,
+   "altura": 30.894799004637704,
+   "pico": -5.622169614598461,
+   "comienzo": -36.51696861923617,
+   "dVdtMax": 40.76919202535894,
+   "lp_parcial": -11.652486037509314
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 0.3,
+   "Rsello": 2774.589772757342,
+   "union": 0.8943159929896422,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -47.340187375796155,
+   "I": 8,
+   "n": 1,
+   "vBase": -63.80098081150787,
+   "Ih": -1.2053078111760296,
+   "anchura": 2.676694181277526,
+   "altura": 32.24081954850757,
+   "pico": -4.980664735679452,
+   "comienzo": -37.22148428418702,
+   "dVdtMax": 44.21423928352441,
+   "lp_parcial": -7.994984760983899
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 0.3,
+   "Rsello": 4438.030711802207,
+   "union": 0.5266102354612979,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.632257317920963,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.80340445846131,
+   "Ih": -1.1641570652368285,
+   "anchura": 2.0324993103768065,
+   "altura": 42.84432671019816,
+   "pico": 3.5298096521882463,
+   "comienzo": -39.31451705800991,
+   "dVdtMax": 69.67554653844691,
+   "lp_parcial": -2.907901491677025
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 0.3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.71 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 0.3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 8.393e-2 nS) ΔV ya es 20.59 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 1,
+   "Rsello": 2245.104141275222,
+   "union": 1.1419504838250742,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -45.345621019644575,
+   "I": 16,
+   "n": 1,
+   "vBase": -63.800460200280035,
+   "Ih": -1.21604068695318,
+   "anchura": 2.9584227814157202,
+   "altura": 30.943102597100605,
+   "pico": -5.62711021456993,
+   "comienzo": -36.57021281167054,
+   "dVdtMax": 40.829092825207724,
+   "lp_parcial": -11.585840196927657
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 1,
+   "Rsello": 2781.928813664031,
+   "union": 0.8904031669156178,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -47.40419817575654,
+   "I": 8,
+   "n": 1,
+   "vBase": -63.800984438881656,
+   "Ih": -1.2022430281049028,
+   "anchura": 2.662176987219027,
+   "altura": 32.44475475429758,
+   "pico": -4.828268221274175,
+   "comienzo": -37.273022975571756,
+   "dVdtMax": 44.60618364590681,
+   "lp_parcial": -7.842233732031151
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 1,
+   "Rsello": 4459.151771324899,
+   "union": 0.5227289401589135,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.657330382916285,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.803432454932334,
+   "Ih": -1.1608627937133384,
+   "anchura": 2.0330880728861302,
+   "altura": 42.89107560889316,
+   "pico": 3.530101195066296,
+   "comienzo": -39.36097441382687,
+   "dVdtMax": 69.68371920095004,
+   "lp_parcial": -2.8915841717123376
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.70 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 1,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 8.331e-2 nS) ΔV ya es 20.59 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 3,
+   "Rsello": 2257.9462540156005,
+   "union": 1.1306705433418613,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -45.413150974484076,
+   "I": 16,
+   "n": 1,
+   "vBase": -63.80046336228853,
+   "Ih": -1.2076433288677428,
+   "anchura": 2.932622584678029,
+   "altura": 30.95027175793969,
+   "pico": -5.615936403246552,
+   "comienzo": -36.56620816118624,
+   "dVdtMax": 40.89175657428801,
+   "lp_parcial": -11.093969392252303
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 3,
+   "Rsello": 2803.1410303390335,
+   "union": 0.8792333045672807,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -47.593127485333426,
+   "I": 8,
+   "n": 1,
+   "vBase": -63.80099526167088,
+   "Ih": -1.1934768248016374,
+   "anchura": 2.6132424859333696,
+   "altura": 32.719514679934555,
+   "pico": -4.475148584968546,
+   "comienzo": -37.1946632649031,
+   "dVdtMax": 45.640007643783576,
+   "lp_parcial": -7.348123341552915
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 3,
+   "Rsello": 4520.716363863532,
+   "union": 0.5116478626092186,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.726648862649274,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.803514692655185,
+   "Ih": -1.1514384307553318,
+   "anchura": 2.0275640319705417,
+   "altura": 42.86445782528849,
+   "pico": 3.5255363951790213,
+   "comienzo": -39.338921430109465,
+   "dVdtMax": 69.7757925433569,
+   "lp_parcial": -2.8626147904014547
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.69 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 3,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 8.157e-2 nS) ΔV ya es 20.58 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 10,
+   "Rsello": 2304.2619835907567,
+   "union": 1.0913113080401475,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -45.53606522705569,
+   "I": 16,
+   "n": 1,
+   "vBase": -63.80047517408494,
+   "Ih": -1.1781534083028722,
+   "anchura": 2.853505121969647,
+   "altura": 30.97049233612164,
+   "pico": -5.610197810585116,
+   "comienzo": -36.58069014670676,
+   "dVdtMax": 41.56929679809973,
+   "lp_parcial": -9.6395377284933
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 10,
+   "Rsello": 2880.347878390153,
+   "union": 0.8402505741471208,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -48.21185404890857,
+   "I": 8,
+   "n": 1,
+   "vBase": -63.80103505849293,
+   "Ih": -1.1626814458122163,
+   "anchura": 2.5227511892317125,
+   "altura": 33.74217134319508,
+   "pico": -3.7020940007938257,
+   "comienzo": -37.44426534398891,
+   "dVdtMax": 48.432004237480676,
+   "lp_parcial": -6.8066284349020725
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 10,
+   "Rsello": 4751.502464485784,
+   "union": 0.4729606026201436,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -26.96720261623728,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.803833180008105,
+   "Ih": -1.1183102069587516,
+   "anchura": 2.013957492645204,
+   "altura": 42.89219502865745,
+   "pico": 3.515994531981741,
+   "comienzo": -39.37620049667571,
+   "dVdtMax": 70.01042019230258,
+   "lp_parcial": -2.755253536363463
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 10,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.63 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 10,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 7.546e-2 nS) ΔV ya es 20.53 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 128,
+   "gKdr": 30,
+   "Rsello": 2449.5650278306803,
+   "union": 0.979872651010262,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -47.391724288838866,
+   "I": 16,
+   "n": 2,
+   "vBase": -63.800512602673216,
+   "Ih": -1.093031515478755,
+   "anchura": 2.6705259387344995,
+   "altura": 31.086603592763144,
+   "pico": -5.579423318550757,
+   "comienzo": -36.6660269113139,
+   "dVdtMax": 42.71682940341324,
+   "lp_parcial": -7.947157836696147
+  },
+  {
+   "s": "TEH1",
+   "gNa": 181.018,
+   "gKdr": 30,
+   "Rsello": 3129.9540011776917,
+   "union": 0.729811993713525,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -53.69217754273401,
+   "I": 8,
+   "n": 4,
+   "vBase": -63.80116873037904,
+   "Ih": -1.0737011561977434,
+   "anchura": 2.3590441421101787,
+   "altura": 34.925194981104,
+   "pico": -2.7393759833090527,
+   "comienzo": -37.66457096441305,
+   "dVdtMax": 52.03688859540099,
+   "lp_parcial": -10.745141397759763
+  },
+  {
+   "s": "TEH1",
+   "gNa": 256,
+   "gKdr": 30,
+   "Rsello": 5577.915227125517,
+   "union": 0.3632332874391877,
+   "via": "rPasivaPara",
+   "P_usado": {
+    "etiqueta": 0,
+    "valor": 0
+   },
+   "umbral": -27.56891722962624,
+   "I": 8,
+   "n": 2,
+   "vBase": -63.80511880007539,
+   "Ih": -1.0224037114356532,
+   "anchura": 1.9742630265918706,
+   "altura": 42.8175804652555,
+   "pico": 3.465221610861395,
+   "comienzo": -39.35235885439411,
+   "dVdtMax": 70.30922129024931,
+   "lp_parcial": -2.5434320669144372
+  },
+  {
+   "s": "TEH1",
+   "gNa": 362.035,
+   "gKdr": 30,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 1.000e-4 nS) ΔV ya es 21.46 < 21,75"
+  },
+  {
+   "s": "TEH1",
+   "gNa": 512,
+   "gKdr": 30,
+   "imposible": "pasivoBanco: en el borde de la franja válida (unión 5.807e-2 nS) ΔV ya es 20.42 < 21,75"
+  }
+ ],
+ "rehecho": false,
+ "pasivo": "pasivoBanco v2 (franja válida por bisección)"
+}

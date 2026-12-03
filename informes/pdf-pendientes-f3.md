@@ -1,0 +1,9 @@
+# PDF que el equipo no ha podido descargar (fase 3) — para Alberto por la mañana
+
+> **Aviso del bibliotecario (26/11/2026):** HISTORIA (misión 1). Gouwens y Wilson 2009 ya está en `~/proyectos/mosca-lecturas/texto/Gouwens_Wilson_2009.txt` (MISION §6). Antes de pedir otro PDF, mira la biblioteca (L-37).
+(cada agente añade: referencia completa, para qué hace falta, enlace si lo hay)
+
+- **Gouwens NW, Wilson RI (2009) J Neurosci 29:6239–6249**, «Signal propagation in Drosophila central neurons». Ingeniero, para el motor 3 (`informes/ingenieria-motor3.md`): métodos del modelo morfológico de PN (Rm por zonas, ajuste de Ri y Cm, pipeta en el ajuste). En el equipo solo están sus números de tabla (`lecturas/cable-constantes.md`). PMC: PMC2718812 (no comprobado si se sirve).
+- **Manual del amplificador Axopatch 200B** (Molecular Devices). Ingeniero, motor 3: saber si en current clamp tiene compensación de puente (bridge balance). Sirve para saber cuánto de la subida «de golpe» de la 3C (D4) puede ser artefacto del electrodo. Ya pedido en `mosca-lecturas/full_membrana/salman_metodos.md`.
+- **Lin WH, Wright DE, Muraro NI, Baines RA (2009) J Neurophysiol 102:1994–2006**, «Alternative splicing in the voltage-gated sodium channel DmNav regulates activation, inactivation, and persistent current». DOI 10.1152/jn.00613.2009; PMC2746785 (hoy da la pantalla de verificación; la editorial da 403). Investigador, ronda 4, opción 1 (`lecturas/fase3-variantes-para.md`): faltan las **Tablas 3 y 4 completas** (V½ y PENDIENTES de activación y de inactivación de las 15–17 variantes de embrión), la composición de exones de cada variante y **cuántos mV mueve el exón h** la inactivación.
+- **Tan J, Liu Z, Nomura Y, Goldin AL, Dong K (2002) J Neurosci 22:5300–5309** (protocolos de Olson 2008: mantenimiento, duración de los prepulsos y temperatura). Investigador, misma tarea. Solo para confirmar el protocolo; no es imprescindible.

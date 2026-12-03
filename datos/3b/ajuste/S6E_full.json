@@ -1,0 +1,28 @@
+{
+ "fuente": "Barth-Maron et al. 2023, Curr Biol 33:5109, Supplemental Information, Fig. S6E «Full LN» (n = 6), imagen de la pág. 7 del suplemento",
+ "archivo": "descargas/registros_full/bm_sup_p7.png",
+ "guion": "datos/3b/guiones/leer_S6E.py",
+ "marca": "🟡 leído de figura (ráster 200 ppp)",
+ "uso_MISION": "J6 (ajuste; solo al final y solo una escala)",
+ "estimulo": "2-heptanona 10^-2, pulso de 2 s (pie de la figura)",
+ "magnitud": "Δ tasa de disparo (Hz) respecto a la basal; media de n = 6 Full",
+ "calibracion": {
+  "x_eje_px": 1074,
+  "y_marca_0_px": 794.0,
+  "y_marca_50_px": 722.0,
+  "Hz_por_px": 0.6944,
+  "barra_olor_px_por_s": 30.5,
+  "grosor_linea_media_px": 1.0,
+  "fila_inicio_busqueda_px": 640
+ },
+ "pico_media_Hz": 83.0,
+ "x_pico_media_px": 1104,
+ "techo_lineas_grises_Hz": 99.3,
+ "sigma_lectura_Hz": 1.4,
+ "sigma_entre_celulas": "NO medible: las 6 líneas grises se solapan en el pico. Cota: el techo gris (célula más alta) está 16 Hz por encima de la media.",
+ "advertencias": [
+  "No se dice la anchura de la ventana del histograma de tasa: el pico depende de ella.",
+  "Es Δ tasa (se resta la basal).",
+  "Ráster: el antialias y el grosor de la línea limitan la lectura del pico."
+ ]
+}

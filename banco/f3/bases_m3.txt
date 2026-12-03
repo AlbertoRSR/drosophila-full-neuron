@@ -1,0 +1,5 @@
+# Bases del motor 3 (adenda 4c, elección mecánica: LL umbral DE 7,9 + anchura DE 0,40, suelo −4,1 cada término)
+# B1-m3: Ping 3,5 τ 3580: mejor 54 (borde) → ampliación única {56;58} → g_Na 58, g_Kdr 10 (umbral −21,1, sin anchura medible, LL −5,89; sigue en el borde ampliado: no se amplía más)
+# B2-m3: Ping 5 τ 1500: g_Na 50, g_Kdr 0,1 (umbral −27,8, anchura 2,69 ms, LL −1,57)
+B1m3 Ping 3.5 0 3580 TEH1 58 10
+B2m3 Ping 5 0 1500 TEH1 50 0.1

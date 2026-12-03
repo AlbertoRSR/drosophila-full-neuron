@@ -1,0 +1,1829 @@
+{
+ "que": "Registros continuos «Opto_odor_stim_new» de las Full de Salman 2026 (in vivo, 50 kHz, voltaje)",
+ "marca": "🟢 medido en los .abf de OSF; eventos detectados en el voltaje (no hay marca del estímulo): su origen (olor, luz o corriente) es ⚪",
+ "metodo": {
+  "disparo": "P2-11 por forma, a 10 kHz (media de 5 muestras)",
+  "eventos": ", por archivo y por célula:\n- EVENTOS: no hay marca del olor ni de la luz (IN 4/IN 5 planos), así que se buscan en el voltaje:\n  mediana cada 100 ms; base = mediana de los 3 s anteriores; un evento empieza cuando la traza sube\n  ≥ 3 mV sobre la base y sigue ≥ 2 mV en los 2 tramos siguientes, y acaba cuando baja de 1,5 mV.\n  Si dura 0,3–3 s es un «transitorio» (candidato a olor o luz de 1 s, Salman: «for 1 second»);\n  si dura > 3 s es un «escalón sostenido» (probable corriente puesta a mano). Lo mismo hacia abajo.\n- REPOSO (A1): disparos/s fuera de eventos y de escalones sostenidos, con la traza válida.\n- RESPUESTA (A2–A3, como banco/f3/puntuacion_red.js): tasa con ventana Hanning de 150 ms centrada,\n  cada 1 ms; pico en el evento; arranque = primer instante en que la tasa llega a 5 Hz; tasas a\n  arranque + 0,30 y + 0,55 s; sostenida desde arranque + 1,3 s hasta el final del evento (si cabe)."
+ },
+ "celulas": [
+  {
+   "id": "il3-N1",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N1/23731009.abf",
+     "fecha": "2023-07-31 15:18:57.152000",
+     "duracion_s": 74.081,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9474,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.228
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 71.0,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -54.18,
+     "reposo_V_rango_mV": [
+      -55.8,
+      -50.8
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N1/23731024.abf",
+     "fecha": "2023-07-31 15:30:44.403000",
+     "duracion_s": 152.855,
+     "fraccion_valida": 0.9572,
+     "cociente_Imscaled_Vm": 0.9135,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.228
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 1,
+     "reposo_s": 30.3,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -50.81,
+     "reposo_V_rango_mV": [
+      -51.4,
+      -50.3
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 0.327,
+       "t_ini_s": 26.9,
+       "dur_s": 2.9,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -50.62,
+       "dV_max_mV": 12.83,
+       "dV_medio_mV": 12.45,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 4.187,
+       "t_ini_s": 29.8,
+       "dur_s": 3.6,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": -38.12,
+       "dV_max_mV": -24.73,
+       "dV_medio_mV": -14.22,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 4.294,
+       "t_ini_s": 33.4,
+       "dur_s": 1.2,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -50.59,
+       "dV_max_mV": 20.93,
+       "dV_medio_mV": 19.19,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 3.791,
+       "t_ini_s": 41.6,
+       "dur_s": 1.5,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -50.8,
+       "dV_max_mV": 25.27,
+       "dV_medio_mV": 23.9,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.19,
+       "t_ini_s": 43.1,
+       "dur_s": 1.2,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -45.81,
+       "dV_max_mV": -5.04,
+       "dV_medio_mV": -4.82,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": true
+      },
+      {
+       "meseta_sd_mV": 0.779,
+       "t_ini_s": 44.3,
+       "dur_s": 7.3,
+       "signo": 1,
+       "tipo": "sostenido",
+       "V_base_mV": -45.55,
+       "dV_max_mV": 34.94,
+       "dV_medio_mV": 33.89,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.751,
+       "t_ini_s": 51.6,
+       "dur_s": 1.1,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -11.12,
+       "dV_max_mV": -38.23,
+       "dV_medio_mV": -37.83,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.72,
+       "t_ini_s": 52.7,
+       "dur_s": 4.1,
+       "signo": 1,
+       "tipo": "sostenido",
+       "V_base_mV": -11.12,
+       "dV_max_mV": 23.83,
+       "dV_medio_mV": 22.51,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 2.497,
+       "t_ini_s": 56.8,
+       "dur_s": 43.1,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": 12.27,
+       "dV_max_mV": -61.95,
+       "dV_medio_mV": -58.12,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 2.34,
+       "t_ini_s": 99.9,
+       "dur_s": 2.0,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -43.33,
+       "dV_max_mV": 61.09,
+       "dV_medio_mV": 58.72,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 20.359,
+       "t_ini_s": 101.9,
+       "dur_s": 43.9,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": 14.73,
+       "dV_max_mV": -60.89,
+       "dV_medio_mV": -47.39,
+       "termina_en_hueco": true,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 4,
+     "intervalos_entre_transitorios_s": [
+      6.5,
+      8.2,
+      58.3
+     ],
+     "umbral_mV_mediana": -45.98,
+     "pico_mV_mediana": 24.9,
+     "prominencia_mV_mediana": 71.51,
+     "dvdt_max_Vs_mediana": 101.4,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N1/23731009.abf",
+    "descargas/salman-il3ln6/extraido/N1/23731024.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.0,
+   "reposo_total_s": 101.3,
+   "reposo_disparos": 0,
+   "reposo_V_mediana_mV": -52.5,
+   "n_transitorios_arriba": 0,
+   "transitorios_t_ini_s": [],
+   "transitorios_V_base_mV": [],
+   "transitorios_dV_mV": [],
+   "transitorios_dV_medio_mV": [],
+   "transitorios_dur_s": [],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": null,
+   "n_sostenidos": 5,
+   "sostenidos": [
+    [
+     "23731024.abf",
+     29.8,
+     3.6,
+     -24.73,
+     0
+    ],
+    [
+     "23731024.abf",
+     44.3,
+     7.3,
+     34.94,
+     0
+    ],
+    [
+     "23731024.abf",
+     52.7,
+     4.1,
+     23.83,
+     0
+    ],
+    [
+     "23731024.abf",
+     56.8,
+     43.1,
+     -61.95,
+     0
+    ],
+    [
+     "23731024.abf",
+     101.9,
+     43.9,
+     -60.89,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "il3-N2",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N2/23801034.abf",
+     "fecha": "2023-08-01 15:05:01.859000",
+     "duracion_s": 80.271,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9457,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 77.2,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -48.49,
+     "reposo_V_rango_mV": [
+      -48.8,
+      -47.3
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N2/23801049.abf",
+     "fecha": "2023-08-01 15:29:31.891000",
+     "duracion_s": 136.731,
+     "fraccion_valida": 0.963,
+     "cociente_Imscaled_Vm": 0.9606,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 1,
+     "reposo_s": 113.5,
+     "reposo_disparos": 1,
+     "reposo_Hz": 0.009,
+     "reposo_V_mediana_mV": -34.28,
+     "reposo_V_rango_mV": [
+      -38.5,
+      -27.6
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 0.062,
+       "t_ini_s": 86.6,
+       "dur_s": 0.3,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -37.16,
+       "dV_max_mV": 3.23,
+       "dV_medio_mV": 3.14,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": true
+      },
+      {
+       "meseta_sd_mV": 0.462,
+       "t_ini_s": 89.7,
+       "dur_s": 1.5,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -37.77,
+       "dV_max_mV": 28.94,
+       "dV_medio_mV": 28.52,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.089,
+       "t_ini_s": 91.2,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -23.78,
+       "dV_max_mV": -13.25,
+       "dV_medio_mV": -13.15,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": true
+      },
+      {
+       "meseta_sd_mV": 0.156,
+       "t_ini_s": 91.7,
+       "dur_s": 0.5,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -23.5,
+       "dV_max_mV": 14.29,
+       "dV_medio_mV": 14.14,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": true
+      },
+      {
+       "meseta_sd_mV": 0.221,
+       "t_ini_s": 92.2,
+       "dur_s": 1.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -9.54,
+       "dV_max_mV": -27.41,
+       "dV_medio_mV": -27.17,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": true
+      },
+      {
+       "meseta_sd_mV": 11.678,
+       "t_ini_s": 93.6,
+       "dur_s": 2.3,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -36.62,
+       "dV_max_mV": 38.91,
+       "dV_medio_mV": 33.62,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.725,
+       "t_ini_s": 95.9,
+       "dur_s": 2.8,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": 1.39,
+       "dV_max_mV": -38.93,
+       "dV_medio_mV": -37.93,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 12.406,
+       "t_ini_s": 98.7,
+       "dur_s": 0.7,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -36.54,
+       "dV_max_mV": 42.77,
+       "dV_medio_mV": 37.46,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.464,
+       "t_ini_s": 99.9,
+       "dur_s": 0.5,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -36.61,
+       "dV_max_mV": 43.85,
+       "dV_medio_mV": 43.37,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.737,
+       "t_ini_s": 128.5,
+       "dur_s": 1.1,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -39.75,
+       "dV_max_mV": -9.9,
+       "dV_medio_mV": -4.43,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 6.369,
+       "t_ini_s": 129.6,
+       "dur_s": 2.0,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -40.78,
+       "dV_max_mV": 44.24,
+       "dV_medio_mV": 40.41,
+       "termina_en_hueco": true,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 7,
+     "intervalos_entre_transitorios_s": [
+      3.1,
+      2.0,
+      1.9,
+      5.1,
+      1.2,
+      29.7
+     ],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": -24.15,
+     "prominencia_mV_mediana": 15.84,
+     "dvdt_max_Vs_mediana": 8.1,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N2/23801034.abf",
+    "descargas/salman-il3ln6/extraido/N2/23801049.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.005,
+   "reposo_total_s": 190.7,
+   "reposo_disparos": 1,
+   "reposo_V_mediana_mV": -41.39,
+   "n_transitorios_arriba": 0,
+   "transitorios_t_ini_s": [],
+   "transitorios_V_base_mV": [],
+   "transitorios_dV_mV": [],
+   "transitorios_dV_medio_mV": [],
+   "transitorios_dur_s": [],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": null,
+   "n_sostenidos": 0,
+   "sostenidos": []
+  },
+  {
+   "id": "il3-N3",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N3/23807010.abf",
+     "fecha": "2023-08-07 13:26:21.931000",
+     "duracion_s": 77.326,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9421,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 74.3,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -50.12,
+     "reposo_V_rango_mV": [
+      -54.4,
+      -40.6
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N3/23807024.abf",
+     "fecha": "2023-08-07 13:32:35.331000",
+     "duracion_s": 92.252,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9132,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.228
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 17.5,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -58.78,
+     "reposo_V_rango_mV": [
+      -59.4,
+      -58.0
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 15.648,
+       "t_ini_s": 20.5,
+       "dur_s": 71.7,
+       "signo": 1,
+       "tipo": "sostenido",
+       "V_base_mV": -58.05,
+       "dV_max_mV": 67.73,
+       "dV_medio_mV": 16.78,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N3/23807010.abf",
+    "descargas/salman-il3ln6/extraido/N3/23807024.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.0,
+   "reposo_total_s": 91.8,
+   "reposo_disparos": 0,
+   "reposo_V_mediana_mV": -54.45,
+   "n_transitorios_arriba": 0,
+   "transitorios_t_ini_s": [],
+   "transitorios_V_base_mV": [],
+   "transitorios_dV_mV": [],
+   "transitorios_dV_medio_mV": [],
+   "transitorios_dur_s": [],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": null,
+   "n_sostenidos": 1,
+   "sostenidos": [
+    [
+     "23807024.abf",
+     20.5,
+     71.7,
+     67.73,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "il3-N4",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N4/23807025.abf",
+     "fecha": "2023-08-07 14:40:45.045000",
+     "duracion_s": 48.273,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9442,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 45.2,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -52.07,
+     "reposo_V_rango_mV": [
+      -54.4,
+      -47.8
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N4/23807040.abf",
+     "fecha": "2023-08-07 14:46:37.546000",
+     "duracion_s": 88.658,
+     "fraccion_valida": 0.9238,
+     "cociente_Imscaled_Vm": 0.9132,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 7.9,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -33.81,
+     "reposo_V_rango_mV": [
+      -34.1,
+      -33.3
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 1.74,
+       "t_ini_s": 8.9,
+       "dur_s": 0.4,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.7,
+       "dV_max_mV": 6.3,
+       "dV_medio_mV": 5.09,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": true,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 7.847,
+       "t_ini_s": 10.4,
+       "dur_s": 0.7,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.8,
+       "dV_max_mV": 24.85,
+       "dV_medio_mV": 20.67,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 6.781,
+       "t_ini_s": 12.6,
+       "dur_s": 1.4,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.84,
+       "dV_max_mV": 42.17,
+       "dV_medio_mV": 37.1,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 10.208,
+       "t_ini_s": 14.9,
+       "dur_s": 1.0,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.17,
+       "dV_max_mV": 45.63,
+       "dV_medio_mV": 38.54,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 10.537,
+       "t_ini_s": 15.9,
+       "dur_s": 57.4,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": 4.78,
+       "dV_max_mV": -75.22,
+       "dV_medio_mV": -53.02,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.282,
+       "t_ini_s": 73.3,
+       "dur_s": 0.6,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -26.7,
+       "dV_max_mV": 34.77,
+       "dV_medio_mV": 32.95,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.903,
+       "t_ini_s": 73.9,
+       "dur_s": 5.9,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": -16.32,
+       "dV_max_mV": -14.93,
+       "dV_medio_mV": -13.56,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.572,
+       "t_ini_s": 79.8,
+       "dur_s": 2.0,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -30.56,
+       "dV_max_mV": 41.13,
+       "dV_medio_mV": 39.66,
+       "termina_en_hueco": true,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 6,
+     "intervalos_entre_transitorios_s": [
+      1.5,
+      2.2,
+      2.3,
+      58.4,
+      6.5
+     ],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N4/23807025.abf",
+    "descargas/salman-il3ln6/extraido/N4/23807040.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.0,
+   "reposo_total_s": 53.1,
+   "reposo_disparos": 0,
+   "reposo_V_mediana_mV": -42.94,
+   "n_transitorios_arriba": 1,
+   "transitorios_t_ini_s": [
+    [
+     "23807040.abf",
+     8.9
+    ]
+   ],
+   "transitorios_V_base_mV": [
+    -33.7
+   ],
+   "transitorios_dV_mV": [
+    6.3
+   ],
+   "transitorios_dV_medio_mV": [
+    5.09
+   ],
+   "transitorios_dur_s": [
+    0.4
+   ],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [
+    0
+   ],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": 0.0,
+   "n_sostenidos": 2,
+   "sostenidos": [
+    [
+     "23807040.abf",
+     15.9,
+     57.4,
+     -75.22,
+     0
+    ],
+    [
+     "23807040.abf",
+     73.9,
+     5.9,
+     -14.93,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "il3-N5",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N5/23807062.abf",
+     "fecha": "2023-08-07 16:33:12.638000",
+     "duracion_s": 67.492,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9412,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.228
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 64.4,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -51.82,
+     "reposo_V_rango_mV": [
+      -52.0,
+      -49.7
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N5/23807074.abf",
+     "fecha": "2023-08-07 16:39:56.730000",
+     "duracion_s": 92.951,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9133,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.228
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 32.5,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -40.72,
+     "reposo_V_rango_mV": [
+      -41.0,
+      -40.5
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 3.014,
+       "t_ini_s": 34.9,
+       "dur_s": 1.5,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -40.62,
+       "dV_max_mV": 17.82,
+       "dV_medio_mV": 16.67,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.324,
+       "t_ini_s": 37.5,
+       "dur_s": 2.4,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -37.85,
+       "dV_max_mV": 28.63,
+       "dV_medio_mV": 27.69,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 5.21,
+       "t_ini_s": 39.9,
+       "dur_s": 1.1,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -10.02,
+       "dV_max_mV": -30.87,
+       "dV_medio_mV": -29.09,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.824,
+       "t_ini_s": 41.0,
+       "dur_s": 1.7,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -10.02,
+       "dV_max_mV": 12.91,
+       "dV_medio_mV": 9.73,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.001,
+        "arranque_s": null
+       },
+       "olor_probable": true,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.548,
+       "t_ini_s": 42.7,
+       "dur_s": 50.2,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": -2.75,
+       "dV_max_mV": -38.13,
+       "dV_medio_mV": -35.27,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 3,
+     "intervalos_entre_transitorios_s": [
+      2.6,
+      3.5
+     ],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N5/23807062.abf",
+    "descargas/salman-il3ln6/extraido/N5/23807074.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.0,
+   "reposo_total_s": 96.9,
+   "reposo_disparos": 0,
+   "reposo_V_mediana_mV": -46.27,
+   "n_transitorios_arriba": 1,
+   "transitorios_t_ini_s": [
+    [
+     "23807074.abf",
+     41.0
+    ]
+   ],
+   "transitorios_V_base_mV": [
+    -10.02
+   ],
+   "transitorios_dV_mV": [
+    12.91
+   ],
+   "transitorios_dV_medio_mV": [
+    9.73
+   ],
+   "transitorios_dur_s": [
+    1.7
+   ],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [
+    0
+   ],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": 0.0,
+   "n_sostenidos": 1,
+   "sostenidos": [
+    [
+     "23807074.abf",
+     42.7,
+     50.2,
+     -38.13,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "il3-N7",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N7/23808020.abf",
+     "fecha": "2023-08-08 13:37:08.674000",
+     "duracion_s": 71.086,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.4696,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.224,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 47.2,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -50.24,
+     "reposo_V_rango_mV": [
+      -51.7,
+      -49.7
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 3.108,
+       "t_ini_s": 50.3,
+       "dur_s": 20.7,
+       "signo": -1,
+       "tipo": "sostenido",
+       "V_base_mV": -49.62,
+       "dV_max_mV": -13.66,
+       "dV_medio_mV": -10.75,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N7/23808021.abf",
+     "fecha": "2023-08-08 13:38:20.703000",
+     "duracion_s": 49.321,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.4691,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.223,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 0,
+     "reposo_s": 46.3,
+     "reposo_disparos": 0,
+     "reposo_Hz": 0.0,
+     "reposo_V_mediana_mV": -60.19,
+     "reposo_V_rango_mV": [
+      -61.5,
+      -59.1
+     ],
+     "eventos": [],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": null,
+     "pico_mV_mediana": null,
+     "prominencia_mV_mediana": null,
+     "dvdt_max_Vs_mediana": null,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N7/23808020.abf",
+    "descargas/salman-il3ln6/extraido/N7/23808021.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.0,
+   "reposo_total_s": 93.5,
+   "reposo_disparos": 0,
+   "reposo_V_mediana_mV": -55.22,
+   "n_transitorios_arriba": 0,
+   "transitorios_t_ini_s": [],
+   "transitorios_V_base_mV": [],
+   "transitorios_dV_mV": [],
+   "transitorios_dV_medio_mV": [],
+   "transitorios_dur_s": [],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": null,
+   "n_sostenidos": 1,
+   "sostenidos": [
+    [
+     "23808020.abf",
+     50.3,
+     20.7,
+     -13.66,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "il3-N8",
+   "en_hoja7": false,
+   "archivos": [
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N8/24516000.abf",
+     "fecha": "2024-05-16 13:15:01.838000",
+     "duracion_s": 153.853,
+     "fraccion_valida": 1.0,
+     "cociente_Imscaled_Vm": 0.9508,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.224,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 34,
+     "reposo_s": 129.9,
+     "reposo_disparos": 19,
+     "reposo_Hz": 0.146,
+     "reposo_V_mediana_mV": -33.0,
+     "reposo_V_rango_mV": [
+      -34.8,
+      -30.8
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 0.848,
+       "t_ini_s": 96.5,
+       "dur_s": 0.6,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.47,
+       "dV_max_mV": -4.42,
+       "dV_medio_mV": -2.9,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.702,
+       "t_ini_s": 107.2,
+       "dur_s": 0.7,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.84,
+       "dV_max_mV": -3.8,
+       "dV_medio_mV": -2.56,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.776,
+       "t_ini_s": 110.7,
+       "dur_s": 0.6,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.59,
+       "dV_max_mV": -4.59,
+       "dV_medio_mV": -3.08,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.472,
+       "t_ini_s": 117.5,
+       "dur_s": 2.8,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -35.09,
+       "dV_max_mV": 6.93,
+       "dV_medio_mV": 3.69,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "respuesta": {
+        "pico_Hz": 13.33,
+        "t_pico_s": 2.821,
+        "arranque_s": 2.778,
+        "r300_Hz": 0.0,
+        "r550_Hz": null,
+        "sostenida_Hz": null,
+        "cociente_sost_pico": null
+       },
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.839,
+       "t_ini_s": 120.3,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.9,
+       "dV_max_mV": -4.52,
+       "dV_medio_mV": -3.06,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.479,
+       "t_ini_s": 123.3,
+       "dur_s": 0.4,
+       "signo": 1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.02,
+       "dV_max_mV": 3.32,
+       "dV_medio_mV": 2.74,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "respuesta": {
+        "pico_Hz": 0.0,
+        "t_pico_s": 0.0,
+        "arranque_s": null
+       },
+       "olor_probable": true,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.682,
+       "t_ini_s": 125.8,
+       "dur_s": 0.9,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.84,
+       "dV_max_mV": -4.09,
+       "dV_medio_mV": -2.86,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.971,
+       "t_ini_s": 128.6,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.69,
+       "dV_max_mV": -4.42,
+       "dV_medio_mV": -3.29,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.153,
+       "t_ini_s": 129.8,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.1,
+       "dV_max_mV": -5.21,
+       "dV_medio_mV": -3.48,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.872,
+       "t_ini_s": 130.9,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -31.64,
+       "dV_max_mV": -4.06,
+       "dV_medio_mV": -2.81,
+       "termina_en_hueco": false,
+       "n_disparos": 2,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 1.209,
+       "t_ini_s": 131.7,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.38,
+       "dV_max_mV": -4.6,
+       "dV_medio_mV": -2.89,
+       "termina_en_hueco": false,
+       "n_disparos": 2,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.94,
+       "t_ini_s": 132.6,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.79,
+       "dV_max_mV": -4.19,
+       "dV_medio_mV": -2.72,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.938,
+       "t_ini_s": 137.1,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.94,
+       "dV_max_mV": -4.18,
+       "dV_medio_mV": -2.96,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.749,
+       "t_ini_s": 140.6,
+       "dur_s": 0.3,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.59,
+       "dV_max_mV": -4.07,
+       "dV_medio_mV": -3.01,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.584,
+       "t_ini_s": 142.2,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.55,
+       "dV_max_mV": -3.88,
+       "dV_medio_mV": -3.07,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.98,
+       "t_ini_s": 143.5,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.91,
+       "dV_max_mV": -4.09,
+       "dV_medio_mV": -2.82,
+       "termina_en_hueco": false,
+       "n_disparos": 1,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.864,
+       "t_ini_s": 145.5,
+       "dur_s": 0.3,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.91,
+       "dV_max_mV": -4.54,
+       "dV_medio_mV": -3.4,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.793,
+       "t_ini_s": 149.8,
+       "dur_s": 0.5,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -33.16,
+       "dV_max_mV": -3.83,
+       "dV_medio_mV": -2.51,
+       "termina_en_hueco": false,
+       "n_disparos": 2,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.634,
+       "t_ini_s": 151.7,
+       "dur_s": 0.3,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.84,
+       "dV_max_mV": -3.95,
+       "dV_medio_mV": -3.06,
+       "termina_en_hueco": false,
+       "n_disparos": 2,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 0.979,
+       "t_ini_s": 153.4,
+       "dur_s": 0.4,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -32.73,
+       "dV_max_mV": -4.33,
+       "dV_medio_mV": -3.03,
+       "termina_en_hueco": false,
+       "n_disparos": 0,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 2,
+     "intervalos_entre_transitorios_s": [
+      5.8
+     ],
+     "umbral_mV_mediana": -13.91,
+     "pico_mV_mediana": 14.05,
+     "prominencia_mV_mediana": 38.27,
+     "dvdt_max_Vs_mediana": 29.5,
+     "celula_entera": true
+    },
+    {
+     "archivo": "descargas/salman-il3ln6/extraido/N8/24516005.abf",
+     "fecha": "2024-05-16 13:19:04.910000",
+     "duracion_s": 147.464,
+     "fraccion_valida": 0.9505,
+     "cociente_Imscaled_Vm": 1.0201,
+     "IN4_rango_V": [
+      1.664,
+      1.668
+     ],
+     "IN5_rango_V": [
+      3.224,
+      3.229
+     ],
+     "dac_mantenimiento": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "n_disparos_total": 44,
+     "reposo_s": 6.1,
+     "reposo_disparos": 10,
+     "reposo_Hz": 1.639,
+     "reposo_V_mediana_mV": -35.33,
+     "reposo_V_rango_mV": [
+      -39.1,
+      -30.5
+     ],
+     "eventos": [
+      {
+       "meseta_sd_mV": 0.832,
+       "t_ini_s": 4.3,
+       "dur_s": 0.3,
+       "signo": -1,
+       "tipo": "transitorio",
+       "V_base_mV": -34.37,
+       "dV_max_mV": -4.32,
+       "dV_medio_mV": -3.18,
+       "termina_en_hueco": false,
+       "n_disparos": 2,
+       "olor_probable": false,
+       "cuadrado": false
+      },
+      {
+       "meseta_sd_mV": 3.718,
+       "t_ini_s": 9.9,
+       "dur_s": 130.1,
+       "signo": 1,
+       "tipo": "sostenido",
+       "V_base_mV": -35.56,
+       "dV_max_mV": 36.2,
+       "dV_medio_mV": 27.58,
+       "termina_en_hueco": true,
+       "n_disparos": 27,
+       "olor_probable": false,
+       "cuadrado": false
+      }
+     ],
+     "n_transitorios_arriba": 0,
+     "intervalos_entre_transitorios_s": [],
+     "umbral_mV_mediana": -8.01,
+     "pico_mV_mediana": 10.02,
+     "prominencia_mV_mediana": 28.26,
+     "dvdt_max_Vs_mediana": 19.5,
+     "celula_entera": true
+    }
+   ],
+   "archivos_celula_entera": [
+    "descargas/salman-il3ln6/extraido/N8/24516000.abf",
+    "descargas/salman-il3ln6/extraido/N8/24516005.abf"
+   ],
+   "archivos_excluidos_sin_celula_entera": [],
+   "A1_reposo_Hz": 0.213,
+   "reposo_total_s": 136.0,
+   "reposo_disparos": 29,
+   "reposo_V_mediana_mV": -34.16,
+   "n_transitorios_arriba": 1,
+   "transitorios_t_ini_s": [
+    [
+     "24516000.abf",
+     123.3
+    ]
+   ],
+   "transitorios_V_base_mV": [
+    -33.02
+   ],
+   "transitorios_dV_mV": [
+    3.32
+   ],
+   "transitorios_dV_medio_mV": [
+    2.74
+   ],
+   "transitorios_dur_s": [
+    0.4
+   ],
+   "transitorios_con_disparo": 0,
+   "transitorios_disparos": [
+    0
+   ],
+   "A2_pico_Hz_max": 0.0,
+   "A2_pico_Hz_mediana": 0.0,
+   "n_sostenidos": 1,
+   "sostenidos": [
+    [
+     "24516005.abf",
+     9.9,
+     130.1,
+     36.2,
+     27
+    ]
+   ]
+  }
+ ]
+}

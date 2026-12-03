@@ -1,0 +1,64 @@
+{
+ "nombre": "f2r_0_g45",
+ "_que": "Expediente de la Fase 3 (M3-12), fijado por el matemático el 28/11/2026 ANTES de ver ninguna semilla 101–120. No se cambia después de ver resultados; un cambio lleva commit, su porqué y el OK del revisor.",
+ "carpeta": "candidatos/f2r_0_g45",
+ "parametros_calibrados": 6,
+ "parametros_calibrados_lista": [
+  "gNa_nSpF 45 (con gKdr = 2,5·g_Na atado: cuenta 1)",
+  "V½ de la s∞ −44,5 (para_s Wang + para_ds_mV 0: la misma elección, cuenta 1)",
+  "reposo_objetivo_mV −65 (calibrado con Salman)",
+  "rm_cerca_kOhmcm2 1,0",
+  "rm_resto_kOhmcm2 50",
+  "rm_cerca_hasta_um 66"
+ ],
+ "_regla_parametros": "⚪ calibrados = claves de parametros.json con valor usado (no null) cuyo «ajustado_mirando_exigencia» no empieza por «no», o con «calibrad» en su origen o uso; dos claves atadas al mismo valor cuentan 1 (informes/m3-expediente-fase3.md §3)",
+ "A": {
+  "patron": "^integrar_f2r_0_g45_o1000_s(10[1-9]|11[0-9]|120)_comprobar_.*\\.json$",
+  "_nota": "red X4 copia oficial, olor 1 s, una corrida por semilla 101–120; A1, A2-r (20 Hz), A2-m, A2-g y desglose célula a célula (bloqueA_m3)"
+ },
+ "B": [
+  {
+   "etiqueta": "corriente_100pA",
+   "manera": "corriente",
+   "corriente_pA": 100,
+   "dur": 3,
+   "version": "fiel",
+   "patron": "^f2c_bfiel_f2r_0_g45_corriente_i100_dur3_comprobar_.*RUIDO_BFIELttx45.*\\.json$",
+   "ruido_bfiel": "ttx45"
+  },
+  {
+   "etiqueta": "corriente_125pA",
+   "manera": "corriente",
+   "corriente_pA": 125,
+   "dur": 3,
+   "version": "fiel",
+   "patron": "^f2c_bfiel_f2r_0_g45_corriente_i125_dur3_comprobar_.*RUIDO_BFIELttx45.*\\.json$",
+   "ruido_bfiel": "ttx45"
+  },
+  {
+   "etiqueta": "sello_100pA",
+   "manera": "sello",
+   "corriente_pA": 100,
+   "dur": 3,
+   "version": "fiel",
+   "patron": "^f2c_bfiel_f2r_0_g45_sello_i100_dur3_comprobar_.*RUIDO_BFIELttx45.*\\.json$",
+   "ruido_bfiel": "ttx45"
+  },
+  {
+   "etiqueta": "sello_125pA",
+   "manera": "sello",
+   "corriente_pA": 125,
+   "dur": 3,
+   "version": "fiel",
+   "patron": "^f2c_bfiel_f2r_0_g45_sello_i125_dur3_comprobar_.*RUIDO_BFIELttx45.*\\.json$",
+   "ruido_bfiel": "ttx45"
+  }
+ ],
+ "C": {
+  "dir": "banco/registros/m3",
+  "patron": "^c_salman_f2r_0_g45_h-60_comprobar\\.json$",
+  "_nota": "salida de banco/m3/c_salman_semillas.py sobre la corrida Salman −60 pA CON el ruido de base de Salman (SALMAN_SD_BASE_MV=0.17, la mediana de las 7), 5 semillas 101–105 «_comprobar_» (M3-13); bootstrap emparejado como los demás bloques"
+ },
+ "_D": "D = media de las distancias de las 4 condiciones de B (puntuar(), sin exceso; MISION §9 M3-03)",
+ "_cambios": "28/11 22:3x: C con ruido y 5 semillas emparejadas (M3-13, bloqueo del revisor F3F4 §3), antes de ver ninguna semilla · 29/11: cuenta de ⚪ con todos los atados contados una vez (aviso del biólogo, m3-biologia-piezas-2B.md): 7 / 6 (antes 9 / 8; la diferencia, 1, no cambia), antes de ver semillas · 03/12: B-fiel solo con RUIDO_BFIEL=ttx45 (calibrado con TTX, M3-08), en el patrón y comprobado por elegir.js; antes de ver semillas"
+}

@@ -1,0 +1,7 @@
+{"maquina":"servercasa","fecha":"2026-12-04 00:39","commit":"edccdc5","python":"~/jarvis-hud/fly/atlas/venv/bin/python",
+"huellas":{
+"banco/m3b/fase0/pliegues.py":"99c3cc22389a",
+"banco/m3b/fase0/pruebas_baratas.py":"5f4528763222",
+"banco/m3b/fase0/salman_leer.py":"7523fa57c534",
+"_":""},
+"corridas_x_semilla":0,"nota":"análisis de registros, sin simular"}

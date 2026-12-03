@@ -1,0 +1,189 @@
+{
+ "resumen_otras_LN": {
+  "ORN": {
+   "n_LN": 295,
+   "pct_quitado_mediana": 91.4,
+   "pct_quitado_suma": 56.3
+  },
+  "PN": {
+   "n_LN": 355,
+   "pct_quitado_mediana": 29.9,
+   "pct_quitado_suma": 12.4
+  },
+  "LN exc": {
+   "n_LN": 307,
+   "pct_quitado_mediana": 18.2,
+   "pct_quitado_suma": 7.0
+  },
+  "LN inh": {
+   "n_LN": 388,
+   "pct_quitado_mediana": 25.8,
+   "pct_quitado_suma": 13.5
+  },
+  "otras": {
+   "n_LN": 297,
+   "pct_quitado_mediana": 24.3,
+   "pct_quitado_suma": 21.3
+  },
+  "total": {
+   "n_LN": 425,
+   "pct_quitado_mediana": 35.7,
+   "pct_quitado_suma": 21.4
+  }
+ },
+ "fuente": "~/jarvis-hud/fly/conectoma.bin.gz",
+ "cabecera": [
+  1179408689,
+  138639,
+  15091983
+ ],
+ "por_LN2F_b": {
+  "58146": {
+   "PN": {
+    "parejas_1_4": 105,
+    "parejas_ge5": 57,
+    "sinapsis_1_4": 218,
+    "sinapsis_ge5": 756
+   },
+   "ORN": {
+    "parejas_1_4": 768,
+    "parejas_ge5": 471,
+    "sinapsis_1_4": 1609,
+    "sinapsis_ge5": 4333
+   },
+   "otras": {
+    "parejas_1_4": 34,
+    "parejas_ge5": 33,
+    "sinapsis_1_4": 65,
+    "sinapsis_ge5": 1376
+   },
+   "LN exc": {
+    "parejas_1_4": 10,
+    "parejas_ge5": 43,
+    "sinapsis_1_4": 21,
+    "sinapsis_ge5": 2165
+   },
+   "LN inh": {
+    "parejas_1_4": 68,
+    "parejas_ge5": 55,
+    "sinapsis_1_4": 126,
+    "sinapsis_ge5": 2643
+   }
+  },
+  "110077": {
+   "PN": {
+    "parejas_1_4": 108,
+    "parejas_ge5": 59,
+    "sinapsis_1_4": 230,
+    "sinapsis_ge5": 879
+   },
+   "ORN": {
+    "parejas_1_4": 744,
+    "parejas_ge5": 462,
+    "sinapsis_1_4": 1529,
+    "sinapsis_ge5": 4195
+   },
+   "otras": {
+    "parejas_1_4": 55,
+    "parejas_ge5": 45,
+    "sinapsis_1_4": 118,
+    "sinapsis_ge5": 1572
+   },
+   "LN exc": {
+    "parejas_1_4": 15,
+    "parejas_ge5": 40,
+    "sinapsis_1_4": 31,
+    "sinapsis_ge5": 2157
+   },
+   "LN inh": {
+    "parejas_1_4": 66,
+    "parejas_ge5": 65,
+    "sinapsis_1_4": 127,
+    "sinapsis_ge5": 2667
+   }
+  },
+  "7178": {
+   "ORN": {
+    "parejas_1_4": 711,
+    "parejas_ge5": 433,
+    "sinapsis_1_4": 1401,
+    "sinapsis_ge5": 3923
+   },
+   "PN": {
+    "parejas_1_4": 117,
+    "parejas_ge5": 59,
+    "sinapsis_1_4": 235,
+    "sinapsis_ge5": 897
+   },
+   "LN inh": {
+    "parejas_1_4": 49,
+    "parejas_ge5": 69,
+    "sinapsis_1_4": 97,
+    "sinapsis_ge5": 2944
+   },
+   "otras": {
+    "parejas_1_4": 33,
+    "parejas_ge5": 36,
+    "sinapsis_1_4": 62,
+    "sinapsis_ge5": 1389
+   },
+   "LN exc": {
+    "parejas_1_4": 17,
+    "parejas_ge5": 43,
+    "sinapsis_1_4": 46,
+    "sinapsis_ge5": 2072
+   }
+  },
+  "115447": {
+   "ORN": {
+    "parejas_1_4": 802,
+    "parejas_ge5": 386,
+    "sinapsis_1_4": 1703,
+    "sinapsis_ge5": 3353
+   },
+   "PN": {
+    "parejas_1_4": 113,
+    "parejas_ge5": 63,
+    "sinapsis_1_4": 225,
+    "sinapsis_ge5": 824
+   },
+   "LN inh": {
+    "parejas_1_4": 58,
+    "parejas_ge5": 68,
+    "sinapsis_1_4": 121,
+    "sinapsis_ge5": 2944
+   },
+   "LN exc": {
+    "parejas_1_4": 18,
+    "parejas_ge5": 40,
+    "sinapsis_1_4": 42,
+    "sinapsis_ge5": 1833
+   },
+   "otras": {
+    "parejas_1_4": 31,
+    "parejas_ge5": 37,
+    "sinapsis_1_4": 54,
+    "sinapsis_ge5": 1344
+   }
+  }
+ },
+ "clases_vistas": [
+  "",
+  "ALIN",
+  "ALLN",
+  "ALON",
+  "ALPN",
+  "AN",
+  "CX",
+  "LHCENT",
+  "MBON",
+  "bilateral",
+  "gustatory",
+  "hygrosensory",
+  "mechanosensory",
+  "ocellar",
+  "olfactory",
+  "pars_lateralis",
+  "thermosensory"
+ ]
+}

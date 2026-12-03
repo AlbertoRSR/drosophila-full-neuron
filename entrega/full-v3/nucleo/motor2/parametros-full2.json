@@ -1,0 +1,1331 @@
+{
+  "_que": "Tabla de la neurona dedicada de la Full (motor2/full2.js). Técnico del Equipo Full, 22/11/2026. FUENTES según PLAN §13.6–§13.7 (director) y lecturas/fase2-canales.md v2 (investigador). Marcas: 🟢 medido · 🟡 leído/modelo publicado · ⚪ supuesto o decisión. Un valor null es un MARCADOR: full2.js se niega a montar el canal hasta que se rellene (las densidades que se calibran —g_Na, g_Kdr, A— quedan así hasta la calibración R4–R6). Las pruebas P0–P3 NO usan estos números de canal: usan pruebas/juego_prueba.json (números de juguete, solo fontanería).",
+  "_version": "tabla v3b (23/11/2026; adenda 9b: serie dmnav15)",
+  "compartimentos": [
+    {
+      "nombre": "cuerpo",
+      "C_pF": 13.5,
+      "_C": "parte cercana en vigor (D4, decisión de Alberto); bola 4,8 pF solo en sensibilidad (P6)"
+    },
+    {
+      "nombre": "siz",
+      "C_pF": 2.44,
+      "_C": "tallo 15–66 µm × 1 µF/cm² 🟡 (h1-geometria); capacidad del tallo puesta en la SIZ (plano §2.1)"
+    },
+    {
+      "nombre": "ramas",
+      "C_pF": 581.2,
+      "_C": "decisión en vigor"
+    }
+  ],
+  "uniones": [
+    {
+      "R_MOhm": 51,
+      "_R": "tallo cuerpo–SIZ 51 MΩ (32–82) 🟡/⚪, perfil de radios FlyWire × Ri 164 (PLAN §13.7: valor por defecto; sensibilidad 32 y 82)"
+    },
+    {
+      "nS": "despejar",
+      "_g": "SIZ–ramas: se despeja con rPasivaPara (D1 −45,3; ΔV 21,75; mantener τ) DESPUÉS de fijar las densidades (PLAN §13.4)"
+    }
+  ],
+  "fuga": {
+    "tau_ms": 66,
+    "E_mV": -63,
+    "_": "fuga C/66 ms en los tres (Rm uniforme) ⚪ prestada; E de la fuga = V0 en vigor (−63) ⚪: el reposo propio −60/−62 es una COMPROBACIÓN, no se ajusta"
+  },
+  "sitios": {
+    "electrodo": "cuerpo",
+    "sinapsis": "ramas",
+    "uniones": "ramas",
+    "disparo": "siz"
+  },
+  "disparo": {
+    "umbral_mV": -10,
+    "histeresis_mV": 10,
+    "_": "contabilidad ⚪ (plano §1.3); P4 comprueba 0/−20"
+  },
+  "fuerzaEmpuje": true,
+  "EK_mV": -90,
+  "ENa_mV": 45,
+  "ECa_mV": null,
+  "_E": "EK −90 en la red (no se toca); los bancos usan las variantes EK_3C (−97,9) o EK_Seki (−84,9) (PLAN §10.14). ENa +45 (Gunay 2015, texto p. 20) 🟡. ECa: MARCADOR (reserva A).",
+  "temperatura": {
+    "ref_C": 22,
+    "umbral_C": 2,
+    "Q10_puertas": 3,
+    "Q10_conductancias": 1.5,
+    "_": "PLAN §13.6: se corrige solo la fuente con temperatura conocida a más de 2 °C de 22 °C. temperatura_C: null = fuente a temperatura ambiente (≈ 22 °C) o sin dato: NO se corrige (revisión 36, R2)"
+  },
+  "series_h": {
+    "_": "series cerradas de h∞ con su τ de recuperación a −70 de la MISMA serie [V½, k, τrec] (PLAN §13.12–13.13); variantePara({ h: 'ODowd' | 'Ping' }) · dmnav15 (ronda 4, adenda 9b): h∞ −34,9/5,5 (Olson 2008 Tabla 1 🟢 canal en ovocito); τ de recuperación SIN tocar (la de la tabla, 4,6 ms de O'Dowd)",
+    "ODowd": [
+      -40.0,
+      6.0,
+      4.6
+    ],
+    "Ping": [
+      -48.3,
+      6.1,
+      3.9
+    ],
+    "dmnav15": [
+      -34.9,
+      5.5,
+      4.6
+    ],
+    "TEH1": [
+      -51.7,
+      5.0,
+      4.6
+    ],
+    "_TEH1": "V6 diagnóstico (PLAN-2 P2-45): h∞ de Para + TEH1, Wang 2013 🟢; τ de recuperación sin dato con TEH1: la de O'Dowd 4,6 ms ⚪"
+  },
+  "series_m": {
+    "_": "activación medida propia de una serie de h (g∞ = m∞³ Boltzmann [V½, k], misma conversión que la activación de O'Dowd de la tabla); si existe, variantePara la aplica y no admite ka",
+    "dmnav15": [
+      -11.4,
+      7.3
+    ],
+    "TEH1": [
+      -41.1,
+      4.6
+    ],
+    "_TEH1": "activación de Para + TEH1, Wang 2013 🟢 (P2-45)"
+  },
+  "series_s": {
+    "_": "conjunto cerrado R5 de s∞ [V½, k] (TEH1 solo cambia s∞); variantePara({ s: 'Wang' | 'TEH1' | 'DUM' })",
+    "Wang": [
+      -44.5,
+      5.6
+    ],
+    "TEH1": [
+      -60.2,
+      5.0
+    ],
+    "DUM": [
+      -70.0,
+      10.5
+    ]
+  },
+  "canales": {
+    "para": {
+      "_fuente": "Para (PLAN §13.7, §13.12–13.13): activación g∞ = m∞³ Boltzmann V½ −25, k 4,3 (O'Dowd 1988 Fig. 2C, una célula 🟡; margen k_a {3,5; 4,3; 5}: variantes ka_35, ka_5; V½ ±5 solo sensibilidad: m_vh_m30, m_vh_m20) con τm de Gunay 2015; la m de Gunay (g∞ ≈ −17,1/7,1) queda como sensibilidad (m_Gunay). h∞ margen {O'Dowd −40/6,0 (aquí); Ping −48,3/6,1 (h_Ping)}; τh = Gunay para V ≥ −30 (caída durante el escalón), recuperación medida de la MISMA serie a −70 (O'Dowd 4,6; Ping 3,9), ln τ interpolado entre −70 y −30, constante por debajo. s de DOS componentes 81/19 % con s∞ del conjunto cerrado R5 (TEH1 solo cambia s∞). I = g·m³·[P + (1 − P)·h·s]·(V − ENa)",
+      "activo": true,
+      "E": "ENa",
+      "desplazamiento_mV": 0,
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "m",
+          "pot": 3,
+          "inf": {
+            "vh": -25.0,
+            "k": 4.3,
+            "curva": "conductancia"
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 0.13,
+            "b": 3.43,
+            "c": -45.35,
+            "d": 5.98
+          },
+          "_": "m∞ = (Boltzmann −25/4,3)^(1/3): así g∞ = m∞³ es la curva medida; τm de Gunay"
+        },
+        {
+          "nombre": "h",
+          "pot": 1,
+          "inf": {
+            "vh": -40.0,
+            "k": -6.0,
+            "curva": "puerta"
+          },
+          "tau": {
+            "forma": "empalme",
+            "alto": {
+              "forma": "exp",
+              "a": 0.36,
+              "b": 1,
+              "c": -20.65,
+              "d": 10.47
+            },
+            "Va": -30,
+            "Vb": -70,
+            "taub": 4.6
+          },
+          "_tau": "Gunay (caída durante el escalón, O'Dowd −30…+20) para V ≥ −30; 4,6 ms a −70 (recuperación O'Dowd, misma serie que la h∞); Ping: 3,9"
+        },
+        {
+          "nombre": "s1",
+          "pot": 1,
+          "inf": {
+            "vh": -44.5,
+            "k": -5.6
+          },
+          "tau": {
+            "forma": "tabla",
+            "V": [
+              -120,
+              -50
+            ],
+            "tau": [
+              230,
+              161.45
+            ]
+          },
+          "_tau": "recuperación 0,23 s (Wang) a −120 (mantenimiento de su protocolo); entrada = 0,23 × τ_lenta/5,1 (PLAN §13.7) desde −50 hacia arriba (sin dependencia de V: Mercer 2007 ⚪); entre −120 y −50, interpolación de ln τ ⚪ (decisión del técnico)"
+        },
+        {
+          "nombre": "s2",
+          "pot": 1,
+          "inf": {
+            "vh": -44.5,
+            "k": -5.6
+          },
+          "tau": {
+            "forma": "tabla",
+            "V": [
+              -120,
+              -50
+            ],
+            "tau": [
+              5100,
+              3580
+            ]
+          },
+          "_tau": "recuperación 5,1 s (Wang) a −120; entrada 3,58 s (Wang Tabla S1, a −10) desde −50 hacia arriba ⚪; margen τ_lenta {1,5; 3,58; 10} s por variantes"
+        }
+      ],
+      "grupos": [
+        {
+          "forma": "producto",
+          "suelo": 0,
+          "compuertas": [
+            "h",
+            {
+              "grupo": {
+                "forma": "suma",
+                "pesos": [
+                  0.81,
+                  0.19
+                ],
+                "compuertas": [
+                  "s1",
+                  "s2"
+                ]
+              }
+            }
+          ],
+          "_suelo": "P (margen {0; 0,10; 0,205}: variantes P_010, P_0205)"
+        }
+      ]
+    },
+    "shab": {
+      "_fuente": "Ks de Gunay 2015 Tabla 5 (activación n⁴) 🟡 + inactivación lenta MEDIDA en el canal de mosca (dShab11 en Sf9; Carrillo 2013, Arias-Olguín 2013 🟡; PLAN §13.20): hK∞ −56,3/5,5 con suelo 0,05; τ_hK 1,6 s para V ≥ −20 (entrada desde abierto, media ponderada 0,6/2,1 s), 0,61 s a −40 (vía desde cerrado ⚪), 76/40/16 ms a −80/−100/−120 (recuperación), ln τ interpolado, constante fuera. Declarado: una sola h no reproduce la U del primer segundo. Sensibilidad V½ −40 (Hardie 1991): variante shab_hK_vh40",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "n",
+          "pot": 4,
+          "inf": {
+            "vh": -12.85,
+            "k": 19.91,
+            "curva": "puerta"
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 2.03,
+            "b": 1.96,
+            "c": 29.83,
+            "d": 3.32
+          }
+        },
+        {
+          "nombre": "hK",
+          "pot": 1,
+          "inf": {
+            "vh": -56.3,
+            "k": -5.5
+          },
+          "tau": {
+            "forma": "tabla",
+            "V": [
+              -120,
+              -100,
+              -80,
+              -40,
+              -20
+            ],
+            "tau": [
+              16,
+              40,
+              76,
+              610,
+              1600
+            ]
+          }
+        }
+      ],
+      "grupos": [
+        {
+          "forma": "producto",
+          "suelo": 0.05,
+          "compuertas": [
+            "hK"
+          ],
+          "_suelo": "5 ± 1 % que no inactiva (Carrillo 2013)"
+        }
+      ]
+    },
+    "shaker": {
+      "_fuente": "Kf de Gunay 2015 Tabla 5 (aCC) 🟡 con la k de inactivación 11 (Ryglewski y Duch 2009 Fig. 3F, medido 🟡; PLAN §13.12 e)",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "a",
+          "pot": 4,
+          "inf": {
+            "vh": -17.55,
+            "k": 7.27,
+            "curva": "puerta"
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 1.94,
+            "b": 2.66,
+            "c": 8.12,
+            "d": 7.96
+          }
+        },
+        {
+          "nombre": "b",
+          "pot": 1,
+          "inf": {
+            "vh": -45.0,
+            "k": -11.0
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 1.79,
+            "b": 515.8,
+            "c": -147.4,
+            "d": 28.66
+          }
+        }
+      ]
+    },
+    "shal": {
+      "_fuente": "SOLO la cinética de Kf de Gunay 2015 🟡 (PLAN §13.9; sin reparto 40/60)",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "a",
+          "pot": 4,
+          "inf": {
+            "vh": -17.55,
+            "k": 7.27,
+            "curva": "puerta"
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 1.94,
+            "b": 2.66,
+            "c": 8.12,
+            "d": 7.96
+          }
+        },
+        {
+          "nombre": "b",
+          "pot": 1,
+          "inf": {
+            "vh": -45.0,
+            "k": -6.0
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 1.79,
+            "b": 515.8,
+            "c": -147.4,
+            "d": 28.66
+          }
+        }
+      ]
+    },
+    "kcnq": {
+      "_fuente": "B (PLAN §13.6–13.7): valor central 0 (fuera); sensibilidad 0,125 nS (variante B_0125). Curvas: dKCNQ en HEK, Cavaliere y Hodge 2011 🟢 canal: G-V −4,9/15,2; activación 78,6 ms y 1665 ms a 0 mV. Pesos rápida/lenta: MARCADOR (no publicados) · Pesos rápida/lenta 0,5/0,5 ⚪ (el reparto de la B de la fase 1, fraccionRapida 0,5; Cavaliere no lo publica). Fase 3 (M4): g_B {0,125; 0,25} nS en el cuerpo (variantes B_0125, B_025).",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": 22,
+      "compuertas": [
+        {
+          "nombre": "wr",
+          "pot": 1,
+          "inf": {
+            "vh": -4.9,
+            "k": 15.2,
+            "curva": "conductancia"
+          },
+          "tau": {
+            "forma": "const",
+            "tau": 78.6
+          }
+        },
+        {
+          "nombre": "wl",
+          "pot": 1,
+          "inf": {
+            "vh": -4.9,
+            "k": 15.2,
+            "curva": "conductancia"
+          },
+          "tau": {
+            "forma": "const",
+            "tau": 1665
+          }
+        }
+      ],
+      "grupos": [
+        {
+          "forma": "suma",
+          "pesos": [
+            0.5,
+            0.5
+          ],
+          "compuertas": [
+            "wr",
+            "wl"
+          ]
+        }
+      ]
+    },
+    "kca_A": {
+      "_fuente": "A (PLAN §13.9): la MISMA forma que la pieza A de la fase 1: g_A = g·c/(K + c), c salta +1 por disparo y vuelve a 0 con τ 150 ms (sensibilidades ×0,33 y ×3); K 10, Hill 1 (valores de la fase 1). Densidad uniforme por capacidad en cuerpo + zona (R6: MARCADOR), nada en ramas",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "q",
+          "pot": 1,
+          "inf": {
+            "tipo": "calcio",
+            "sinVoltaje": true,
+            "Kd_uM": 10,
+            "n": 1,
+            "deposito": "calcioA"
+          },
+          "tau": {
+            "forma": "instantanea"
+          }
+        }
+      ]
+    },
+    "kca_Al": {
+      "_fuente": "M1 (fase 3, biólogo, informes/biologia-fase3-A.md; regla v3): A LENTA = g_l·c_l/(c_l + K_l), c_l +1 por disparo y vuelve con τ_l {2; 5} s ⚪; K_l = 1 disparo (sensibilidad 0,5 y 2 solo en el ganador). Misma forma y sitio que la A rápida (cuerpo + zona, uniforme por capacidad). g_l = 0 (por defecto) = sin canal = v2b bit a bit",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "q",
+          "pot": 1,
+          "inf": {
+            "tipo": "calcio",
+            "sinVoltaje": true,
+            "Kd_uM": 1,
+            "n": 1,
+            "deposito": "calcioAl"
+          },
+          "tau": {
+            "forma": "instantanea"
+          }
+        }
+      ]
+    },
+    "kvD": {
+      "_fuente": "M2 (fase 3; adenda 2 de la regla v3; biólogo §4): Kv-D = la parte LENTA de la inactivación del potasio A como canal aparte: g_D·a⁴·b2·(V − EK); a = la de la Kf de Gunay 2015 (−17,55/7,27, τ de Gunay); b2∞ V½ −44,2, k 1,5 (código de Megwa 2023 🟡, dato débil); τ_b2 135 ms (Gunay) o 400 ms ⚪ (variante). Densidad 0 por defecto (apagado); central en la variante M2_kvD: cuerpo 0,0049 nS/pF, zona 0,0555 × Para, ramas 0",
+      "activo": true,
+      "E": "EK",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "a",
+          "pot": 4,
+          "inf": {
+            "vh": -17.55,
+            "k": 7.27,
+            "curva": "puerta"
+          },
+          "tau": {
+            "forma": "sigmoide",
+            "a": 1.94,
+            "b": 2.66,
+            "c": 8.12,
+            "d": 7.96
+          }
+        },
+        {
+          "nombre": "b2",
+          "pot": 1,
+          "inf": {
+            "vh": -44.2,
+            "k": -1.5
+          },
+          "tau": {
+            "forma": "const",
+            "tau": 135
+          }
+        }
+      ]
+    },
+    "cac": {
+      "_fuente": "reserva APAGADA desde PLAN §13.9 (A va con la forma de la fase 1). Candidatas: Bell 2025, Iniguez 2013, Smith 2019",
+      "activo": false,
+      "E": "ECa",
+      "temperatura_C": null,
+      "compuertas": [
+        {
+          "nombre": "m",
+          "pot": 1,
+          "inf": {
+            "vh": null,
+            "k": null
+          },
+          "tau": {
+            "forma": "const",
+            "tau": null
+          }
+        }
+      ]
+    },
+    "bk": {
+      "_fuente": "reserva APAGADA desde PLAN §13.9",
+      "activo": false,
+      "E": "EK",
+      "temperatura_C": 24,
+      "compuertas": [
+        {
+          "nombre": "o",
+          "pot": 1,
+          "inf": {
+            "tipo": "calcio",
+            "vh": -22.3,
+            "k": null,
+            "Kd_uM": null,
+            "n": null,
+            "deposito": "calcio"
+          },
+          "tau": {
+            "forma": "const",
+            "tau": null
+          }
+        }
+      ]
+    },
+    "bomba": {
+      "_fuente": "reserva APAGADA (PLAN §13.7). Candidata: Megwa 2023 (Imax 75 pA en 4 pF; mitad a [Na]i 40 mM)",
+      "activo": false,
+      "tipo": "bomba",
+      "deposito": "sodio",
+      "Imax_pAporPF": null,
+      "Kd": null,
+      "n": null
+    }
+  },
+  "densidades_nSporPF": {
+    "cuerpo": {
+      "shaker": 0.041,
+      "shal": 0.0975,
+      "shab": 0.07,
+      "kca_A": null,
+      "kcnq": 0,
+      "kca_Al": 0,
+      "kvD": 0
+    },
+    "siz": {
+      "para": null,
+      "shaker": {
+        "de": "para",
+        "factor": 1.11
+      },
+      "shab": null,
+      "kca_A": null,
+      "kca_Al": 0,
+      "kvD": 0
+    },
+    "ramas": {
+      "shal": 0
+    }
+  },
+  "_densidades": {
+    "para.siz": "R4: se calibra con el umbral de Seki (MARCADOR). Referencia: 500 pS/pF en somas de cultivo (O'Dowd) 🟢",
+    "shab.siz": "g_Kdr de N1 (MARCADOR hasta la calibración de la v2); Shab con hK en zona y cuerpo (mismo canal)",
+    "shaker": "cuerpo 0,041 nS/pF (E, donde se midió) 🟡; ZONA = 1,11 × g_Na (V2-K, proporción Kf/NaT de Gunay 2015 Tabla 6; PLAN §13.19; sustituye al margen E-zona): { de: 'para', factor: 1.11 }",
+    "shal.cuerpo": "0,0975 nS/pF (PLAN §13.9; sensibilidades 0,065 y 0,13: variantes shal_065, shal_13)",
+    "shal.ramas": "0 (PLAN §13.9; sensibilidad ramas = cuerpo: variante shal_ramas)",
+    "kcnq.cuerpo": "B = 0 (central)",
+    "kca_A": "R6: densidad uniforme por capacidad (nS/pF) en cuerpo y zona, la MISMA en los dos (MARCADOR; margen 1–8 nS de la fase 1 en total)",
+    "shab.cuerpo": "0,07 nS/pF FIJO (PLAN §13.15): parte sostenida en el cuerpo de neuronas de mosca en cultivo, Peng y Wu 2007 🟡 (biología v2 §2.2); sensibilidades: shab_cuerpo_0 y shab_cuerpo_comoZona",
+    "kca_Al": "M1: g_l (nS en total) repartido uniforme por capacidad en cuerpo + zona como la A rápida; 0 por defecto (apagado). En el banco: GL de curva.js",
+    "kvD": "M2: 0 por defecto (apagado); variante M2_kvD: cuerpo 0,0049 nS/pF (= 0,05 × Shal 0,0975), zona { de: 'para', factor: 0,0555 } (= 0,05 × 1,11), ramas 0"
+  },
+  "depositos": {
+    "calcioA": {
+      "activo": true,
+      "tipo": "disparo",
+      "salto": 1,
+      "tau_ms": 150,
+      "reposo_uM": 0,
+      "_": "pieza A de la fase 1: +1 por disparo (cruce de la SIZ), τ 150 ms ⚪ (fase 1); sensibilidades 49,5 y 450 ms (variantes A_tau_x033, A_tau_x3). Unidades: «disparos», no µM"
+    },
+    "calcio": {
+      "activo": false,
+      "de": "cac",
+      "tau_ms": null,
+      "factor": null,
+      "reposo_uM": null,
+      "_": "reserva cac+BK (apagada)"
+    },
+    "sodio": {
+      "activo": false,
+      "de": "para",
+      "tau_ms": null,
+      "factor": null,
+      "reposo_uM": null,
+      "_": "solo con la bomba (reserva)"
+    },
+    "calcioAl": {
+      "activo": true,
+      "tipo": "disparo",
+      "salto": 1,
+      "tau_ms": 2000,
+      "reposo_uM": 0,
+      "_": "M1: depósito LENTO de la A (+1 por disparo), τ_l {2000; 5000} ms (variante A_l_tau5); solo existe donde haya kca_Al con densidad > 0"
+    }
+  },
+  "variantes": {
+    "EK_3C": {
+      "_": "Barth-Maron (Fig. 3C): EK −97,9 (PLAN §10.14)",
+      "parche": {
+        "EK_mV": -97.9
+      }
+    },
+    "EK_Seki": {
+      "_": "Seki: EK −84,9",
+      "parche": {
+        "EK_mV": -84.9
+      }
+    },
+    "B_0125": {
+      "_": "M4 / sensibilidad: g_B 0,125 nS en el cuerpo (curvas de Cavaliere y Hodge, NO las de la B de la fase 1)",
+      "parche": {
+        "densidades_nS": {
+          "cuerpo": {
+            "kcnq": 0.125
+          }
+        }
+      }
+    },
+    "tallo_32": {
+      "parche": {
+        "uniones": [
+          {
+            "R_MOhm": 32
+          },
+          {
+            "nS": "despejar"
+          }
+        ]
+      }
+    },
+    "tallo_82": {
+      "parche": {
+        "uniones": [
+          {
+            "R_MOhm": 82
+          },
+          {
+            "nS": "despejar"
+          }
+        ]
+      }
+    },
+    "shal_065": {
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "shal": 0.065
+          }
+        }
+      }
+    },
+    "shal_13": {
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "shal": 0.13
+          }
+        }
+      }
+    },
+    "shal_ramas": {
+      "_": "ramas = cuerpo",
+      "parche": {
+        "densidades_nSporPF": {
+          "ramas": {
+            "shal": 0.0975
+          }
+        }
+      }
+    },
+    "A_tau_x033": {
+      "parche": {
+        "depositos": {
+          "calcioA": {
+            "tau_ms": 49.5
+          }
+        }
+      }
+    },
+    "A_tau_x3": {
+      "parche": {
+        "depositos": {
+          "calcioA": {
+            "tau_ms": 450
+          }
+        }
+      }
+    },
+    "shaker_k6": {
+      "_": "sensibilidad: Shaker con la k 6 de la Kf de Gunay",
+      "parche": {
+        "canales": {
+          "shaker": {
+            "compuertas": [
+              {
+                "nombre": "a",
+                "pot": 4,
+                "inf": {
+                  "vh": -17.55,
+                  "k": 7.27,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 1.94,
+                  "b": 2.66,
+                  "c": 8.12,
+                  "d": 7.96
+                }
+              },
+              {
+                "nombre": "b",
+                "pot": 1,
+                "inf": {
+                  "vh": -45.0,
+                  "k": -6.0
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 1.79,
+                  "b": 515.8,
+                  "c": -147.4,
+                  "d": 28.66
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "_h_ka_P_s_tau": "h∞ (series_h), k_a {3,5; 4,3; 5}, P del modelo (etiqueta), s (series_s) y τ_lenta {1,5; 3,58; 10} s se combinan con full2.variantePara(P, { h: 'ODowd' | 'Ping', ka, P: 0 | 'wang' | 'lin', s: 'Wang' | 'TEH1' | 'DUM', tauLenta_ms }).",
+    "m_Gunay": {
+      "_": "sensibilidad: m∞ de Gunay (g∞ ≈ −17,1/7,1)",
+      "parche": {
+        "canales": {
+          "para": {
+            "compuertas": [
+              {
+                "nombre": "m",
+                "pot": 3,
+                "inf": {
+                  "vh": -29.13,
+                  "k": 8.92,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 0.13,
+                  "b": 3.43,
+                  "c": -45.35,
+                  "d": 5.98
+                },
+                "_": "m∞ de Gunay 2015 (compuerta −29,13/8,92; g∞ = m∞³ ≈ −17,1/7,1): sensibilidad"
+              },
+              {
+                "nombre": "h",
+                "pot": 1,
+                "inf": {
+                  "vh": -40.0,
+                  "k": -6.0,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "empalme",
+                  "alto": {
+                    "forma": "exp",
+                    "a": 0.36,
+                    "b": 1,
+                    "c": -20.65,
+                    "d": 10.47
+                  },
+                  "Va": -30,
+                  "Vb": -70,
+                  "taub": 4.6
+                },
+                "_tau": "Gunay (caída durante el escalón, O'Dowd −30…+20) para V ≥ −30; 4,6 ms a −70 (recuperación O'Dowd, misma serie que la h∞); Ping: 3,9"
+              },
+              {
+                "nombre": "s1",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    230,
+                    161.45
+                  ]
+                },
+                "_tau": "recuperación 0,23 s (Wang) a −120 (mantenimiento de su protocolo); entrada = 0,23 × τ_lenta/5,1 (PLAN §13.7) desde −50 hacia arriba (sin dependencia de V: Mercer 2007 ⚪); entre −120 y −50, interpolación de ln τ ⚪ (decisión del técnico)"
+              },
+              {
+                "nombre": "s2",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    5100,
+                    3580
+                  ]
+                },
+                "_tau": "recuperación 5,1 s (Wang) a −120; entrada 3,58 s (Wang Tabla S1, a −10) desde −50 hacia arriba ⚪; margen τ_lenta {1,5; 3,58; 10} s por variantes"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "m_vh_m30": {
+      "_": "sensibilidad: V½ de g∞ −30",
+      "parche": {
+        "canales": {
+          "para": {
+            "compuertas": [
+              {
+                "nombre": "m",
+                "pot": 3,
+                "inf": {
+                  "vh": -30.0,
+                  "k": 4.3,
+                  "curva": "conductancia"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 0.13,
+                  "b": 3.43,
+                  "c": -45.35,
+                  "d": 5.98
+                },
+                "_": "m∞ tal que g∞ = m∞³ sea Boltzmann −30/4,3: sensibilidad de V½"
+              },
+              {
+                "nombre": "h",
+                "pot": 1,
+                "inf": {
+                  "vh": -40.0,
+                  "k": -6.0,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "empalme",
+                  "alto": {
+                    "forma": "exp",
+                    "a": 0.36,
+                    "b": 1,
+                    "c": -20.65,
+                    "d": 10.47
+                  },
+                  "Va": -30,
+                  "Vb": -70,
+                  "taub": 4.6
+                },
+                "_tau": "Gunay (caída durante el escalón, O'Dowd −30…+20) para V ≥ −30; 4,6 ms a −70 (recuperación O'Dowd, misma serie que la h∞); Ping: 3,9"
+              },
+              {
+                "nombre": "s1",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    230,
+                    161.45
+                  ]
+                },
+                "_tau": "recuperación 0,23 s (Wang) a −120 (mantenimiento de su protocolo); entrada = 0,23 × τ_lenta/5,1 (PLAN §13.7) desde −50 hacia arriba (sin dependencia de V: Mercer 2007 ⚪); entre −120 y −50, interpolación de ln τ ⚪ (decisión del técnico)"
+              },
+              {
+                "nombre": "s2",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    5100,
+                    3580
+                  ]
+                },
+                "_tau": "recuperación 5,1 s (Wang) a −120; entrada 3,58 s (Wang Tabla S1, a −10) desde −50 hacia arriba ⚪; margen τ_lenta {1,5; 3,58; 10} s por variantes"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "m_vh_m20": {
+      "_": "sensibilidad: V½ de g∞ −20",
+      "parche": {
+        "canales": {
+          "para": {
+            "compuertas": [
+              {
+                "nombre": "m",
+                "pot": 3,
+                "inf": {
+                  "vh": -20.0,
+                  "k": 4.3,
+                  "curva": "conductancia"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 0.13,
+                  "b": 3.43,
+                  "c": -45.35,
+                  "d": 5.98
+                },
+                "_": "m∞ tal que g∞ = m∞³ sea Boltzmann −20/4,3: sensibilidad de V½"
+              },
+              {
+                "nombre": "h",
+                "pot": 1,
+                "inf": {
+                  "vh": -40.0,
+                  "k": -6.0,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "empalme",
+                  "alto": {
+                    "forma": "exp",
+                    "a": 0.36,
+                    "b": 1,
+                    "c": -20.65,
+                    "d": 10.47
+                  },
+                  "Va": -30,
+                  "Vb": -70,
+                  "taub": 4.6
+                },
+                "_tau": "Gunay (caída durante el escalón, O'Dowd −30…+20) para V ≥ −30; 4,6 ms a −70 (recuperación O'Dowd, misma serie que la h∞); Ping: 3,9"
+              },
+              {
+                "nombre": "s1",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    230,
+                    161.45
+                  ]
+                },
+                "_tau": "recuperación 0,23 s (Wang) a −120 (mantenimiento de su protocolo); entrada = 0,23 × τ_lenta/5,1 (PLAN §13.7) desde −50 hacia arriba (sin dependencia de V: Mercer 2007 ⚪); entre −120 y −50, interpolación de ln τ ⚪ (decisión del técnico)"
+              },
+              {
+                "nombre": "s2",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.5,
+                  "k": -5.6
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -50
+                  ],
+                  "tau": [
+                    5100,
+                    3580
+                  ]
+                },
+                "_tau": "recuperación 5,1 s (Wang) a −120; entrada 3,58 s (Wang Tabla S1, a −10) desde −50 hacia arriba ⚪; margen τ_lenta {1,5; 3,58; 10} s por variantes"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "shab_hK_vh40": {
+      "_": "sensibilidad PLAN §13.20: hK∞ V½ −40",
+      "parche": {
+        "canales": {
+          "shab": {
+            "compuertas": [
+              {
+                "nombre": "n",
+                "pot": 4,
+                "inf": {
+                  "vh": -12.85,
+                  "k": 19.91,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 2.03,
+                  "b": 1.96,
+                  "c": 29.83,
+                  "d": 3.32
+                }
+              },
+              {
+                "nombre": "hK",
+                "pot": 1,
+                "inf": {
+                  "vh": -40.0,
+                  "k": -5.5
+                },
+                "tau": {
+                  "forma": "tabla",
+                  "V": [
+                    -120,
+                    -100,
+                    -80,
+                    -40,
+                    -20
+                  ],
+                  "tau": [
+                    16,
+                    40,
+                    76,
+                    610,
+                    1600
+                  ]
+                },
+                "_": "sensibilidad: hK∞ V½ −40 (fotorreceptor, Hardie 1991, sin confirmar)"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "shab_sin_hK": {
+      "_": "referencia (v1d): Shab sin inactivación",
+      "parche": {
+        "canales": {
+          "shab": {
+            "grupos": []
+          }
+        }
+      }
+    },
+    "shab_cuerpo_0": {
+      "_": "sensibilidad PLAN §13.15: Shab del cuerpo 0",
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "shab": 0
+          }
+        }
+      }
+    },
+    "shab_cuerpo_comoZona": {
+      "_": "sensibilidad PLAN §13.15: Shab del cuerpo = la de la zona (por pF)",
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "shab": {
+              "comoEn": "siz"
+            }
+          }
+        }
+      }
+    },
+    "M2_kvD": {
+      "_": "M2 central: Kv-D con la densidad del 5 % del potasio A, τ_b2 135 ms",
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "kvD": 0.0049
+          },
+          "siz": {
+            "kvD": {
+              "de": "para",
+              "factor": 0.0555
+            }
+          }
+        }
+      }
+    },
+    "M2_kvD_x05": {
+      "_": "M2 escala ×0,5",
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "kvD": 0.00245
+          },
+          "siz": {
+            "kvD": {
+              "de": "para",
+              "factor": 0.02775
+            }
+          }
+        }
+      }
+    },
+    "M2_kvD_x2": {
+      "_": "M2 escala ×2",
+      "parche": {
+        "densidades_nSporPF": {
+          "cuerpo": {
+            "kvD": 0.0098
+          },
+          "siz": {
+            "kvD": {
+              "de": "para",
+              "factor": 0.111
+            }
+          }
+        }
+      }
+    },
+    "M2_kvD_tau400": {
+      "_": "M2: τ_b2 400 ms ⚪ (combinar con M2_kvD / _x05 / _x2)",
+      "parche": {
+        "canales": {
+          "kvD": {
+            "compuertas": [
+              {
+                "nombre": "a",
+                "pot": 4,
+                "inf": {
+                  "vh": -17.55,
+                  "k": 7.27,
+                  "curva": "puerta"
+                },
+                "tau": {
+                  "forma": "sigmoide",
+                  "a": 1.94,
+                  "b": 2.66,
+                  "c": 8.12,
+                  "d": 7.96
+                }
+              },
+              {
+                "nombre": "b2",
+                "pot": 1,
+                "inf": {
+                  "vh": -44.2,
+                  "k": -1.5
+                },
+                "tau": {
+                  "forma": "const",
+                  "tau": 400
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "A_l_tau5": {
+      "_": "M1: τ_l 5 s",
+      "parche": {
+        "depositos": {
+          "calcioAl": {
+            "tau_ms": 5000
+          }
+        }
+      }
+    },
+    "A_l_K05": {
+      "_": "M1: K_l 0,5 (sensibilidad, solo en el ganador)",
+      "parche": {
+        "canales": {
+          "kca_Al": {
+            "compuertas": [
+              {
+                "nombre": "q",
+                "pot": 1,
+                "inf": {
+                  "tipo": "calcio",
+                  "sinVoltaje": true,
+                  "Kd_uM": 0.5,
+                  "n": 1,
+                  "deposito": "calcioAl"
+                },
+                "tau": {
+                  "forma": "instantanea"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "A_l_K2": {
+      "_": "M1: K_l 2 (sensibilidad, solo en el ganador)",
+      "parche": {
+        "canales": {
+          "kca_Al": {
+            "compuertas": [
+              {
+                "nombre": "q",
+                "pot": 1,
+                "inf": {
+                  "tipo": "calcio",
+                  "sinVoltaje": true,
+                  "Kd_uM": 2,
+                  "n": 1,
+                  "deposito": "calcioAl"
+                },
+                "tau": {
+                  "forma": "instantanea"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "M1v_Ar_voltaje": {
+      "_": "M1v: A rápida × Boltzmann(V) con arranque ≈ −20 mV (I_CS de MN5, Ryglewski y Duch 2009 🟢). V½ y pendiente: MARCADOR (no publicadas en número; el biólogo las lee de la Fig. 2E). No monta hasta rellenarlas",
+      "parche": {
+        "canales": {
+          "kca_A": {
+            "compuertas": [
+              {
+                "nombre": "q",
+                "pot": 1,
+                "inf": {
+                  "tipo": "calcio",
+                  "vh": null,
+                  "k": null,
+                  "Kd_uM": 10,
+                  "n": 1,
+                  "deposito": "calcioA"
+                },
+                "tau": {
+                  "forma": "instantanea"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "B_025": {
+      "_": "M4: g_B 0,25 nS en el cuerpo",
+      "parche": {
+        "densidades_nS": {
+          "cuerpo": {
+            "kcnq": 0.25
+          }
+        }
+      }
+    }
+  },
+  "P_modelo": {
+    "_": "P DEL MODELO por el protocolo simulado de cada medida (PLAN §13.13 d; motor2/nap_ventana.log). Se pide SIEMPRE por etiqueta: variantePara({ h: 'ODowd' | 'Ping', ka, P: 0 | 'wang' | 'lin' }) lee de «todas» la fila <serie>_ka<k_a> (o <serie>_mGunay); un número suelto se rechaza (revisión 36, C3). Wang 0,10: desde −120 al V de corriente máxima, nivel a 16 ms / pico; Lin 0,205: desde −90, 50 ms. Fracciones a tiempo corto (declarado).",
+    "ODowd": {
+      "P_010": 0.0412,
+      "P_0205": 0.1006
+    },
+    "Ping": {
+      "P_010": 0.051,
+      "P_0205": 0.1178
+    },
+    "todas": {
+      "ODowd_ka3.5": {
+        "P_010": 0.0412,
+        "P_0205": 0.1005
+      },
+      "ODowd_ka4.3": {
+        "P_010": 0.0412,
+        "P_0205": 0.1006
+      },
+      "ODowd_ka5": {
+        "P_010": 0.0413,
+        "P_0205": 0.1007
+      },
+      "Ping_ka3.5": {
+        "P_010": 0.051,
+        "P_0205": 0.1177
+      },
+      "Ping_ka4.3": {
+        "P_010": 0.051,
+        "P_0205": 0.1178
+      },
+      "Ping_ka5": {
+        "P_010": 0.051,
+        "P_0205": 0.1179
+      },
+      "ODowd_mGunay": {
+        "P_010": 0.044,
+        "P_0205": 0.102
+      }
+    }
+  }
+}

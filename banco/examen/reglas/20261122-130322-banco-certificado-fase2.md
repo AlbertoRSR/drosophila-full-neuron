@@ -1,0 +1,23 @@
+# Certificado del banco SIN CIFRAS (revisión 33 §3.2) — piezas de la regla de la fase 2 escritas por el matemático con el examen visto
+
+*Banco, 22/11/2026. El banco tiene acceso legítimo al examen. Aperturas apuntadas en el DIARIO (12:56). He comparado con las fichas X2, R1 y X5 (.md y .json) las piezas de `informes/matematicas-fase2-regla.md` v2 indicadas por la revisión 33 §3.3, y he medido la potencia del examen con el motor de la fase 1 (regla `20261122-125932-banco-potencia-examen.md`; detalle con cifras solo en `banco/examen/potencia_resultado.md`). Aquí no va ninguna cifra del examen.*
+
+## Veredicto por pieza
+
+| Pieza | ¿Favorece o perjudica pasar el examen? |
+|---|---|
+| (a) §5.5 X2: escala de corriente «a igual ΔV» | **No favorece de forma indebida.** Comparar en pA brutos no es válido (la R de la célula de Salman es otra; lo dejó escrito el lector ANTES que el matemático). La escala es un estorbo que se fija SIN mirar disparos. Pero el borrador la deja abierta (qué barridos, qué instante, con o sin desplazamiento): eso es una rendija que podría mover el resultado. **Queda cerrada** en el texto final del §5.5 (archivo `-banco-5.5-fase2.md`). |
+| (a) §5.5 X2: «desde el reposo propio de Salman» y medidas juzgadas | Ambiguo (¿con sello o sin él?; ¿barridos seguidos o independientes?). La elección mueve la disponibilidad del sodio y, por tanto, el resultado. **Se fija** sin mirar resultados: reposo propio del modelo sin sello, episodios independientes. Las medidas juzgadas (primer barrido que dispara, disparos por barrido que dispara) son las del lector: neutras. |
+| (a) §5.5 X2: potencia | **X2, tal como está definido, NO tiene potencia:** el motor de la fase 1 lo aprueba. No es una decisión del matemático, pero cambia el papel de X2: **«pasa X2» no puede usarse como aprobado de un parche** (ver abajo). |
+| (a) §5.5 R1: «la misma emulación de la pluma que hizo el lector» | **Favorecería si se leyera como la pluma de la 3C emulada:** el lector hizo dos versiones, y la de la pluma de la 3C borra justamente lo que R1 puede detectar del ruido. **Se fija** la pluma PROPIA de la Fig. 3B (la de la figura juzgada); la emulada, solo información. Ventana de la misma duración que la del lector. |
+| (a) §5.5 R1: márgenes | Ahora salen del error de lectura MEDIDO del lector (máx. |borde − mitad|, como la sd; corrección 7 de la revisión 34), no de un valor elegido. Certifico que no se eligieron mirando la real. |
+| (d) **Excepción de R1** («si R1 suspende igual con y sin parche, no se atribuye al parche») | **SÍ FAVORECE de forma visible.** R1 tiene potencia, pero la tiene por el RUIDO: el motor de la fase 1 lo suspende por el ruido de fondo (OU calibrado con la 3C), y la fase 2 recalibra el mismo tipo de ruido con el mismo dato (R3). Lo esperable es que R1 suspenda IGUAL con y sin parche, así que la excepción se dispararía casi seguro y R1 dejaría de juzgar los parches. Sumado a que X2 no tiene potencia, **con el borrador el examen no podría tirar ningún parche.** La corrección 6 (etiqueta, no aprobado) limita el daño pero no lo quita. Según la rev. 33 §3.2 la reescriben el director y el lector, sin el matemático: propuesta del banco en el texto final del §5.5. |
+| (b) Márgenes F (τ_s, k_a, P, h∞, D6) y el recorte de P | **Ninguno favorece ni perjudica de forma visible.** Están anclados a valores medidos o a lecturas del mismo dato; lo que más pesa en X2 (umbral y disparo repetido) lo fijan R4, R6 y N1 con Seki, no los márgenes. El recorte de P de la v1 ya está retirado. Aviso al director (no es cosa del matemático): el §13.7 quitó τ_s 0,5 s sin escribir por qué; que conste el motivo (coste/potencia), porque se decidió con el examen conocido por quien decide. |
+| (c) Q10 | **Neutro.** Corrige las fuentes de los canales, no el examen; el modelo es el mismo para la 3C y para el examen. |
+| P4 | **Neutra para el veredicto** (no entra en ningún criterio). Sigue marcada «escrita con el examen visto»: no cuenta como acierto ciego. |
+| X5 | Neutro: solo con la red; queda pendiente. |
+
+## Consecuencia (para el director)
+1. Señalo **una** decisión que favorece: la **excepción de R1**. Debe reescribirse (director + lector, sin el matemático). Propuesta del banco en `-banco-5.5-fase2.md`.
+2. Señalo una **falta de potencia** que no es decisión de nadie: **X2 no distingue el motor de la fase 1.** X2 queda como información y no decide; un parche no se aprueba por pasar X2.
+3. Con lo anterior, el examen sellado juzga hoy SOBRE TODO el ruido. Si el ruido provisional no se arregla por una razón independiente del examen, el examen no podrá dar «cumple» a ningún candidato (ni al motor dedicado ni a un parche). Es un resultado, no un motivo para tocar el examen.

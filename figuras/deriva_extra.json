@@ -1,0 +1,36 @@
+{
+ "3C_V_mit": {
+  "pendiente_mV_por_s": -0.046174938947948295,
+  "error_pendiente_bloques": 0.1543185468671577,
+  "sd_mV": 1.7075092416364666,
+  "sd_sin_deriva_mV": 1.706150335489585
+ },
+ "3C_V_inf": {
+  "pendiente_mV_por_s": -0.12037803290081651,
+  "error_pendiente_bloques": 0.14259329274772095,
+  "sd_mV": 1.5524667928825897,
+  "sd_sin_deriva_mV": 1.5422793198719174
+ },
+ "seki_+30pA": {
+  "ventana_s": [
+   0.454,
+   2.9
+  ],
+  "n_ms": 2386,
+  "pendiente_mV_por_s": -0.7776848449310787,
+  "sd_sin_pluma_sin_deriva": 0.715743415325677,
+  "sd_pluma3C": 0.7841316645419764,
+  "sd_pluma3C_sin_deriva": 0.561284470566851
+ },
+ "seki_+50pA": {
+  "ventana_s": [
+   0.616,
+   2.9
+  ],
+  "n_ms": 1864,
+  "pendiente_mV_por_s": -1.1676278552878185,
+  "sd_sin_pluma_sin_deriva": 1.3669702675567033,
+  "sd_pluma3C": 1.3483905531321576,
+  "sd_pluma3C_sin_deriva": 1.0900206953501657
+ }
+}

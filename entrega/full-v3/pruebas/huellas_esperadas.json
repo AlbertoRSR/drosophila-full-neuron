@@ -1,0 +1,22 @@
+{
+ "candidato_equipo": "candidatos/f2r_0_g45",
+ "fecha": "2026-12-03T21:10:04.760Z",
+ "huellas": {
+  "red": {
+   "sha_tabla": "a6ae0324e4b09c812bf221e1c56bf0c0d2b4f721618216cc1894ca7b5ed9d27b",
+   "sha_pasivo": "dfe0fc13223435feffa02439441f2bc3a09021a9101214d9963ad55a62aa8b7d",
+   "disparos": 0,
+   "sha_traza": "98a698a1ad385a9f70bd18552cc0e6128ce808ea689f7d2755f93af65f6b9f17"
+  },
+  "c3": {
+   "sha_tabla": "a54c413aa084cf0dcb16124d7e693fccb8721d6563f33fc9d7ea59cdea42bd3c",
+   "sha_pasivo": "3564843c14f0dcd3aaa45b370f67b9d94fcd15cd449f34cdc60b309689f96dc7",
+   "disparos": 0,
+   "sha_traza": "d07a679046c05d7bc51b6f403679ab2faeab584dc605fb45737f4ce27d16f3c8"
+  },
+  "salman": {
+   "sha_tabla": "a6ae0324e4b09c812bf221e1c56bf0c0d2b4f721618216cc1894ca7b5ed9d27b",
+   "sha_pasivo": "dfe0fc13223435feffa02439441f2bc3a09021a9101214d9963ad55a62aa8b7d"
+  }
+ }
+}

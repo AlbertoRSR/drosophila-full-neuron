@@ -1,0 +1,161 @@
+{
+  "_que_es": "σ_dato y umbrales de las exigencias de MISION §2.1, leídos por banco/m3/juicio.js (nada cableado en el código). Origen de cada número en informes/m3-tolerancias.md.",
+  "_estado": "Tolerancias del lector (0.8) pasadas por el matemático el 28/11/2026, con las correcciones de MISION §9 decididas en M3-03 (R5 tras la mitad = 2; A2-r 20 Hz). Origen en informes/m3-tolerancias.md.",
+  "z_tope": 10,
+  "_z_tope": "Sin recorte de |z| (MISION §9, M3-03: recortar puede invertir una elección). z_tope SOLO se usa para lo infinito (σ = 0) o lo que no se puede medir (p. ej. altura sin disparos, o primer disparo sin disparos en > 50 % de las semillas): valen |z| = z_tope, FALLA. El z crudo se guarda siempre.",
+  "umbrales_z": {
+    "cumple": 2,
+    "falla": 3
+  },
+  "A1": {
+    "umbral_Hz": 1.0,
+    "p0": 0.95,
+    "ventana_ms": [
+      500,
+      2000
+    ],
+    "origen": "MISION §2.1 A1; S6E 🟡 0,0 ± 0,7; Salman 0,01 Hz 🟢"
+  },
+  "A2r": {
+    "umbral_Hz": 20,
+    "p0": 0.9,
+    "ventana_olor_ms": [
+      0,
+      1000
+    ],
+    "origen": "MISION §9 (M3-03): pico ≥ 20 Hz (misma Hanning de 150 ms); la Full real más baja en el pico de S6E está a 25–47 Hz (lector 0.8 §2.3). Se enseña también con 40 Hz (informa)",
+    "umbral_informativo_Hz": 40
+  },
+  "A2m": {
+    "real": 83.5,
+    "sigma_dato": 9.0,
+    "origen": "S6E 🟡: error de la media de 6 células ≈ 8,5 Hz (reparto más probable, ⚪) ⊕ lectura 1,5 Hz = 9 Hz (cotas 5–15); lector 0.8 §2.4"
+  },
+  "A2g": {
+    "banda": [
+      0.4,
+      1.0
+    ],
+    "idx_celula": 115447,
+    "origen": "MISION §2.1 A2-g ⚪ (03-juez-ingeniero M1); sin σ_dato: es una exigencia de forma, solo cuenta el error del modelo",
+    "banda_sensibilidad": [
+      0.3,
+      1.0
+    ]
+  },
+  "hanning_ms": 150,
+  "R1": {
+    "p0": 0.95,
+    "origen": "MISION §2.1 R1"
+  },
+  "R2_fiel": {
+    "real": -45.3,
+    "sigma_dato": 0.5,
+    "origen": "−45,3 (−45,27) 🟡: SEM 0,41 ⊕ lectura 0,05 ⊕ línea media 0,3 ⚪ = 0,5 mV; lector 0.8 §1. LJP ± 2 mV no entra (común a R2 y R8)"
+  },
+  "R2_dV": {
+    "real": -61.8,
+    "sigma_dato": 3.0,
+    "origen": "reposo de Barth-Maron −61,8 ± 3 (misión 2); solo informa"
+  },
+  "R3": {
+    "sigma_dato_s_escala6": 0.006,
+    "origen": "0,169 s (6 s) / 0,085 s (3 s) 🟡: escala ⊕ métodos ⊕ origen ⊕ pico/centro = 0,006 s en la escala de 6 s (0,003 con 3 s); lector 0.8 §1"
+  },
+  "R4": {
+    "recuento": true,
+    "origen": "8 disparos; σ = max(1, √real) (MISION §2.1)"
+  },
+  "R5": {
+    "recuento": true,
+    "desde_frac": 0.5,
+    "origen": "disparos tras la MITAD del escalón: 2 de 8 en la lectura 🟡 (lector 0.8 §3.3); σ = max(1, √2) = √2. MISION §2.1 R5 con el dato corregido (§9, decisión M3-03)"
+  },
+  "R6": {
+    "real": 29.1,
+    "sigma_dato": 2.0,
+    "origen": "29,1 mV, media de las 8 alturas 🟡 (lectura 0,5) + ≈ 1 mV de posible recorte ⚪ = 2 mV; lector 0.8 §1"
+  },
+  "R7": {
+    "p0": 0.5,
+    "ultimo_frac": 0.75,
+    "min_segunda_mitad": 2,
+    "origen": "MISION §2.1 R7"
+  },
+  "R8_fiel": {
+    "real": -23.6,
+    "sigma_dato": 0.4,
+    "origen": "−23,6 (−23,56) 🟡: SEM 0,29 ⊕ lectura 0,05 ⊕ línea media 0,3 ⚪ = 0,4 mV; lector 0.8 §1"
+  },
+  "R8_dV": {
+    "sigma_dato": 0.5,
+    "origen": "salto R8 − R2 = 21,7 mV 🟡, σ 0,5 mV (lector 0.8 §1); solo informa"
+  },
+  "F1": {
+    "_que_es": "Objetivo medible de F1 (membrana, Fase 2B; informes/m3-plan-2B.md §1, bloqueo B2, M3-05). Datos: las 7 Full de Salman (conjunto hoja7: N4, N5, N6, N7, N8, N9, n10), banco/salman_pasivo.json 🟢. σ_dato = SEM entre las 7 células (el modelo representa a la Full media). Ajustes de dos exponenciales sobre la TRAZA MEDIA de cada célula (campo traza_media_subida.dos): al modelo se le hace el MISMO ajuste a su traza, con filtro de 1 kHz y muestreo de 5 kHz. Firma: matemático, 28/11/2026.",
+    "R_MOhm": {
+      "real": 67.09,
+      "sigma_dato": 12.55,
+      "origen": "media ± SEM de las 7 (DE 33,2). Informa además en escala log: media geométrica 60,6 MΩ, SEM de ln R 0,18"
+    },
+    "tau_lenta_ms": {
+      "real": 49.75,
+      "sigma_dato": 12.14,
+      "origen": "traza media, media ± SEM de las 7 (DE 32,1; mediana 43,4)"
+    },
+    "frac_rapida": {
+      "real": 0.704,
+      "sigma_dato": 0.036,
+      "origen": "traza media, media ± SEM de las 7 (DE 0,095). El plan ponía 3,4 % (9/√7); con la DE exacta es 3,6 %"
+    },
+    "tau_rapida_ms_log": {
+      "real_ln": 0.997,
+      "sigma_dato_ln": 0.369,
+      "origen": "traza media; muy asimétrica (1,0–13,5 ms; mediana 1,8; media 4,2): se juzga en escala log, z = (ln τ_modelo − 0,997)/0,369 → media geométrica 2,7 ms, |z| ≤ 2 ⇔ 1,3–5,7 ms. Sustituye al ± 1 ms ⚪ del plan por un error salido del dato"
+    },
+    "linealidad_Rpos_Rneg": {
+      "real": 1.0,
+      "sigma_dato": 0.03,
+      "origen": "R+/R− media ± SEM de las 7 (DE 0,079). En el cálculo pasivo (lineal) sale 1 por construcción: solo informa ahí; decide con los canales activos en reposo"
+    },
+    "dos_tiempos": {
+      "si_no": true,
+      "origen": "ΔAIC(una − dos exponenciales) > 10 en 7/7 🟢; el modelo, sí/no con el mismo ajuste"
+    },
+    "reparto_celula_a_celula": {
+      "objetivo_aparte": true,
+      "origen": "cociente R/R_mín del modelo del mismo lado de 1 que el real en N6 y N8 (> 1) y en N7 y n10 (< 1); N4, N5 y N9 se enseñan. Criterio de signo en 4 células (no es una z: no entra en la suma de excesos)"
+    },
+    "subida_3C_fraccion": {
+      "D4_v30": 0.735,
+      "D4_v50f3": 0.832,
+      "D4_v100": 0.909,
+      "sigma_dato": 0.07,
+      "origen": "fracción del salto (21,7 mV) recorrida a 30/50/100 ms (×K) de la lectura de la 3C 🟡 (D4 − D1)/(D3 − D1); σ = √((1,54/21,7)² + (f·0,5/21,7)²) = 0,072–0,074 ≈ 0,07 (pluma 1,5 ⊕ base 0,36 ⊕ error del salto 0,5)"
+    },
+    "sigma_modelo": "0 en el cálculo pasivo (determinista); con ruido, DE/√n entre semillas como siempre"
+  },
+  "R6_salman": {
+    "decide": "mediana",
+    "lado": "abajo",
+    "mediana": {
+      "real": 25.77,
+      "sigma_dato": 4.38,
+      "valores": [
+        22.8,
+        23.7,
+        30.8
+      ]
+    },
+    "primer_disparo_informa": {
+      "real": 29.87,
+      "sigma_dato": 10.07,
+      "valores": [
+        41.4,
+        25.4,
+        22.8
+      ]
+    },
+    "origen": "Altura pico − umbral de las 3 Full de Salman que disparan (banco/salman_7full.json) 🟢, la MISMA medida en el dato y en el modelo (revisión F2 §7.2.1, M3-09). DECIDE la mediana de los disparos frente a la mediana real (25,8 ± 4,4, DE entre células). Es la medida con la que se refutó la membrana en M3-06 (3–4 mV frente a 22,8–30,8). Con el primer disparo (29,9 ± 9,9) esa refutación no se habría podido ver: (3,5 − 29,9)/9,9 = −2,7. El primer disparo se da siempre y solo informa. Solo refuta POR ABAJO (que la membrana no se coma el disparo, condición de M3-06): z = min(0, z) para la parada; por arriba informa (MISION §2.1 C). Para que la mediana no dependa de la tasa, el modelo se mide en el mismo escalón de corriente que la célula real. Firma: matemático, 28/11/2026."
+  }
+}

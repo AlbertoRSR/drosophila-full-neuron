@@ -1,0 +1,74 @@
+{
+ "SELLADO": "Datos de comprobación (bloque B). Los modeladores no leen esto hasta la Fase 3 (DECISIONES M3B-02).",
+ "fuente": "Barth-Maron et al. 2023, Curr Biol 33:5109, Fig. 3C (Full), PDF ~/proyectos/mosca-lecturas/pdf/Barth-Maron_2023.pdf pág. 5",
+ "guion": "datos/3b/guiones/leer_3C.py",
+ "marca": "🟡",
+ "regla_disparo": ">10 mV sobre max(mediana 60–200 ms antes, mediana 60–200 ms después); picos a < 80 ms se funden",
+ "duracion_escalon_dibujada_s": 5.977,
+ "disparos": [
+  {
+   "t_s": 0.1801,
+   "pico_mV": 3.08,
+   "base_local_mV": -23.23,
+   "altura_sobre_base_mV": 26.3
+  },
+  {
+   "t_s": 0.6039,
+   "pico_mV": 5.39,
+   "base_local_mV": -22.75,
+   "altura_sobre_base_mV": 28.15
+  },
+  {
+   "t_s": 0.879,
+   "pico_mV": 4.94,
+   "base_local_mV": -22.29,
+   "altura_sobre_base_mV": 27.23
+  },
+  {
+   "t_s": 1.0138,
+   "pico_mV": 6.56,
+   "base_local_mV": -22.37,
+   "altura_sobre_base_mV": 28.93
+  },
+  {
+   "t_s": 2.092,
+   "pico_mV": 6.88,
+   "base_local_mV": -23.63,
+   "altura_sobre_base_mV": 30.51
+  },
+  {
+   "t_s": 2.8937,
+   "pico_mV": 7.85,
+   "base_local_mV": -21.26,
+   "altura_sobre_base_mV": 29.11
+  },
+  {
+   "t_s": 4.2318,
+   "pico_mV": 7.49,
+   "base_local_mV": -21.67,
+   "altura_sobre_base_mV": 29.16
+  },
+  {
+   "t_s": 5.9894,
+   "pico_mV": 6.8,
+   "base_local_mV": -23.42,
+   "altura_sobre_base_mV": 30.22
+  }
+ ],
+ "resumen": {
+  "n_antes": 0,
+  "n_durante": 8,
+  "n_despues": 0,
+  "nota_flanco": [
+   "disparo a t=5.989 s, 0.012 s tras el fin dibujado del escalón (dentro de σ_lectura): contado como «durante»"
+  ],
+  "latencia_primer_disparo_s": 0.1801,
+  "n_segunda_mitad": 2,
+  "ultimo_disparo_fraccion_del_escalon": 1.002,
+  "n_ultimo_25pc": 1,
+  "tasa_antes_Hz": 0.0,
+  "tasa_durante_Hz": 1.338,
+  "sigma_lectura_tiempo_s": 0.0292,
+  "sigma_lectura_mV": 0.164
+ }
+}

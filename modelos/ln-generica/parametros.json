@@ -1,0 +1,7 @@
+{
+ "_que": "Control ln-generica: la neurona de umbral del motor con los datos de la red de la propia célula. No tiene números propios: todos vienen de las tablas de la red (lab/motor/*.gz, motor2/datos_red/), que no se tocan.",
+ "valores": {},
+ "origen": { "*": "tablas de la red (membrana2, adapt, propia) y regla de disparo de motor2/datos_red/opciones_al.js, por célula; ver modelo.js" },
+ "uso": { "*": "en la red, la neurona del motor tal cual; aislada, un motor de una neurona con las mismas opciones" },
+ "numeros_libres": { "n": 0, "cuales": [], "nota": "control: no se ajusta nada aquí (lo que se ajustó al hacer la red es de la red, no de este torneo)" }
+}

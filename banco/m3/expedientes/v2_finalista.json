@@ -1,0 +1,37 @@
+{
+ "nombre": "V6-finalista",
+ "_nota": "PRUEBA con los JSON de la v2 (misión 2): B es B-ΔV (desde −65, I_ΔV, 3 s), no B-fiel; sin C. parametros_calibrados = recuento provisional de marcas ⚪ en parametros.json (lo fija el biólogo).",
+ "parametros_calibrados": 17,
+ "A": {
+  "archivos": [
+   "banco/resultados/integrar_v6_o2000_s12345_20261127-005841-9df551.json",
+   "banco/resultados/integrar_v6_o2000_s2_20261127-005841-642486.json",
+   "banco/resultados/integrar_v6_o2000_s3_20261127-005841-1d320c.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s10_20261127-222429-ad1269.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s11_20261127-222429-b98a65.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s12_20261127-222429-2de4db.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s13_20261127-222429-3ea8f6.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s14_20261127-222429-1edb99.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s15_20261127-222429-512af2.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s16_20261127-222429-ce84e9.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s17_20261127-222429-8a1547.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s18_20261127-222429-ae48d0.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s19_20261127-222430-e8ab78.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s20_20261127-222430-8c45fd.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s4_20261127-030253-64d61e.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s5_20261127-030252-ff195c.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s6_20261127-030252-6dc707.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s7_20261127-030253-177a16.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s8_20261127-030252-3af0b9.json",
+   "banco/resultados/integrar_v6t_R200_na60_k150_o2000_s9_20261127-030253-44d65a.json"
+  ]
+ },
+ "B": [
+  {
+   "etiqueta": "dV_3s",
+   "archivo": "banco/resultados/f2c_v6_v6t_R200_na60_k150_pdV_dur3_20261127-030252-ac1a99.json",
+   "dur": 3,
+   "version": "dV"
+  }
+ ]
+}

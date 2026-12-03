@@ -1,0 +1,181 @@
+{
+ "regla": "banco/examen/reglas/20261122-031818-director-saltos-Ra.md (leída antes de medir)",
+ "clase": "🟡 leído de figura",
+ "paso_entre_puntos_dibujados": {
+  "pt": 0.0410003662109375,
+  "ms": 5.696880597656842,
+  "pasos_ms": [
+   6.322328969934017,
+   4.583794511400853,
+   6.254483722771747,
+   3.9604663030974994,
+   2.221931844564336,
+   5.279208294814119,
+   6.114552900499566,
+   6.390174217096287
+  ],
+  "nota": "paso entre puntos consecutivos de la línea central en los bordes del escalón: «≤ 3 ms» NO se puede resolver mejor que UN paso"
+ },
+ "pluma": {
+  "pt": 0.4134,
+  "ms": 57.44071716225503,
+  "mV": 0.7230062022094841
+ },
+ "vertices_subida": [
+  {
+   "t0_ms": -5.281413265344997,
+   "V0": -48.94959000195617,
+   "t1_ms": 1.04091570458902,
+   "V1": -32.783335241418094,
+   "dV": 16.166254760538074,
+   "dt_ms": 6.322328969934017
+  },
+  {
+   "t0_ms": 1.3186571851595619,
+   "V0": -32.4484196654954,
+   "t1_ms": 5.902451696560416,
+   "V1": -29.466523520280266,
+   "dV": 2.981896145215135,
+   "dt_ms": 4.583794511400853
+  }
+ ],
+ "vertices_bajada": [
+  {
+   "t0_ms": -34.94725642640561,
+   "V0": -19.19243448397512,
+   "t1_ms": -28.69277270363386,
+   "V1": -14.498332494042858,
+   "dV": 4.694101989932262,
+   "dt_ms": 6.254483722771747
+  },
+  {
+   "t0_ms": -28.69277270363386,
+   "V0": -14.499186462045209,
+   "t1_ms": -28.624927456471593,
+   "V1": -13.696456539833687,
+   "dV": 0.8027299222115225,
+   "dt_ms": 0.0678452471622698
+  },
+  {
+   "t0_ms": -28.624927456471593,
+   "V0": -13.696456539833687,
+   "t1_ms": -24.66446115337409,
+   "V1": 6.601615654087559,
+   "dV": 20.298072193921247,
+   "dt_ms": 3.9604663030974994
+  },
+  {
+   "t0_ms": -24.66446115337409,
+   "V0": 6.601615654087559,
+   "t1_ms": -22.442529308809753,
+   "V1": 0.3728264179272273,
+   "dV": -6.228789236160332,
+   "dt_ms": 2.221931844564336
+  },
+  {
+   "t0_ms": -22.442529308809753,
+   "V0": 0.37368038592958,
+   "t1_ms": -22.162667664265392,
+   "V1": -0.5217584375373565,
+   "dV": -0.8954388234669365,
+   "dt_ms": 0.2798616445443629
+  },
+  {
+   "t0_ms": -14.589441949777026,
+   "V0": -19.355115388423307,
+   "t1_ms": -9.310233654962905,
+   "V1": -17.204823958499247,
+   "dV": 2.15029142992406,
+   "dt_ms": 5.279208294814119
+  },
+  {
+   "t0_ms": -9.170302832690725,
+   "V0": -17.10859243923413,
+   "t1_ms": -3.0557499321911594,
+   "V1": -32.29977586008588,
+   "dV": -15.19118342085175,
+   "dt_ms": 6.114552900499566
+  },
+  {
+   "t0_ms": -2.780128615594438,
+   "V0": -32.69420233117253,
+   "t1_ms": 3.6100456015018487,
+   "V1": -37.22738472566146,
+   "dV": -4.533182394488932,
+   "dt_ms": 6.390174217096287
+  }
+ ],
+ "extrapolacion": {
+  "subida": {
+   "fijo66": {
+    "ventana_ms": [
+     35.0,
+     130.0
+    ],
+    "tau_ms": 66.0,
+    "V_inf": -23.948455902779525,
+    "V_extrapolado_t0": -30.855143718619548,
+    "salto_instantaneo_mV": 15.595711001052596,
+    "rms_mV": 0.18885482634137293
+   },
+   "libre": {
+    "ventana_ms": [
+     35.0,
+     130.0
+    ],
+    "tau_ms": 40.99999999999997,
+    "V_inf": -24.72210282455568,
+    "V_extrapolado_t0": -33.04402204272781,
+    "salto_instantaneo_mV": 13.406832676944333,
+    "rms_mV": 0.16454397821020203
+   },
+   "referencia_antes_mV": -46.450854719672144,
+   "nota": "ventana 35–130 ms: después de la media pluma y antes del 1.er disparo (0,169 s)"
+  },
+  "bajada": {
+   "fijo66": {
+    "ventana_ms": [
+     35.0,
+     300.0
+    ],
+    "tau_ms": 66.0,
+    "V_inf": -44.145370031358496,
+    "V_extrapolado_t0": -41.596830180027226,
+    "salto_instantaneo_mV": -18.143119702400284,
+    "rms_mV": 1.6602137195029487
+   },
+   "libre": {
+    "ventana_ms": [
+     35.0,
+     300.0
+    ],
+    "tau_ms": 17.999999999999996,
+    "V_inf": -44.07153160758071,
+    "V_extrapolado_t0": -13.424183307717868,
+    "salto_instantaneo_mV": 10.029527169909073,
+    "rms_mV": 1.5365608087745555
+   },
+   "referencia_antes_mV": -23.45371047762694,
+   "nota": "referencia: media 130–60 ms antes del fin (antes del 8.º disparo, a −24 ms); ventana 35–300 ms, antes de la loma de +0,43 s"
+  }
+ },
+ "hora_lectura": "2026-11-22 03:24",
+ "resumen": {
+  "subida": {
+   "salto_un_paso_mV": "+16,2 (de −48,95 a −32,78 entre t −5,3 y +1,0 ms; el vértice previo está en un bajón del ruido)",
+   "respecto_media_100ms_antes_mV": "+13,9 (−46,45 → ≈ −32,6)",
+   "extrapolacion_tau66_mV": 15.595711001052596,
+   "extrapolacion_tau_libre_mV": 13.406832676944333,
+   "esperado_por_exponencial_66ms_en_un_paso_mV": 2.0
+  },
+  "bajada": {
+   "salto_un_paso_mV": "−15,2 (de −17,11 a −32,30 entre t −9,2 y −3,1 ms; el nivel previo está alto tras el 8.º disparo)",
+   "respecto_media_antes_mV": "≈ −9 (−23,45 → ≈ −32,5)",
+   "extrapolacion_tau66_mV": -18.143119702400284,
+   "nota": "ajuste libre no fiable (rms 1,5 mV, τ 18 ms, la loma de +0,43 s y el ruido mandan)"
+  },
+  "error_mV": "lectura de vértices ± 0,3 mV; el tamaño lo limita el ruido del trazo (sd 1,2–1,7 mV) y la referencia elegida: ± ≈ 2–3 mV",
+  "limite_de_deteccion": "la pluma NO limita (se leen coordenadas a 0,002 mV). Limita el paso entre puntos dibujados (2–6 ms) y el ruido: se detectaría un salto ≥ ≈ 3 mV; no se puede separar de un componente real con τ ≲ 5 ms",
+  "contexto_metodos": "Barth-Maron métodos: pipetas de 6–10 MΩ, Axopatch 200B en current clamp, filtro de 5–10 kHz. Con Ra típico (≈ 10–30 MΩ) I·Ra a 50 pA sería ≈ 0,5–1,5 mV; un salto de ≈ 14 mV pediría Ra ≈ 280 MΩ"
+ }
+}

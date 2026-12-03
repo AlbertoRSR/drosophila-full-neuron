@@ -1,0 +1,13 @@
+{
+  "_que": "Fase 1 (misión 1) en la red, igual que CAND=f1 de banco/f3red/red_candidato.js y banco/m2/x4_ref.js. Detalle y orígenes: informes/ENTREGA-FULL.md y banco/config_corregido.json.",
+  "valores": {
+    "config": "banco/config_corregido.json", "CVAR": "absoluta", "FVI": -41.4, "FKI": 4.8, "UMBRAL": -43, "ANS": 2, "PASO": 50,
+    "V0_mV": -63, "dist_mV": 20, "A_nS": 2, "E_nS": 0.5535, "B_nS": 0, "F_ka": 5.5, "F_p": 0.1, "bajon_mV": 4.6
+  },
+  "origen": {
+    "config, CVAR, FVI, FKI, UMBRAL, ANS, PASO": "⚪ calibrados en la misión 1 (fase 1); solo sirven para calcular la R pasiva con banco_full.js",
+    "V0_mV": "⚪ valor de la fase 1 en la red (banco/f3red/red_candidato.js); reposo real de la 3C −61,8 mV (MISION §1.1 R2)",
+    "dist_mV": "⚪ umbral −43 mV = V0 + 20 (fase 1)",
+    "A_nS, E_nS, B_nS, F_ka, F_p, bajon_mV": "⚪ frenos y bajón de la fase 1 (informes/ENTREGA-FULL.md; ka 5,5 de Wang 2013 vía config_corregido.json)"
+  }
+}

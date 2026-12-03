@@ -1,0 +1,203 @@
+{
+ "fuente": "Barth-Maron 2023 mmc1 pág. 7, Fig. S6E (JPEG 1465x719 en la página; 2,78 px nativos/pt)",
+ "lectura_a_px_por_pt": 8,
+ "px_nativo_en_lectura": 2.880327645051194,
+ "eje": {
+  "x_eje": 53,
+  "y_0": 687.5,
+  "y_50": 480.0,
+  "px_por_hz": 4.15,
+  "hz_por_px_nativo": 0.6940548542292033,
+  "techo_panel_hz": 99.63855421686746
+ },
+ "tiempo": {
+  "barra_x0": 127,
+  "barra_x1": 302,
+  "px_por_s": 87.5,
+  "s_por_px_nativo": 0.03291803022915651,
+  "grosor_barra_s": 0.13714285714285715
+ },
+ "grosor_traza_hz": 0.4819277108433735,
+ "reposo": {
+  "hz": 0.0,
+  "hz_max_borde": 0.8433734939759036,
+  "celulas": [
+   -0.36144578313253006,
+   1.325301204819277
+  ]
+ },
+ "pico": {
+  "t_barra": 0.18285714285714286,
+  "hz_media_borde_sup": 83.49397590361446,
+  "celulas_max": 99.63855421686746
+ },
+ "referencias": {
+  "barra": {
+   "t0": 0.0,
+   "err": 0.07606337837944219,
+   "que": "inicio de la barra del olor (válvula)"
+  },
+  "arranque": {
+   "t0": 0.0932034632034632,
+   "err": 0.03291803022915651,
+   "que": "la media (Hanning 150 ms) cruza 5 Hz al subir"
+  },
+  "mitad_pico": {
+   "t0": 0.13314590192127326,
+   "err": 0.03291803022915651,
+   "que": "la media cruza la mitad del pico al subir"
+  }
+ },
+ "puntos": {
+  "barra": {
+   "0.3": {
+    "t_figura": 0.3,
+    "hz": 26.11,
+    "banda": [
+     11.45,
+     82.29
+    ],
+    "dt": 0.084,
+    "celulas": [
+     6.6,
+     59.9
+    ]
+   },
+   "0.55": {
+    "t_figura": 0.55,
+    "hz": 5.56,
+    "banda": [
+     3.49,
+     8.55
+    ],
+    "dt": 0.086,
+    "celulas": [
+     -0.1,
+     16.3
+    ]
+   },
+   "0.9": {
+    "t_figura": 0.9,
+    "hz": 3.13,
+    "banda": [
+     1.57,
+     4.22
+    ],
+    "dt": 0.09,
+    "celulas": [
+     -0.1,
+     9.8
+    ]
+   }
+  },
+  "arranque": {
+   "0.3": {
+    "t_figura": 0.393,
+    "hz": 12.42,
+    "banda": [
+     8.07,
+     20.36
+    ],
+    "dt": 0.048,
+    "celulas": [
+     1.8,
+     33.6
+    ]
+   },
+   "0.55": {
+    "t_figura": 0.643,
+    "hz": 3.87,
+    "banda": [
+     2.53,
+     5.66
+    ],
+    "dt": 0.051,
+    "celulas": [
+     -0.1,
+     14.1
+    ]
+   },
+   "0.9": {
+    "t_figura": 0.993,
+    "hz": 1.89,
+    "banda": [
+     0.6,
+     4.22
+    ],
+    "dt": 0.059,
+    "celulas": [
+     -0.1,
+     10.0
+    ]
+   }
+  },
+  "mitad_pico": {
+   "0.3": {
+    "t_figura": 0.433,
+    "hz": 9.22,
+    "banda": [
+     6.63,
+     15.3
+    ],
+    "dt": 0.048,
+    "celulas": [
+     1.1,
+     31.4
+    ]
+   },
+   "0.55": {
+    "t_figura": 0.683,
+    "hz": 2.77,
+    "banda": [
+     2.29,
+     4.94
+    ],
+    "dt": 0.051,
+    "celulas": [
+     -0.1,
+     7.1
+    ]
+   },
+   "0.9": {
+    "t_figura": 1.033,
+    "hz": 1.16,
+    "banda": [
+     0.6,
+     3.49
+    ],
+    "dt": 0.059,
+    "celulas": [
+     -0.1,
+     6.4
+    ]
+   }
+  }
+ },
+ "sostenido_1_3_a_2": {
+  "barra": {
+   "media": 0.65,
+   "max_borde": 1.57,
+   "celulas": [
+    -0.4,
+    3.0
+   ]
+  },
+  "arranque": {
+   "media": 0.64,
+   "max_borde": 1.57,
+   "celulas": [
+    -0.4,
+    3.0
+   ]
+  },
+  "mitad_pico": {
+   "media": 0.6,
+   "max_borde": 1.57,
+   "celulas": [
+    -0.4,
+    3.0
+   ]
+  }
+ },
+ "cociente_fin_pico": 0.006980100003355817
+}

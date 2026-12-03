@@ -1,0 +1,329 @@
+{
+ "fuente": "Nagel y Wilson 2016, J Neurosci 36(15):4325, Fig. 6B (vector, pág. 9 del PDF)",
+ "eje_y_residuo_max": 0.0003067844816790899,
+ "unidad_por_pt": 0.008977864118137316,
+ "series": {
+  "LN": [
+   {
+    "estimulo": 1,
+    "media": 1.0,
+    "sem_sup": 0.9999,
+    "sem_inf": 0.9999,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 2,
+    "media": 0.8408,
+    "sem_sup": 0.899,
+    "sem_inf": 0.7826,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 3,
+    "media": 0.5705,
+    "sem_sup": 0.6386,
+    "sem_inf": 0.5024,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 4,
+    "media": 0.4391,
+    "sem_sup": 0.4889,
+    "sem_inf": 0.3886,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 5,
+    "media": 0.3817,
+    "sem_sup": 0.4291,
+    "sem_inf": 0.3352,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 6,
+    "media": 0.3502,
+    "sem_sup": 0.3982,
+    "sem_inf": 0.3025,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 7,
+    "media": 0.3299,
+    "sem_sup": 0.3764,
+    "sem_inf": 0.2838,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 8,
+    "media": 0.2762,
+    "sem_sup": 0.3172,
+    "sem_inf": 0.2369,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 9,
+    "media": 0.2669,
+    "sem_sup": 0.2999,
+    "sem_inf": 0.235,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 10,
+    "media": 0.254,
+    "sem_sup": 0.2864,
+    "sem_inf": 0.2227,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 11,
+    "media": 0.2429,
+    "sem_sup": 0.2716,
+    "sem_inf": 0.2138,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 12,
+    "media": 0.2614,
+    "sem_sup": 0.3044,
+    "sem_inf": 0.2195,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 13,
+    "media": 0.2262,
+    "sem_sup": 0.2549,
+    "sem_inf": 0.1957,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 14,
+    "media": 0.2207,
+    "sem_sup": 0.2485,
+    "sem_inf": 0.1945,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 15,
+    "media": 0.204,
+    "sem_sup": 0.2356,
+    "sem_inf": 0.1713,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 16,
+    "media": 0.2132,
+    "sem_sup": 0.2388,
+    "sem_inf": 0.1861,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 17,
+    "media": 0.191,
+    "sem_sup": 0.2105,
+    "sem_inf": 0.1707,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 18,
+    "media": 0.2096,
+    "sem_sup": 0.2356,
+    "sem_inf": 0.1842,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 19,
+    "media": 0.1855,
+    "sem_sup": 0.2067,
+    "sem_inf": 0.1642,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 20,
+    "media": 0.1873,
+    "sem_sup": 0.2092,
+    "sem_inf": 0.1655,
+    "radio_marcador": 0.0251
+   }
+  ],
+  "LN_pluma_barra": 0.0039,
+  "PN": [
+   {
+    "estimulo": 1,
+    "media": 1.0,
+    "sem_sup": 0.9999,
+    "sem_inf": 0.9999,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 2,
+    "media": 0.8205,
+    "sem_sup": 0.8565,
+    "sem_inf": 0.7858,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 3,
+    "media": 0.6427,
+    "sem_sup": 0.6913,
+    "sem_inf": 0.5923,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 4,
+    "media": 0.5335,
+    "sem_sup": 0.5705,
+    "sem_inf": 0.4966,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 5,
+    "media": 0.5058,
+    "sem_sup": 0.5377,
+    "sem_inf": 0.4722,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 6,
+    "media": 0.4465,
+    "sem_sup": 0.4766,
+    "sem_inf": 0.4156,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 7,
+    "media": 0.4391,
+    "sem_sup": 0.4728,
+    "sem_inf": 0.4072,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 8,
+    "media": 0.4021,
+    "sem_sup": 0.4278,
+    "sem_inf": 0.377,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 9,
+    "media": 0.4058,
+    "sem_sup": 0.4323,
+    "sem_inf": 0.3796,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 10,
+    "media": 0.3817,
+    "sem_sup": 0.4111,
+    "sem_inf": 0.3519,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 11,
+    "media": 0.3632,
+    "sem_sup": 0.3937,
+    "sem_inf": 0.3333,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 12,
+    "media": 0.3391,
+    "sem_sup": 0.3654,
+    "sem_inf": 0.3134,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 13,
+    "media": 0.3614,
+    "sem_sup": 0.3905,
+    "sem_inf": 0.3333,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 14,
+    "media": 0.341,
+    "sem_sup": 0.3654,
+    "sem_inf": 0.3159,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 15,
+    "media": 0.3817,
+    "sem_sup": 0.4085,
+    "sem_inf": 0.3539,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 16,
+    "media": 0.3503,
+    "sem_sup": 0.3802,
+    "sem_inf": 0.3192,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 17,
+    "media": 0.3521,
+    "sem_sup": 0.3815,
+    "sem_inf": 0.323,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 18,
+    "media": 0.304,
+    "sem_sup": 0.3282,
+    "sem_inf": 0.2793,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 19,
+    "media": 0.3299,
+    "sem_sup": 0.3539,
+    "sem_inf": 0.3063,
+    "radio_marcador": 0.0251
+   },
+   {
+    "estimulo": 20,
+    "media": 0.3373,
+    "sem_sup": 0.3635,
+    "sem_inf": 0.3108,
+    "radio_marcador": 0.0251
+   }
+  ],
+  "PN_pluma_barra": 0.0039
+ },
+ "ajuste_dibujado": {
+  "LN": {
+   "1": 0.9999,
+   "2": 0.7659,
+   "3": 0.6007,
+   "4": 0.4844,
+   "5": 0.4027,
+   "6": 0.3449,
+   "7": 0.3044,
+   "8": 0.2755,
+   "9": 0.2555,
+   "19": 0.2086,
+   "20": 0.2086
+  },
+  "PN": {
+   "1": 0.9999,
+   "2": 0.7999,
+   "3": 0.6611,
+   "4": 0.5647,
+   "5": 0.4972,
+   "6": 0.4509,
+   "7": 0.4181,
+   "8": 0.3956,
+   "9": 0.3802,
+   "10": 0.3693,
+   "11": 0.3635,
+   "12": 0.3584,
+   "13": 0.3545,
+   "14": 0.3519,
+   "15": 0.35,
+   "16": 0.3487,
+   "18": 0.3455,
+   "19": 0.3455,
+   "20": 0.3449
+  }
+ }
+}

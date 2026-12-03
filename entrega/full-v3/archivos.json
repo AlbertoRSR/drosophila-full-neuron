@@ -1,0 +1,155 @@
+{
+ "_que": "lista FIJA de archivos de la tabla de la v3 (hacer_tabla.js --congelar, banco); no se busca por patrón al regenerar",
+ "candidatos": {
+  "f2r_0_g45": {
+   "A": [
+    "banco/resultados/integrar_f2r_0_g45_o1000_s101_comprobar_20261203-214555-723b62.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s102_comprobar_20261203-214600-f17f48.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s103_comprobar_20261203-214600-8e6495.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s104_comprobar_20261203-214615-d4788c.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s105_comprobar_20261203-214740-b90508.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s106_comprobar_20261203-214740-833b8b.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s107_comprobar_20261203-214840-1984dc.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s108_comprobar_20261203-214840-95facd.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s109_comprobar_20261203-214940-8c4434.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s110_comprobar_20261203-214945-b9be9d.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s111_comprobar_20261203-215040-e9ced2.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s112_comprobar_20261203-215040-dddba8.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s113_comprobar_20261203-215140-7021dc.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s114_comprobar_20261203-215140-5813be.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s115_comprobar_20261203-215251-1628dd.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s116_comprobar_20261203-215251-3a3d5e.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s117_comprobar_20261203-215356-048144.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s118_comprobar_20261203-215401-f42f39.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s119_comprobar_20261203-215451-15f86e.json",
+    "banco/resultados/integrar_f2r_0_g45_o1000_s120_comprobar_20261203-215451-ce857e.json"
+   ],
+   "B": {
+    "corriente_100pA": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i100_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS5_20261203-211617-b7dc58.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i100_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0106-SEMILLAS5_20261203-211622-ba80e6.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i100_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0111-SEMILLAS5_20261203-211632-7a921c.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i100_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0116-SEMILLAS5_20261203-211933-7ce525.json"
+    ],
+    "corriente_125pA": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i125_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS5_20261203-214500-73734d.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i125_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0106-SEMILLAS5_20261203-214505-48680d.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i125_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0111-SEMILLAS5_20261203-214515-750c1a.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i125_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0116-SEMILLAS5_20261203-214520-7d7793.json"
+    ],
+    "sello_100pA": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0101-SEMILLAS5_20261203-211432-f8f444.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0106-SEMILLAS5_20261203-211437-973378.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0111-SEMILLAS5_20261203-211552-b22186.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0116-SEMILLAS5_20261203-211557-50b753.json"
+    ],
+    "sello_125pA": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0101-SEMILLAS5_20261203-211607-1f0210.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0106-SEMILLAS5_20261203-211612-c906fb.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0111-SEMILLAS5_20261203-211612-59bd0e.json",
+     "banco/resultados/f2c_bfiel_f2r_0_g45_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS3.96-SEMILLA0116-SEMILLAS5_20261203-211612-fbf0a5.json"
+    ]
+   },
+   "C": [
+    "banco/registros/m3/c_salman_f2r_0_g45_h-60_comprobar.json"
+   ],
+   "salman_bruto": [
+    "banco/resultados/salman_v6_f2r_0_g45_h-60_comprobar_opc-SALMAN_SD_BASE_MV0.17-SEMILLA0101-SEMILLAS5_20261203-211432-6fa5c3.json"
+   ],
+   "informa": {
+    "bfiel_6s": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i125_dur6_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS3_20261203-220530-0c59b4.json"
+    ],
+    "bfiel_50pA": [
+     "banco/resultados/f2c_bfiel_f2r_0_g45_corriente_i50_dur3_comprobar_opc-MANT_PA179.4-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS3_20261203-220530-fb9752.json"
+    ],
+    "bdv": [
+     "banco/resultados/f2c_v6_f2r_0_g45_pdV_dur3_comprobar_opc-SEMILLA0101-SEMILLAS3_20261203-220530-e5c8ed.json"
+    ],
+    "a3n": [
+     "banco/resultados/a3n_v6_f2r_0_g45_sig0.82_comprobar_opc-I_A3N158.125-SEMILLA0101-SEMILLAS3_20261203-220530-e86980.json"
+    ],
+    "a4": [
+     "banco/resultados/a4_f3_comprobar_f2r_0_g45_s101_opc-shacb45dc6111_20261203-220530-d8ea2e.json",
+     "banco/resultados/a4_f3_comprobar_f2r_0_g45_s102_opc-sha3a34b9d522_20261203-220530-d9bbb0.json",
+     "banco/resultados/a4_f3_comprobar_f2r_0_g45_s103_opc-sha194dbd034f_20261203-220530-8c0642.json"
+    ]
+   }
+  },
+  "f2k_g45_k16": {
+   "A": [
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s101_comprobar_20261203-211232-3df9b6.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s102_comprobar_20261203-211237-11e1eb.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s103_comprobar_20261203-211237-a463d7.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s104_comprobar_20261203-211242-d70a71.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s105_comprobar_20261203-211242-8796f2.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s106_comprobar_20261203-211242-cb1384.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s107_comprobar_20261203-211242-2ac63e.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s108_comprobar_20261203-211247-d5c392.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s109_comprobar_20261203-211252-a5de5f.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s110_comprobar_20261203-211252-da64d3.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s111_comprobar_20261203-211257-5e52ef.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s112_comprobar_20261203-211257-7d5a75.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s113_comprobar_20261203-211412-6ef053.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s114_comprobar_20261203-211417-bf6bdc.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s115_comprobar_20261203-211422-90ba34.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s116_comprobar_20261203-211422-4d991a.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s117_comprobar_20261203-211422-5524a7.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s118_comprobar_20261203-211427-4d2efc.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s119_comprobar_20261203-211427-9e2a6f.json",
+    "banco/resultados/integrar_f2k_g45_k16_o1000_s120_comprobar_20261203-211427-8e4cad.json"
+   ],
+   "B": {
+    "corriente_100pA": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i100_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS5_20261203-171015-03f320.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i100_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0106-SEMILLAS5_20261203-171015-da9aaf.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i100_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0111-SEMILLAS5_20261203-171015-f0a62c.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i100_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0116-SEMILLAS5_20261203-171015-af1695.json"
+    ],
+    "corriente_125pA": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i125_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS5_20261203-171015-91cc38.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i125_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0106-SEMILLAS5_20261203-171631-f5e593.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i125_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0111-SEMILLAS5_20261203-211227-365f9b.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i125_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0116-SEMILLAS5_20261203-211227-b07ae9.json"
+    ],
+    "sello_100pA": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0101-SEMILLAS5_20261203-171015-d12a2c.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0106-SEMILLAS5_20261203-171015-0cdf89.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0111-SEMILLAS5_20261203-171015-22517d.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i100_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0116-SEMILLAS5_20261203-171015-dd3180.json"
+    ],
+    "sello_125pA": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0101-SEMILLAS5_20261203-171015-641901.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0106-SEMILLAS5_20261203-171015-eaf4e9.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0111-SEMILLAS5_20261203-171015-307d6b.json",
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_sello_i125_dur3_comprobar_opc-RUIDO_BFIELttx45-SELLO_NS5.61-SEMILLA0116-SEMILLAS5_20261203-171015-440256.json"
+    ]
+   },
+   "C": [
+    "banco/registros/m3/c_salman_f2k_g45_k16_h-60_comprobar.json"
+   ],
+   "salman_bruto": [
+    "banco/resultados/salman_v6_f2k_g45_k16_h-60_comprobar_opc-SALMAN_SD_BASE_MV0.17-SEMILLA0101-SEMILLAS5_20261203-171015-c34c42.json"
+   ],
+   "informa": {
+    "bfiel_6s": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i100_dur6_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS3_20261203-220530-5c8fd0.json"
+    ],
+    "bfiel_50pA": [
+     "banco/resultados/f2c_bfiel_f2k_g45_k16_corriente_i50_dur3_comprobar_opc-MANT_PA254.1-RUIDO_BFIELttx45-SEMILLA0101-SEMILLAS3_20261203-220530-dcbe59.json"
+    ],
+    "bdv": [
+     "banco/resultados/f2c_v6_f2k_g45_k16_pdV_dur3_comprobar_opc-SEMILLA0101-SEMILLAS3_20261203-220530-64f315.json"
+    ],
+    "a3n": [
+     "banco/resultados/a3n_v6_f2k_g45_k16_sig0.82_comprobar_opc-I_A3N186.6-SEMILLA0101-SEMILLAS3_20261203-220530-e9b744.json"
+    ],
+    "a4": [
+     "banco/resultados/a4_f3_comprobar_f2k_g45_k16_s101_opc-shaef15f0b086_20261203-220530-ca4076.json",
+     "banco/resultados/a4_f3_comprobar_f2k_g45_k16_s102_opc-shafeee82c8ab_20261203-220530-84b649.json",
+     "banco/resultados/a4_f3_comprobar_f2k_g45_k16_s103_opc-shae31fdcd6a1_20261203-220530-960bc4.json"
+    ]
+   }
+  }
+ }
+}

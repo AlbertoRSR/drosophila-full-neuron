@@ -1,0 +1,52 @@
+(1) Sodio de la v3: disponibilidad y umbral estacionario (aprox. Platkiewicz-Brette)
+  V(mV)  h·s     umbral θ∞(V)  hueco θ∞−V   pendiente dθ∞/dV
+   -65.0  0.9600      -50.0         15.0       0.03
+   -60.0  0.9085      -49.8         10.2       0.07
+   -55.0  0.8013      -49.2          5.8       0.16
+   -50.0  0.6120      -48.1          1.9       0.32
+   -47.5  0.4903      -47.1          0.4       0.44
+   -45.3  0.3790      -46.0         -0.7       0.57
+   -42.0  0.2273      -43.8         -1.8       0.77
+   -40.0  0.1546      -42.1         -2.1       0.89
+   -35.0  0.0469      -37.0         -2.0       1.15
+   -30.0  0.0111      -30.8         -0.8       1.32
+   -23.6  0.0014      -22.0          1.6       1.42
+   -20.0  0.0004      -16.8          3.2       1.45
+   -15.0  0.0001       -9.5          5.5       1.47
+  Límite de pendiente a voltajes altos: k_a/k_h + k_a/k_s = 1.48
+
+(2) Juguete (números a mano, NO ajustados). R 200 MΩ, reposo −62, ruido de entrada σ 2,4 mV (τ 20 ms; ≈ 1,7 mV en el voltaje, como D6 de la 3C)
+    Real: 3C 8 disparos en 6 s (4 tras la mitad), primero a 0,17 s, callada antes; Salman F–I media 0,17/0,54/1,36; olor: ráfaga y luego ≈ 10 → 4 → 0–1 Hz
+
+  --- FIJO (integrador clásico) ---
+     umbral estacionario a  -62.0 mV:  -50.0 (hueco  12.0 mV)
+     umbral estacionario a  -45.3 mV:  -50.0 (hueco  -4.7 mV)
+     umbral estacionario a  -23.6 mV:  -50.0 (hueco -26.4 mV)
+  reposo 3 s: 0 disparos
+  3C (15 s a −45,3 y 6 s de escalón) semilla 1: en el último s antes 12; 246 disparos (tras la mitad 115); meseta  -32.1 mV; tiempos [0.01, 0.025, 0.039, 0.053, 0.066, 0.078, 0.091, 0.104, 0.116, 0.129]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 2: en el último s antes 9; 247 disparos (tras la mitad 114); meseta  -32.0 mV; tiempos [0.006, 0.019, 0.032, 0.045, 0.059, 0.072, 0.084, 0.096, 0.107, 0.12]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 3: en el último s antes 11; 246 disparos (tras la mitad 116); meseta  -32.0 mV; tiempos [0.01, 0.022, 0.035, 0.05, 0.064, 0.078, 0.092, 0.106, 0.121, 0.135]
+  escalones de 0,5 s en el soma con R 67 MΩ (+100/+200/+350 pA), media de 3: [0.0, 6.3, 20.3]
+  'olor' (+mV de pico sobre la meseta de +14,5): disparos en 0–0,15 / 0,15–0,45 / 0,45–1 / 1–1,5 s: [(5, [3.0, 5.3, 5.3, 3.0]), (10, [4.7, 5.7, 4.3, 3.0]), (20, [7.0, 6.0, 3.0, 3.0]), (30, [9.0, 6.7, 2.3, 2.7])]
+
+  --- SODIO_V3 (curva de la v3) ---
+     umbral estacionario a  -62.0 mV:  -49.9 (hueco  12.1 mV)
+     umbral estacionario a  -45.3 mV:  -46.0 (hueco  -0.7 mV)
+     umbral estacionario a  -23.6 mV:  -22.0 (hueco   1.6 mV)
+  reposo 3 s: 0 disparos
+  3C (15 s a −45,3 y 6 s de escalón) semilla 1: en el último s antes 4;  24 disparos (tras la mitad 5); meseta  -25.1 mV; tiempos [0.009, 0.025, 0.04, 0.055, 0.068, 0.081, 0.096, 0.11, 0.125, 0.14]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 2: en el último s antes 3;  21 disparos (tras la mitad 4); meseta  -24.9 mV; tiempos [0.007, 0.02, 0.034, 0.048, 0.062, 0.076, 0.088, 0.101, 0.115, 0.13]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 3: en el último s antes 4;  25 disparos (tras la mitad 6); meseta  -25.1 mV; tiempos [0.007, 0.019, 0.033, 0.048, 0.063, 0.078, 0.094, 0.11, 0.127, 0.147]
+  escalones de 0,5 s en el soma con R 67 MΩ (+100/+200/+350 pA), media de 3: [0.0, 3.7, 14.3]
+  'olor' (+mV de pico sobre la meseta de +14,5): disparos en 0–0,15 / 0,15–0,45 / 0,45–1 / 1–1,5 s: [(5, [2.7, 2.7, 2.0, 1.0]), (10, [4.0, 2.7, 1.3, 1.0]), (20, [6.0, 2.3, 1.0, 1.0]), (30, [8.0, 3.0, 0.3, 0.7])]
+
+  --- PERSIGUE (umbral que acompaña) ---
+     umbral estacionario a  -62.0 mV:  -53.6 (hueco   8.4 mV)
+     umbral estacionario a  -45.3 mV:  -36.4 (hueco   8.9 mV)
+     umbral estacionario a  -23.6 mV:  -22.4 (hueco   1.2 mV)
+  reposo 3 s: 0 disparos
+  3C (15 s a −45,3 y 6 s de escalón) semilla 1: en el último s antes 0;   8 disparos (tras la mitad 3); meseta  -25.2 mV; tiempos [0.063, 0.094, 0.132, 0.408, 2.897, 3.305, 4.611, 5.157]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 2: en el último s antes 0;   7 disparos (tras la mitad 2); meseta  -25.0 mV; tiempos [0.034, 0.076, 0.103, 0.209, 2.582, 3.374, 5.032]
+  3C (15 s a −45,3 y 6 s de escalón) semilla 3: en el último s antes 0;   8 disparos (tras la mitad 3); meseta  -25.1 mV; tiempos [0.033, 0.104, 0.341, 0.462, 1.14, 3.706, 4.676, 5.065]
+  escalones de 0,5 s en el soma con R 67 MΩ (+100/+200/+350 pA), media de 3: [0.0, 2.0, 7.3]
+  'olor' (+mV de pico sobre la meseta de +14,5): disparos en 0–0,15 / 0,15–0,45 / 0,45–1 / 1–1,5 s: [(5, [3.0, 1.0, 0.0, 0.0]), (10, [4.3, 0.7, 0.0, 0.0]), (20, [6.7, 0.3, 0.0, 0.0]), (30, [8.7, 0.3, 0.0, 0.0])]

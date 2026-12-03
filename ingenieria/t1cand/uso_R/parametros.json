@@ -1,0 +1,1 @@
+{ "valores": { "R_MOhm": 80 }, "origen": { "R_MOhm": "🟢 Salman 2026 (OSF, 7 Full): Rin 30–130 MΩ (lecturas/registros-full.md §1); 80 = centro del rango; se prueba también 30 y 130 con R_FULL", "resto": "tabla de uso de la red (LN genérica): τ 66 ms ⚪, umbral 11 mV ⚪, corriente propia 14,5 pA ⚪, adaptación de la tabla" } }

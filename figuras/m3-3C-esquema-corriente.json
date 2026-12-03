@@ -1,0 +1,69 @@
+{
+ "patchy": [
+  {
+   "altura_pt": 3.27,
+   "desplaz_y_pt": 50.821,
+   "dif_vertical_max_pt": 0.001,
+   "vertices_distintos_en_x": 12,
+   "n_vertices": 76,
+   "I_pA": 50
+  },
+  {
+   "altura_pt": 4.806,
+   "desplaz_y_pt": 50.821,
+   "dif_vertical_max_pt": 1.541,
+   "vertices_distintos_en_x": 12,
+   "n_vertices": 76,
+   "I_pA": 75
+  },
+  {
+   "altura_pt": 6.361,
+   "desplaz_y_pt": 50.821,
+   "dif_vertical_max_pt": 3.097,
+   "vertices_distintos_en_x": 12,
+   "n_vertices": 76,
+   "I_pA": 100
+  },
+  {
+   "altura_pt": 7.898,
+   "desplaz_y_pt": 50.821,
+   "dif_vertical_max_pt": 4.638,
+   "vertices_distintos_en_x": 12,
+   "n_vertices": 76,
+   "I_pA": 125
+  }
+ ],
+ "ajuste": {
+  "pt_por_pA": 0.06176,
+  "ordenada_pt": 0.1801,
+  "residuos_pt": [
+   0.0021,
+   -0.0058,
+   0.0053,
+   -0.0016
+  ]
+ },
+ "full": {
+  "altura_pt": 3.269,
+  "I_si_a_escala_pA": 50.02,
+  "error_pA_por_0_002pt": 0.032
+ },
+ "barrido_pt": {
+  "full_traza": [
+   471.665,
+   544.471
+  ],
+  "patchy_trazas": [
+   471.656,
+   544.465
+  ],
+  "full_V_escalon": [
+   486.1318,
+   529.254
+  ],
+  "patchy_I_escalon": [
+   486.1309,
+   529.2531
+  ]
+ }
+}

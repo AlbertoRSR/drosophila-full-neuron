@@ -1,0 +1,140 @@
+{
+ "calibracion": {
+  "pA_por_pt": 0.6091249776931771,
+  "s_por_pt": 0.048274205975641915,
+  "t_on_pt": 304.2330017089844,
+  "dur_olor_s": 1.9824761450170818
+ },
+ "-60": {
+  "pico_pA": -31.31,
+  "pico_t_s": 0.029,
+  "pico_sem": 6.18,
+  "reposo": {
+   "media": -0.05,
+   "sem_media": 0.38,
+   "min": -0.56,
+   "max": 0.42
+  },
+  "v0p2_0p5": {
+   "media": -2.27,
+   "sem_media": 1.57,
+   "min": -3.46,
+   "max": -1.56
+  },
+  "v0p5_1": {
+   "media": -1.49,
+   "sem_media": 1.41,
+   "min": -1.97,
+   "max": -1.03
+  },
+  "v1_2": {
+   "media": -0.81,
+   "sem_media": 1.32,
+   "min": -1.81,
+   "max": -0.17
+  },
+  "v0p5_2": {
+   "media": -1.04,
+   "sem_media": 1.35,
+   "min": -1.97,
+   "max": -0.17
+  },
+  "v1p5_2": {
+   "media": -0.58,
+   "sem_media": 1.34,
+   "min": -1.81,
+   "max": -0.17
+  },
+  "tras_olor_0_0p3": {
+   "media": -3.68,
+   "sem_media": 1.31,
+   "min": -7.01,
+   "max": 1.03
+  },
+  "tras_olor_0p5_1p5": {
+   "media": -0.56,
+   "sem_media": 0.69,
+   "min": -1.27,
+   "max": 0.09
+  },
+  "pendiente_0p5_2_pA_s": 0.88
+ },
+ "-40": {
+  "pico_pA": -40.11,
+  "pico_t_s": 0.024,
+  "pico_sem": 32.88,
+  "reposo": {
+   "media": 0.08,
+   "sem_media": 0.98,
+   "min": -1.24,
+   "max": 1.01
+  },
+  "v0p2_0p5": {
+   "media": 3.22,
+   "sem_media": 2.83,
+   "min": 2.1,
+   "max": 3.94
+  },
+  "v0p5_1": {
+   "media": 3.0,
+   "sem_media": 2.48,
+   "min": 1.77,
+   "max": 4.01
+  },
+  "v1_2": {
+   "media": 2.9,
+   "sem_media": 2.17,
+   "min": 1.24,
+   "max": 3.94
+  },
+  "v0p5_2": {
+   "media": 2.93,
+   "sem_media": 2.27,
+   "min": 1.24,
+   "max": 4.01
+  },
+  "v1p5_2": {
+   "media": 2.93,
+   "sem_media": 2.12,
+   "min": 1.24,
+   "max": 3.85
+  },
+  "tras_olor_0_0p3": {
+   "media": -1.54,
+   "sem_media": 2.07,
+   "min": -5.76,
+   "max": 4.83
+  },
+  "tras_olor_0p5_1p5": {
+   "media": 1.21,
+   "sem_media": 1.27,
+   "min": -0.79,
+   "max": 2.46
+  },
+  "pendiente_0p5_2_pA_s": -0.06
+ },
+ "inserto_calibracion": {
+  "pA_por_pt": 0.6091249776931771,
+  "s_por_pt": 0.004466282754625686,
+  "t_on_pt": 403.8030090332031,
+  "dur_olor_s": 0.3595312638429823
+ },
+ "inserto_-60": {
+  "pico_pA": -31.13,
+  "pico_t_s": 0.0261,
+  "pico_sem": 6.18,
+  "t_cruce_cero_s": null,
+  "final_inserto": {
+   "media": -1.77
+  }
+ },
+ "inserto_-40": {
+  "pico_pA": -40.17,
+  "pico_t_s": 0.0216,
+  "pico_sem": 24.5,
+  "t_cruce_cero_s": 0.068,
+  "final_inserto": {
+   "media": 3.0
+  }
+ }
+}

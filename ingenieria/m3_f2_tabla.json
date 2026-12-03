@@ -1,0 +1,164 @@
+{
+ "filas": [
+  {
+   "opcion": "TEH1 (finalista; = (iii) en estacionario)",
+   "E_fuga": -65.36,
+   "R_65_MOhm": 196,
+   "hs_zona_65": 0.712,
+   "robustez_pct": "-10.8 / 9",
+   "hs_zona_45": 0.231,
+   "I_b_45_pA": 101.2,
+   "R_45_eq_MOhm": 186,
+   "estable_45": true,
+   "pliegue_eq_desde_65": "no",
+   "escalon_s_congelada_desde_65": "+55.5 pA (-49.8 mV)"
+  },
+  {
+   "opcion": "(i) Wang −44,5",
+   "E_fuga": -65.52,
+   "R_65_MOhm": 205,
+   "hs_zona_65": 0.96,
+   "robustez_pct": "-1.5 / 1",
+   "hs_zona_45": 0.618,
+   "I_b_45_pA": 42.4,
+   "R_45_eq_MOhm": -78,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-49.3 mV, +52.2 pA",
+   "escalon_s_congelada_desde_65": "+45.6 pA (-51.8 mV)"
+  },
+  {
+   "opcion": "(ii) V½ −49,5",
+   "E_fuga": -65.5,
+   "R_65_MOhm": 203,
+   "hs_zona_65": 0.927,
+   "robustez_pct": "-2.7 / 2",
+   "hs_zona_45": 0.541,
+   "I_b_45_pA": 70.8,
+   "R_45_eq_MOhm": 433,
+   "estable_45": true,
+   "pliegue_eq_desde_65": "no",
+   "escalon_s_congelada_desde_65": "+46.8 pA (-51.6 mV)"
+  },
+  {
+   "opcion": "(ii) V½ −39,5",
+   "E_fuga": -65.53,
+   "R_65_MOhm": 205,
+   "hs_zona_65": 0.975,
+   "robustez_pct": "-0.9 / 0.7",
+   "hs_zona_45": 0.747,
+   "I_b_45_pA": 34.8,
+   "R_45_eq_MOhm": -30,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-51.1 mV, +47.5 pA",
+   "escalon_s_congelada_desde_65": "+45.2 pA (-52 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.05 nS/pF (zona y cuerpo)",
+   "E_fuga": -65.44,
+   "R_65_MOhm": 203,
+   "hs_zona_65": 0.96,
+   "robustez_pct": "-1.5 / 1",
+   "hs_zona_45": 0.623,
+   "I_b_45_pA": 44.8,
+   "R_45_eq_MOhm": -111,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-49.1 mV, +53.2 pA",
+   "escalon_s_congelada_desde_65": "+46.4 pA (-51.8 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.1 nS/pF (zona y cuerpo)",
+   "E_fuga": -65.37,
+   "R_65_MOhm": 202,
+   "hs_zona_65": 0.96,
+   "robustez_pct": "-1.5 / 1",
+   "hs_zona_45": 0.627,
+   "I_b_45_pA": 47,
+   "R_45_eq_MOhm": -141,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-48.9 mV, +54.3 pA",
+   "escalon_s_congelada_desde_65": "+47.1 pA (-51.7 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.2 nS/pF (zona y cuerpo)",
+   "E_fuga": -65.22,
+   "R_65_MOhm": 199,
+   "hs_zona_65": 0.96,
+   "robustez_pct": "-1.5 / 1.1",
+   "hs_zona_45": 0.633,
+   "I_b_45_pA": 51,
+   "R_45_eq_MOhm": -199,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-48.6 mV, +56.5 pA",
+   "escalon_s_congelada_desde_65": "+48.7 pA (-51.5 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.4 nS/pF (zona y cuerpo)",
+   "E_fuga": -64.93,
+   "R_65_MOhm": 194,
+   "hs_zona_65": 0.959,
+   "robustez_pct": "-1.5 / 1.1",
+   "hs_zona_45": 0.641,
+   "I_b_45_pA": 58.4,
+   "R_45_eq_MOhm": -360,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-47.8 mV, +61.2 pA",
+   "escalon_s_congelada_desde_65": "+51.9 pA (-51.2 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.6 nS/pF (zona y cuerpo)",
+   "E_fuga": -64.63,
+   "R_65_MOhm": 190,
+   "hs_zona_65": 0.959,
+   "robustez_pct": "-1.5 / 1.1",
+   "hs_zona_45": 0.646,
+   "I_b_45_pA": 65.4,
+   "R_45_eq_MOhm": -1032,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-46.8 mV, +66.4 pA",
+   "escalon_s_congelada_desde_65": "+55.2 pA (-50.9 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 0.8 nS/pF (zona y cuerpo)",
+   "E_fuga": -64.33,
+   "R_65_MOhm": 185,
+   "hs_zona_65": 0.958,
+   "robustez_pct": "-1.5 / 1.1",
+   "hs_zona_45": 0.651,
+   "I_b_45_pA": 72.2,
+   "R_45_eq_MOhm": -699,
+   "estable_45": false,
+   "pliegue_eq_desde_65": "-45.7 mV, +72.3 pA",
+   "escalon_s_congelada_desde_65": "+58.7 pA (-50.6 mV)"
+  },
+  {
+   "opcion": "(iv) Wang + KCNQ 1.2 nS/pF (zona y cuerpo)",
+   "E_fuga": -63.73,
+   "R_65_MOhm": 177,
+   "hs_zona_65": 0.957,
+   "robustez_pct": "-1.5 / 1.1",
+   "hs_zona_45": 0.657,
+   "I_b_45_pA": 85.4,
+   "R_45_eq_MOhm": 688,
+   "estable_45": true,
+   "pliegue_eq_desde_65": "-43.2 mV, +87.4 pA",
+   "escalon_s_congelada_desde_65": "+66 pA (-50 mV)"
+  }
+ ],
+ "iii": [
+  {
+   "tau_s1_ms": 161.45,
+   "s_tras_200ms": 0.414,
+   "s_tras_1s": 0.145
+  },
+  {
+   "tau_s1_ms": 484,
+   "s_tras_200ms": 0.716,
+   "s_tras_1s": 0.246
+  },
+  {
+   "tau_s1_ms": "sin s1 (todo s2)",
+   "s_tras_200ms": 0.946,
+   "s_tras_1s": 0.756
+  }
+ ]
+}

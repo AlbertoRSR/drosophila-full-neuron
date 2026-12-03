@@ -1,0 +1,287 @@
+{
+ "figura": "Seki et al. 2010, Fig. 2D1 (NP2426_class1, neurona #1), PDF vectorial pág. 5",
+ "clase": "🟡 leído de figura",
+ "voltajes": "SIN corregir (como en la figura)",
+ "t0": "t = 0 en el inicio de la barra «3s» (= inicio del trazo)",
+ "calibracion": {
+  "pt_por_s": 19.50433349609375,
+  "ms_por_pt": 51.2706573746945,
+  "barra_3s_pt": 58.51300048828125,
+  "grosor_linea_pt": 0.42100000381469727,
+  "nota_pluma": "trazo = polilínea de grosor 0,421 pt con extremos rectos: los vértices son la señal; la pluma no filtra nada"
+ },
+ "+70pA": {
+  "n_vertices": 5152,
+  "n_columnas": 1044,
+  "columna_ms": {
+   "mediana": 2.871156812982889,
+   "min": 0.05127065737475789,
+   "max": 8.869823725822235
+  },
+  "espesor_columna_mediano_mV": 1.0650846166107524,
+  "mV_por_pt": 2.5478677702658157,
+  "residuo_marcas_pt_max": 0.025079345703147737,
+  "cuantizacion_y_mV": 0.15032419844560432,
+  "t_inicio_s": -6.884487683716006e-08,
+  "t_fin_s": 3.0115870746873035,
+  "V_min_mV": -39.12073369385644,
+  "nota_min": "el trazo se corta en −40 mV (borde del eje): no hay línea base antes del escalón",
+  "disparos_s": [
+   0.017,
+   0.038,
+   0.055,
+   0.075,
+   0.098,
+   0.122,
+   0.145,
+   0.171,
+   0.197,
+   0.223,
+   0.235,
+   0.252,
+   0.284,
+   0.313,
+   0.344,
+   0.357,
+   0.379,
+   0.411,
+   0.446,
+   0.478,
+   0.513,
+   0.547,
+   0.564,
+   0.582,
+   0.62,
+   0.63,
+   0.657,
+   0.686,
+   0.698,
+   0.721,
+   0.756,
+   0.788,
+   0.822,
+   0.86,
+   0.895,
+   0.935,
+   0.97,
+   1.005,
+   1.042,
+   1.083,
+   1.12,
+   1.133,
+   1.155,
+   1.196,
+   1.234,
+   1.274,
+   1.288,
+   1.312,
+   1.352,
+   1.39,
+   1.403,
+   1.425,
+   1.449,
+   1.465,
+   1.506,
+   1.544,
+   1.587,
+   1.627,
+   1.668,
+   1.706,
+   1.746,
+   1.784,
+   1.827,
+   1.868,
+   1.911,
+   1.952,
+   1.986,
+   1.999,
+   2.033,
+   2.07,
+   2.117,
+   2.16,
+   2.204,
+   2.241,
+   2.252,
+   2.285,
+   2.331,
+   2.375,
+   2.415,
+   2.456,
+   2.499,
+   2.537,
+   2.586,
+   2.624,
+   2.667,
+   2.71,
+   2.757,
+   2.806,
+   2.849,
+   2.899,
+   2.939,
+   2.983
+  ],
+  "n_disparos": 92,
+  "meseta": "sin tramo sin disparos",
+  "segunda_mitad": "sin tramo sin disparos"
+ },
+ "+50pA": {
+  "n_vertices": 6880,
+  "n_columnas": 1043,
+  "columna_ms": {
+   "mediana": 2.871156812983444,
+   "min": 0.2050826294983099,
+   "max": 8.767282411073108
+  },
+  "espesor_columna_mediano_mV": 0.4688608004379162,
+  "mV_por_pt": 2.5478657891790477,
+  "residuo_marcas_pt_max": 0.024926757812522737,
+  "cuantizacion_y_mV": 0.15796767892913108,
+  "t_inicio_s": -6.884487683716006e-08,
+  "t_fin_s": 3.0173806589706436,
+  "V_min_mV": -39.43173759968171,
+  "nota_min": "el trazo se corta en −40 mV (borde del eje): no hay línea base antes del escalón",
+  "disparos_s": [
+   0.029,
+   0.058,
+   0.075,
+   0.093,
+   0.127,
+   0.148,
+   0.174,
+   0.232,
+   0.295,
+   0.316,
+   1.199
+  ],
+  "n_disparos": 11,
+  "meseta": {
+   "ventana_s": [
+    0.616,
+    2.9
+   ],
+   "n_ms": 1984,
+   "media_mV": -16.880833616984816,
+   "sd_mV": 1.6122835304004453,
+   "sd_columnas_mV": 1.6237215014644308,
+   "media_borde_inf_mV": -17.143156872464946,
+   "media_borde_sup_mV": -16.612729089808994,
+   "espesor_columna_medio_mV": 0.5304277826559493,
+   "sd_sin_tendencia_mV": 1.396163954218211,
+   "pendiente_mV_por_s": -1.2091196022308914,
+   "acf_19_38_57_95ms": "tramo con huecos: ver acf del tramo continuo",
+   "con_pluma_3C": null
+  },
+  "segunda_mitad": {
+   "ventana_s": [
+    1.5,
+    2.9
+   ],
+   "n_ms": 1400,
+   "media_mV": -17.435187371470228,
+   "sd_mV": 1.0992100032967913,
+   "sd_columnas_mV": 1.1029729142555775,
+   "media_borde_inf_mV": -17.691892723224576,
+   "media_borde_sup_mV": -17.180019571902772,
+   "espesor_columna_medio_mV": 0.5118731513218016,
+   "sd_sin_tendencia_mV": 1.0642388544385502,
+   "pendiente_mV_por_s": -0.6805984640736832,
+   "acf_19_38_57_95ms": [
+    0.5751120033206362,
+    0.11952837187450041,
+    -0.20252593449901451,
+    -0.3904048018238266
+   ],
+   "con_pluma_3C": {
+    "sd_mV": 0.8410320023056467,
+    "acf_19_38_57_95ms": [
+     0.762267077644809,
+     0.30034964892709987,
+     -0.1832592847402307,
+     -0.5676764363414322
+    ]
+   }
+  }
+ },
+ "+30pA": {
+  "n_vertices": 7430,
+  "n_columnas": 1043,
+  "columna_ms": {
+   "mediana": 2.8711568129835205,
+   "min": 0.5639772311221425,
+   "max": 5.8448549407146695
+  },
+  "espesor_columna_mediano_mV": 0.46117629497868506,
+  "mV_por_pt": 2.5475092437393085,
+  "residuo_marcas_pt_max": 0.024365234375068212,
+  "cuantizacion_y_mV": 0.15794557311186724,
+  "t_inicio_s": -6.884487683716006e-08,
+  "t_fin_s": 3.0173806589706436,
+  "V_min_mV": -39.8145032636854,
+  "nota_min": "el trazo se corta en −40 mV (borde del eje): no hay línea base antes del escalón",
+  "disparos_s": [
+   0.064,
+   0.154
+  ],
+  "n_disparos": 2,
+  "meseta": {
+   "ventana_s": [
+    0.454,
+    2.9
+   ],
+   "n_ms": 2447,
+   "media_mV": -26.179998901781367,
+   "sd_mV": 0.8988738312142789,
+   "sd_columnas_mV": 0.9024984045482136,
+   "media_borde_inf_mV": -26.413696704293574,
+   "media_borde_sup_mV": -25.9458929563205,
+   "espesor_columna_medio_mV": 0.467803747973075,
+   "sd_sin_tendencia_mV": 0.7147555742213249,
+   "pendiente_mV_por_s": -0.7716262919444136,
+   "acf_19_38_57_95ms": [
+    0.7318894108019104,
+    0.45865056189516035,
+    0.3844788124414474,
+    0.27373771639185607
+   ],
+   "con_pluma_3C": {
+    "sd_mV": 0.7839686049022965,
+    "acf_19_38_57_95ms": [
+     0.9118354199912438,
+     0.740576014733095,
+     0.5636659648843337,
+     0.3692860256271208
+    ]
+   }
+  },
+  "segunda_mitad": {
+   "ventana_s": [
+    1.5,
+    2.9
+   ],
+   "n_ms": 1400,
+   "media_mV": -26.641717762766284,
+   "sd_mV": 0.6083424081814442,
+   "sd_columnas_mV": 0.6121565671052054,
+   "media_borde_inf_mV": -26.868237282253574,
+   "media_borde_sup_mV": -26.4168660433294,
+   "espesor_columna_medio_mV": 0.4513712389241738,
+   "sd_sin_tendencia_mV": 0.5998412964166109,
+   "pendiente_mV_por_s": -0.25076507355550753,
+   "acf_19_38_57_95ms": [
+    0.5108625355909054,
+    0.01611139243538979,
+    -0.08665495625474,
+    -0.14325491669586515
+   ],
+   "con_pluma_3C": {
+    "sd_mV": 0.44802846632215815,
+    "acf_19_38_57_95ms": [
+     0.7639340044840578,
+     0.35585823860559135,
+     0.011143493962847103,
+     -0.08241068286399454
+    ]
+   }
+  }
+ }
+}

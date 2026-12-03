@@ -1,0 +1,217 @@
+{
+ "fuente": "Barth-Maron 2023 mmc1 pág. 7, Fig. S6E; render a escala nativa del JPEG",
+ "eje": {
+  "y_0": 665.1336828309305,
+  "y_50": 592.9267935578331,
+  "hz_por_px": 0.6924547020837915,
+  "techo_hz": 99.8
+ },
+ "tiempo": {
+  "barra_x0": 981.5,
+  "barra_x1": 1042.5,
+  "s_por_px": 0.03278688524590164
+ },
+ "gris_mediano_zona_densa_LN_azar": 203.0,
+ "columnas": [
+  {
+   "x": 983,
+   "t_barra_s": 0.049,
+   "gris_min_205": 1.5,
+   "gris_max_205": 7.0,
+   "gris_min_225": 1.5,
+   "gris_max_225": 9.1,
+   "negro_min": 0.1,
+   "negro_max": 0.1
+  },
+  {
+   "x": 984,
+   "t_barra_s": 0.082,
+   "gris_min_205": 1.5,
+   "gris_max_205": 38.9,
+   "gris_min_225": 1.5,
+   "gris_max_225": 57.6,
+   "negro_min": 0.1,
+   "negro_max": 7.0
+  },
+  {
+   "x": 985,
+   "t_barra_s": 0.115,
+   "gris_min_205": 1.5,
+   "gris_max_205": 96.3,
+   "gris_min_225": 1.5,
+   "gris_max_225": 99.1,
+   "negro_min": 5.6,
+   "negro_max": 52.7
+  },
+  {
+   "x": 986,
+   "t_barra_s": 0.148,
+   "gris_min_205": 11.9,
+   "gris_max_205": 99.1,
+   "gris_min_225": 10.5,
+   "gris_max_225": 99.1,
+   "negro_min": 45.8,
+   "negro_max": 81.1
+  },
+  {
+   "x": 987,
+   "t_barra_s": 0.18,
+   "gris_min_205": 45.8,
+   "gris_max_205": 92.9,
+   "gris_min_225": 25.0,
+   "gris_max_225": 97.7,
+   "negro_min": 62.4,
+   "negro_max": 83.2
+  },
+  {
+   "x": 988,
+   "t_barra_s": 0.213,
+   "gris_min_205": 40.3,
+   "gris_max_205": 99.1,
+   "gris_min_225": 23.6,
+   "gris_max_225": 99.1,
+   "negro_min": 53.4,
+   "negro_max": 77.0
+  },
+  {
+   "x": 989,
+   "t_barra_s": 0.246,
+   "gris_min_205": 24.3,
+   "gris_max_205": 83.2,
+   "gris_min_225": 14.6,
+   "gris_max_225": 86.0,
+   "negro_min": 39.6,
+   "negro_max": 56.9
+  },
+  {
+   "x": 990,
+   "t_barra_s": 0.279,
+   "gris_min_205": 9.8,
+   "gris_max_205": 59.0,
+   "gris_min_225": 7.7,
+   "gris_max_225": 61.0,
+   "negro_min": 25.0,
+   "negro_max": 43.0
+  },
+  {
+   "x": 991,
+   "t_barra_s": 0.311,
+   "gris_min_205": 7.7,
+   "gris_max_205": 45.8,
+   "gris_min_225": 4.9,
+   "gris_max_225": 46.5,
+   "negro_min": 18.1,
+   "negro_max": 27.1
+  },
+  {
+   "x": 992,
+   "t_barra_s": 0.344,
+   "gris_min_205": 2.9,
+   "gris_max_205": 36.1,
+   "gris_min_225": 2.9,
+   "gris_max_225": 40.3,
+   "negro_min": 14.6,
+   "negro_max": 19.5
+  },
+  {
+   "x": 993,
+   "t_barra_s": 0.377,
+   "gris_min_205": 2.9,
+   "gris_max_205": 33.3,
+   "gris_min_225": 2.2,
+   "gris_max_225": 34.0,
+   "negro_min": 11.2,
+   "negro_max": 13.2
+  },
+  {
+   "x": 994,
+   "t_barra_s": 0.41,
+   "gris_min_205": 2.2,
+   "gris_max_205": 31.3,
+   "gris_min_225": 1.5,
+   "gris_max_225": 31.3,
+   "negro_min": 9.8,
+   "negro_max": 11.2
+  },
+  {
+   "x": 995,
+   "t_barra_s": 0.443,
+   "gris_min_205": 6.3,
+   "gris_max_205": 22.9,
+   "gris_min_225": 1.5,
+   "gris_max_225": 25.0,
+   "negro_min": 7.7,
+   "negro_max": 9.8
+  },
+  {
+   "x": 996,
+   "t_barra_s": 0.475,
+   "gris_min_205": 1.5,
+   "gris_max_205": 19.5,
+   "gris_min_225": 1.5,
+   "gris_max_225": 20.2,
+   "negro_min": 6.3,
+   "negro_max": 7.7
+  },
+  {
+   "x": 997,
+   "t_barra_s": 0.508,
+   "gris_min_205": 1.5,
+   "gris_max_205": 7.7,
+   "gris_min_225": 1.5,
+   "gris_max_225": 16.0,
+   "negro_min": 5.6,
+   "negro_max": 6.3
+  },
+  {
+   "x": 998,
+   "t_barra_s": 0.541,
+   "gris_min_205": 4.9,
+   "gris_max_205": 13.9,
+   "gris_min_225": 1.5,
+   "gris_max_225": 16.0,
+   "negro_min": 5.6,
+   "negro_max": 5.6
+  },
+  {
+   "x": 999,
+   "t_barra_s": 0.574,
+   "gris_min_205": 4.2,
+   "gris_max_205": 5.6,
+   "gris_min_225": 1.5,
+   "gris_max_225": 16.0,
+   "negro_min": 4.9,
+   "negro_max": 5.6
+  },
+  {
+   "x": 1000,
+   "t_barra_s": 0.607,
+   "gris_min_205": 2.9,
+   "gris_max_205": 16.0,
+   "gris_min_225": 2.2,
+   "gris_max_225": 16.7,
+   "negro_min": 4.2,
+   "negro_max": 4.9
+  },
+  {
+   "x": 1001,
+   "t_barra_s": 0.639,
+   "gris_min_205": 2.2,
+   "gris_max_205": 13.9,
+   "gris_min_225": 2.2,
+   "gris_max_225": 14.6,
+   "negro_min": 2.9,
+   "negro_max": 4.2
+  },
+  {
+   "x": 1002,
+   "t_barra_s": 0.672,
+   "gris_min_205": 1.5,
+   "gris_max_205": 4.2,
+   "gris_min_225": 1.5,
+   "gris_max_225": 7.7,
+   "negro_min": 2.9,
+   "negro_max": 2.9
+  }
+ ]
+}

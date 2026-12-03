@@ -1,0 +1,5 @@
+# Bases de la etapa 0 rehecha (matemático, banco/registros/fase3/etapa0_bases_v2.txt; error del estacionario §14.18). Nombres del BANCO (no los del matemático):
+#   B2 del banco = B1 del matemático (sin cambios; sus corridas valen) · B3 del banco = B2 del matemático (Ping 5 τ 1,5 s con g_Kdr 0,1). La B1 del banco (g_Kdr 30) queda obsoleta.
+#   8.ª columna: malla base rehecha con full2 864035c0 para la población de Seki (solo B3).
+B2 Ping 3.5 0 3580 TEH1 256 0.1
+B3 Ping 5 0 1500 TEH1 181.019 0.1 B3_base

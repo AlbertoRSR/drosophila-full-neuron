@@ -1,0 +1,68 @@
+{
+ "T": {
+  "Rm_kOhmcm2": [
+   0.576,
+   50.0
+  ],
+  "medidas": {
+   "R": 107.748,
+   "tau_lenta": 16.102,
+   "tau_rapida": 0.798,
+   "frac_rapida": 0.788,
+   "dAIC": 12239.1,
+   "tau_1exp": 8.682,
+   "tau0_modelo": 41.418,
+   "misma_senal": true
+  },
+  "z": {
+   "R": 3.24,
+   "tau_lenta": -2.77,
+   "frac_rapida": 2.33,
+   "tau_rapida_log": -3.31
+  },
+  "transferencia_MOhm": {
+   "R_soma": 107.7,
+   "soma_a_lejos": 20.0,
+   "ramas_a_lejos": 27.6,
+   "ramas_a_soma": 22.8
+  },
+  "subida3C_K05": [
+   0.894,
+   0.942,
+   0.985
+  ]
+ },
+ "S": {
+  "Rm_kOhmcm2": [
+   1.0,
+   49.927
+  ],
+  "medidas": {
+   "R": 79.467,
+   "tau_lenta": 21.907,
+   "tau_rapida": 0.622,
+   "frac_rapida": 0.785,
+   "dAIC": 9399.5,
+   "tau_1exp": 16.034,
+   "tau0_modelo": 43.423,
+   "misma_senal": true
+  },
+  "z": {
+   "R": 0.99,
+   "tau_lenta": -2.29,
+   "frac_rapida": 2.25,
+   "tau_rapida_log": -3.99
+  },
+  "transferencia_MOhm": {
+   "R_soma": 79.5,
+   "soma_a_lejos": 37.0,
+   "ramas_a_lejos": 64.9,
+   "ramas_a_soma": 27.9
+  },
+  "subida3C_K05": [
+   0.854,
+   0.908,
+   0.966
+  ]
+ }
+}

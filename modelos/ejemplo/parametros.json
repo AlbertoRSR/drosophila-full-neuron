@@ -1,0 +1,10 @@
+{
+ "_que": "Números del EJEMPLO del contrato (juguete; no es la Full y no compite). Formato que pide el contrato (modelos/CONTRATO.md): valores, origen (de dónde sale cada número, con su marca 🟢 medido · 🟡 leído de figura · ⚪ supuesto o calibrado), uso (cómo se usa y si es en las mismas condiciones en que se midió) y numeros_libres.",
+ "valores": { "C_pF": 50, "gL_nS": 2, "EL_mV": -60, "Vumbral_mV": -45, "Vreinicio_mV": -60, "tref_ms": 2, "dtSub_ms": 0.025 },
+ "origen": {
+  "C_pF": "⚪ juguete", "gL_nS": "⚪ juguete", "EL_mV": "⚪ juguete", "Vumbral_mV": "⚪ juguete", "Vreinicio_mV": "⚪ juguete", "tref_ms": "⚪ juguete",
+  "dtSub_ms": "numérico (no es de la célula): subpaso de integración"
+ },
+ "uso": { "*": "⚪ solo para probar el banco y como plantilla" },
+ "numeros_libres": { "n": 0, "cuales": [], "nota": "juguete: ningún número se ha ajustado a datos" }
+}

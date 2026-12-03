@@ -1,0 +1,85 @@
+{
+ "calibracion": {
+  "180": {
+   "suelo": 0.063,
+   "s_rel_fin": 0.481,
+   "necesario_pA": 79.8,
+   "k": 1.46
+  },
+  "200": {
+   "suelo": 0.063,
+   "s_rel_fin": 0.451,
+   "necesario_pA": 82.3,
+   "k": 1.416
+  },
+  "230": {
+   "suelo": 0.063,
+   "s_rel_fin": 0.413,
+   "necesario_pA": 85.8,
+   "k": 1.358
+  }
+ },
+ "prediccion": [
+  {
+   "manera": "b",
+   "escalon_pA": 100,
+   "necesario_s_entera_pA": 30.9,
+   "cociente_escalon_necesario": 3.24,
+   "k_min": {
+    "f_fin": 0.673,
+    "t_fin_ms": 111
+   },
+   "k_max": {
+    "f_fin": 0.673,
+    "t_fin_ms": 111
+   }
+  },
+  {
+   "manera": "b",
+   "escalon_pA": 125,
+   "necesario_s_entera_pA": 30.9,
+   "cociente_escalon_necesario": 4.05,
+   "k_min": {
+    "f_fin": 0.656,
+    "t_fin_ms": 119
+   },
+   "k_max": {
+    "f_fin": 0.656,
+    "t_fin_ms": 119
+   }
+  },
+  {
+   "manera": "a",
+   "escalon_pA": 100,
+   "necesario_s_entera_pA": 55.8,
+   "cociente_escalon_necesario": 1.79,
+   "k_min": {
+    "f_fin": 0.984,
+    "t_fin_ms": 4
+   },
+   "k_max": {
+    "f_fin": 0.984,
+    "t_fin_ms": 4
+   }
+  },
+  {
+   "manera": "a",
+   "escalon_pA": 125,
+   "necesario_s_entera_pA": 55.8,
+   "cociente_escalon_necesario": 2.24,
+   "k_min": {
+    "f_fin": 0.759,
+    "t_fin_ms": 74
+   },
+   "k_max": {
+    "f_fin": 0.783,
+    "t_fin_ms": 65
+   }
+  }
+ ],
+ "k": [
+  1.358,
+  1.46
+ ],
+ "suelo45": 0.19879698471156415
+}

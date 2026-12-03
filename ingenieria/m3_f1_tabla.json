@@ -1,0 +1,1366 @@
+{
+ "desde": "20261128-2000",
+ "red": {
+  "f1s_margen": {
+   "archivos": [
+    "integrar_f1s_margen_o1000_s1_elegir_20261128-200443-e58555.json",
+    "integrar_f1s_margen_o1000_s2_elegir_20261128-200443-998dd5.json",
+    "integrar_f1s_margen_o1000_s3_elegir_20261128-200443-d01255.json"
+   ],
+   "A": {
+    "semillas": 3,
+    "exceso_A": 7.5786,
+    "A1": {
+     "idx": 7178,
+     "tipo": "proporcion",
+     "k": 3,
+     "n": 3,
+     "p0": 0.95,
+     "p": 1,
+     "wilson95": [
+      0.4385,
+      1
+     ],
+     "z_crudo": 0.3974,
+     "z": 0,
+     "estado": "CUMPLE",
+     "exceso": 0,
+     "peor_celula": 7178
+    },
+    "A2r": {
+     "idx": 115447,
+     "tipo": "proporcion",
+     "k": 0,
+     "n": 3,
+     "p0": 0.9,
+     "p": 0,
+     "wilson95": [
+      0,
+      0.5615
+     ],
+     "z_crudo": -5.1962,
+     "z": -5.1962,
+     "estado": "FALLA",
+     "exceso": 3.1962,
+     "umbral_Hz": 20,
+     "peor_celula": 115447
+    },
+    "A2m": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 54.8253,
+     "real": 83.5,
+     "sigma_dato": 9,
+     "sigma_modelo": 8.1701,
+     "z": -2.359,
+     "estado": "SIN DECIDIR",
+     "exceso": 0.359,
+     "nota": "valor = pico de la curva de la media (células × semillas); σ_modelo = max(DE del pico por semilla/√n, Poisson)"
+    },
+    "A2g": {
+     "tipo": "banda",
+     "valor": 0.0619,
+     "banda": [
+      0.4,
+      1
+     ],
+     "sigma": 0.0561,
+     "z": -6.0234,
+     "estado": "FALLA",
+     "exceso": 4.0234,
+     "pico_115447": 4.44,
+     "pico_otras3": 71.81,
+     "sensibilidad_informa": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 0.0619,
+      "sigma": 0.0561,
+      "z": -4.2419,
+      "estado": "FALLA",
+      "exceso": 2.2419
+     }
+    },
+    "informa": {
+     "A2r_umbral": {
+      "umbral_Hz": 40,
+      "idx": 115447,
+      "tipo": "proporcion",
+      "k": 0,
+      "n": 3,
+      "p0": 0.9,
+      "p": 0,
+      "wilson95": [
+       0,
+       0.5615
+      ],
+      "z_crudo": -5.1962,
+      "z": -5.1962,
+      "estado": "FALLA",
+      "exceso": 3.1962,
+      "peor_celula": 115447
+     },
+     "A2g_sensibilidad": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 0.0619,
+      "sigma": 0.0561,
+      "z": -4.2419,
+      "estado": "FALLA",
+      "exceso": 2.2419
+     }
+    },
+    "tolerancias_sha256": "109516498e2c3836d3551cce11973e05449c481dfd9f67105c4c4ca9347c9e29",
+    "porCelula": [
+     {
+      "idx": 7178,
+      "k": 172,
+      "es7178": true,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 3,
+      "responden_umbral_informativo": 1,
+      "A1": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.9,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.5774,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 55.3,
+      "pico_cuando_responde": {
+       "min": 37,
+       "mediana": 38,
+       "max": 93
+      }
+     },
+     {
+      "idx": 58146,
+      "k": 1474,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 3,
+      "responden_umbral_informativo": 3,
+      "A1": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.9,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.5774,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 78.9,
+      "pico_cuando_responde": {
+       "min": 49,
+       "mediana": 87,
+       "max": 101
+      }
+     },
+     {
+      "idx": 110077,
+      "k": 2734,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 3,
+      "responden_umbral_informativo": 3,
+      "A1": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.9,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.5774,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 81.9,
+      "pico_cuando_responde": {
+       "min": 72,
+       "mediana": 78,
+       "max": 95
+      }
+     },
+     {
+      "idx": 115447,
+      "k": 2849,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 4.4,
+      "pico_cuando_responde": null
+     }
+    ],
+    "lista_semillas": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "por_celula": [
+    {
+     "semilla": 1,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 37.27
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 101.15
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 95.28
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      }
+     ]
+    },
+    {
+     "semilla": 2,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 37.78
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 49.07
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 72.2
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      }
+     ]
+    },
+    {
+     "semilla": 3,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 93.13
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 86.9
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 78.16
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      }
+     ]
+    }
+   ]
+  },
+  "f1s_libre": {
+   "archivos": [
+    "integrar_f1s_libre_o1000_s1_elegir_20261128-200444-1fe083.json",
+    "integrar_f1s_libre_o1000_s2_elegir_20261128-200444-532d14.json",
+    "integrar_f1s_libre_o1000_s3_elegir_20261128-200443-c31824.json"
+   ],
+   "A": {
+    "semillas": 3,
+    "exceso_A": 8.5108,
+    "A1": {
+     "idx": 7178,
+     "tipo": "proporcion",
+     "k": 3,
+     "n": 3,
+     "p0": 0.95,
+     "p": 1,
+     "wilson95": [
+      0.4385,
+      1
+     ],
+     "z_crudo": 0.3974,
+     "z": 0,
+     "estado": "CUMPLE",
+     "exceso": 0,
+     "peor_celula": 7178
+    },
+    "A2r": {
+     "idx": 7178,
+     "tipo": "proporcion",
+     "k": 0,
+     "n": 3,
+     "p0": 0.9,
+     "p": 0,
+     "wilson95": [
+      0,
+      0.5615
+     ],
+     "z_crudo": -5.1962,
+     "z": -5.1962,
+     "estado": "FALLA",
+     "exceso": 3.1962,
+     "umbral_Hz": 20,
+     "peor_celula": 7178
+    },
+    "A2m": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 13.3065,
+     "real": 83.5,
+     "sigma_dato": 9,
+     "sigma_modelo": 3.33,
+     "z": -7.3146,
+     "estado": "FALLA",
+     "exceso": 5.3146,
+     "nota": "valor = pico de la curva de la media (células × semillas); σ_modelo = max(DE del pico por semilla/√n, Poisson)"
+    },
+    "A2g": {
+     "tipo": "banda",
+     "valor": 1.0006,
+     "banda": [
+      0.4,
+      1
+     ],
+     "sigma": 0.5778,
+     "z": 0.0011,
+     "estado": "CUMPLE",
+     "exceso": 0,
+     "pico_115447": 13.33,
+     "pico_otras3": 13.32,
+     "sensibilidad_informa": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 1.0006,
+      "sigma": 0.5778,
+      "z": 0.0011,
+      "estado": "CUMPLE",
+      "exceso": 0
+     }
+    },
+    "informa": {
+     "A2r_umbral": {
+      "umbral_Hz": 40,
+      "idx": 7178,
+      "tipo": "proporcion",
+      "k": 0,
+      "n": 3,
+      "p0": 0.9,
+      "p": 0,
+      "wilson95": [
+       0,
+       0.5615
+      ],
+      "z_crudo": -5.1962,
+      "z": -5.1962,
+      "estado": "FALLA",
+      "exceso": 3.1962,
+      "peor_celula": 7178
+     },
+     "A2g_sensibilidad": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 1.0006,
+      "sigma": 0.5778,
+      "z": 0.0011,
+      "estado": "CUMPLE",
+      "exceso": 0
+     }
+    },
+    "tolerancias_sha256": "109516498e2c3836d3551cce11973e05449c481dfd9f67105c4c4ca9347c9e29",
+    "porCelula": [
+     {
+      "idx": 7178,
+      "k": 172,
+      "es7178": true,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 13.3,
+      "pico_cuando_responde": null
+     },
+     {
+      "idx": 58146,
+      "k": 1474,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 13.3,
+      "pico_cuando_responde": null
+     },
+     {
+      "idx": 110077,
+      "k": 2734,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 13.3,
+      "pico_cuando_responde": null
+     },
+     {
+      "idx": 115447,
+      "k": 2849,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 13.3,
+      "pico_cuando_responde": null
+     }
+    ],
+    "lista_semillas": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "por_celula": [
+    {
+     "semilla": 1,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      }
+     ]
+    },
+    {
+     "semilla": 2,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      }
+     ]
+    },
+    {
+     "semilla": 3,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 13.33
+      }
+     ]
+    }
+   ]
+  },
+  "v6t_R200_na60_k150": {
+   "archivos": [
+    "integrar_v6t_R200_na60_k150_o1000_s1_elegir_20261128-200443-70902e.json",
+    "integrar_v6t_R200_na60_k150_o1000_s2_elegir_20261128-200443-5e775e.json",
+    "integrar_v6t_R200_na60_k150_o1000_s3_elegir_20261128-200443-018168.json"
+   ],
+   "A": {
+    "semillas": 3,
+    "exceso_A": 11.7888,
+    "A1": {
+     "idx": 7178,
+     "tipo": "proporcion",
+     "k": 3,
+     "n": 3,
+     "p0": 0.95,
+     "p": 1,
+     "wilson95": [
+      0.4385,
+      1
+     ],
+     "z_crudo": 0.3974,
+     "z": 0,
+     "estado": "CUMPLE",
+     "exceso": 0,
+     "peor_celula": 7178
+    },
+    "A2r": {
+     "idx": 115447,
+     "tipo": "proporcion",
+     "k": 0,
+     "n": 3,
+     "p0": 0.9,
+     "p": 0,
+     "wilson95": [
+      0,
+      0.5615
+     ],
+     "z_crudo": -5.1962,
+     "z": -5.1962,
+     "estado": "FALLA",
+     "exceso": 3.1962,
+     "umbral_Hz": 20,
+     "peor_celula": 115447
+    },
+    "A2m": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 76.4456,
+     "real": 83.5,
+     "sigma_dato": 9,
+     "sigma_modelo": 40.6302,
+     "z": -0.1695,
+     "estado": "CUMPLE",
+     "exceso": 0,
+     "nota": "valor = pico de la curva de la media (células × semillas); σ_modelo = max(DE del pico por semilla/√n, Poisson)"
+    },
+    "A2g": {
+     "tipo": "banda",
+     "valor": 0,
+     "banda": [
+      0.4,
+      1
+     ],
+     "sigma": 0.0378,
+     "z": -10.5926,
+     "estado": "FALLA",
+     "exceso": 8.5926,
+     "pico_115447": 0,
+     "pico_otras3": 101.93,
+     "sensibilidad_informa": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 0,
+      "sigma": 0.0378,
+      "z": -7.9445,
+      "estado": "FALLA",
+      "exceso": 5.9445
+     }
+    },
+    "informa": {
+     "A2r_umbral": {
+      "umbral_Hz": 40,
+      "idx": 115447,
+      "tipo": "proporcion",
+      "k": 0,
+      "n": 3,
+      "p0": 0.9,
+      "p": 0,
+      "wilson95": [
+       0,
+       0.5615
+      ],
+      "z_crudo": -5.1962,
+      "z": -5.1962,
+      "estado": "FALLA",
+      "exceso": 3.1962,
+      "peor_celula": 115447
+     },
+     "A2g_sensibilidad": {
+      "banda": [
+       0.3,
+       1
+      ],
+      "tipo": "banda",
+      "valor": 0,
+      "sigma": 0.0378,
+      "z": -7.9445,
+      "estado": "FALLA",
+      "exceso": 5.9445
+     }
+    },
+    "tolerancias_sha256": "109516498e2c3836d3551cce11973e05449c481dfd9f67105c4c4ca9347c9e29",
+    "porCelula": [
+     {
+      "idx": 7178,
+      "k": 172,
+      "es7178": true,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 2,
+      "responden_umbral_informativo": 2,
+      "A1": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 7178,
+       "tipo": "proporcion",
+       "k": 2,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0.6667,
+       "wilson95": [
+        0.2077,
+        0.9385
+       ],
+       "z_crudo": -1.3472,
+       "z": -1.3472,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 87.7,
+      "pico_cuando_responde": {
+       "min": 98,
+       "mediana": 135,
+       "max": 172
+      }
+     },
+     {
+      "idx": 58146,
+      "k": 1474,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 2,
+      "responden_umbral_informativo": 2,
+      "A1": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 58146,
+       "tipo": "proporcion",
+       "k": 2,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0.6667,
+       "wilson95": [
+        0.2077,
+        0.9385
+       ],
+       "z_crudo": -1.3472,
+       "z": -1.3472,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 108.9,
+      "pico_cuando_responde": {
+       "min": 134,
+       "mediana": 164,
+       "max": 193
+      }
+     },
+     {
+      "idx": 110077,
+      "k": 2734,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 2,
+      "responden_umbral_informativo": 2,
+      "A1": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 110077,
+       "tipo": "proporcion",
+       "k": 2,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0.6667,
+       "wilson95": [
+        0.2077,
+        0.9385
+       ],
+       "z_crudo": -1.3472,
+       "z": -1.3472,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "pico_celula_media_semillas": 109.4,
+      "pico_cuando_responde": {
+       "min": 144,
+       "mediana": 165,
+       "max": 186
+      }
+     },
+     {
+      "idx": 115447,
+      "k": 2849,
+      "es7178": false,
+      "semillas": 3,
+      "calladas_en_reposo": 3,
+      "responden": 0,
+      "responden_umbral_informativo": 0,
+      "A1": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 3,
+       "n": 3,
+       "p0": 0.95,
+       "p": 1,
+       "wilson95": [
+        0.4385,
+        1
+       ],
+       "z_crudo": 0.3974,
+       "z": 0,
+       "estado": "CUMPLE",
+       "exceso": 0
+      },
+      "A2r": {
+       "idx": 115447,
+       "tipo": "proporcion",
+       "k": 0,
+       "n": 3,
+       "p0": 0.9,
+       "p": 0,
+       "wilson95": [
+        0,
+        0.5615
+       ],
+       "z_crudo": -5.1962,
+       "z": -5.1962,
+       "estado": "FALLA",
+       "exceso": 3.1962
+      },
+      "pico_celula_media_semillas": 0,
+      "pico_cuando_responde": null
+     }
+    ],
+    "lista_semillas": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "por_celula": [
+    {
+     "semilla": 1,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      }
+     ]
+    },
+    {
+     "semilla": 2,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 98.18
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 134.19
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 144.05
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      }
+     ]
+    },
+    {
+     "semilla": 3,
+     "full": [
+      {
+       "idx": 7178,
+       "reposo_Hz": 0,
+       "pico_Hz": 171.72
+      },
+      {
+       "idx": 58146,
+       "reposo_Hz": 0,
+       "pico_Hz": 193.46
+      },
+      {
+       "idx": 110077,
+       "reposo_Hz": 0,
+       "pico_Hz": 186.19
+      },
+      {
+       "idx": 115447,
+       "reposo_Hz": 0,
+       "pico_Hz": 0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "subida": {
+  "f1s_margen": {
+   "archivos": [
+    "f2c_v6_f1s_margen_p100_dur3_elegir_opc-SEMILLAS3_20261128-200511-def2b0.json"
+   ],
+   "disparos": [
+    5,
+    17,
+    6
+   ],
+   "D1": [
+    -63.99,
+    -64.56,
+    -65.22
+   ],
+   "D3": [
+    -57.53,
+    -57.48,
+    -56.32
+   ],
+   "fracciones": {
+    "D4_v30": [
+     0.364,
+     0.015,
+     0.204
+    ],
+    "D4_v50f3": [
+     0.375,
+     0.058,
+     0.211
+    ],
+    "D4_v100": [
+     0.494,
+     0.587,
+     0.523
+    ]
+   },
+   "z": {
+    "D4_v30": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.1944,
+     "real": 0.735,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.1009,
+     "z": -4.4004,
+     "estado": "FALLA",
+     "exceso": 2.4004
+    },
+    "D4_v50f3": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.215,
+     "real": 0.832,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.0915,
+     "z": -5.3571,
+     "estado": "FALLA",
+     "exceso": 3.3571
+    },
+    "D4_v100": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.5345,
+     "real": 0.909,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.0274,
+     "z": -4.983,
+     "estado": "FALLA",
+     "exceso": 2.983
+    }
+   }
+  },
+  "f1s_libre": {
+   "archivos": [
+    "f2c_v6_f1s_libre_p100_dur3_elegir_opc-SEMILLAS3_20261128-200512-d7e495.json"
+   ],
+   "disparos": [
+    12,
+    29,
+    2
+   ],
+   "D1": [
+    -62.09,
+    -64.26,
+    -65.48
+   ],
+   "D3": [
+    -57.02,
+    -56.99,
+    -54.58
+   ],
+   "fracciones": {
+    "D4_v30": [
+     -0.289,
+     -0.007,
+     0.272
+    ],
+    "D4_v50f3": [
+     -0.275,
+     0.01,
+     0.278
+    ],
+    "D4_v100": [
+     -0.004,
+     0.437,
+     0.469
+    ]
+   },
+   "z": {
+    "D4_v30": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": -0.0081,
+     "real": 0.735,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.162,
+     "z": -4.2103,
+     "estado": "FALLA",
+     "exceso": 2.2103
+    },
+    "D4_v50f3": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.0045,
+     "real": 0.832,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.1596,
+     "z": -4.7489,
+     "estado": "FALLA",
+     "exceso": 2.7489
+    },
+    "D4_v100": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.3007,
+     "real": 0.909,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.1528,
+     "z": -3.62,
+     "estado": "FALLA",
+     "exceso": 1.62
+    }
+   }
+  },
+  "v6t_R200_na60_k150": {
+   "archivos": [
+    "f2c_v6_v6t_R200_na60_k150_p100_dur3_elegir_opc-SEMILLAS3_20261128-200512-286efa.json"
+   ],
+   "disparos": [
+    16,
+    12,
+    15
+   ],
+   "D1": [
+    -63.57,
+    -64.52,
+    -65.18
+   ],
+   "D3": [
+    -44.11,
+    -43.82,
+    -42.09
+   ],
+   "fracciones": {
+    "D4_v30": [
+     0.435,
+     0.312,
+     0.316
+    ],
+    "D4_v50f3": [
+     0.444,
+     0.361,
+     0.351
+    ],
+    "D4_v100": [
+     0.878,
+     0.824,
+     0.863
+    ]
+   },
+   "z": {
+    "D4_v30": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.3544,
+     "real": 0.735,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.0404,
+     "z": -4.7098,
+     "estado": "FALLA",
+     "exceso": 2.7098
+    },
+    "D4_v50f3": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.3855,
+     "real": 0.832,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.0294,
+     "z": -5.8813,
+     "estado": "FALLA",
+     "exceso": 3.8813
+    },
+    "D4_v100": {
+     "tipo": "valor",
+     "n": 3,
+     "valor": 0.8546,
+     "real": 0.909,
+     "sigma_dato": 0.07,
+     "sigma_modelo": 0.0161,
+     "z": -0.7566,
+     "estado": "CUMPLE",
+     "exceso": 0
+    }
+   }
+  }
+ }
+}
