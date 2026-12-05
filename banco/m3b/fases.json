@@ -1,0 +1,41 @@
+{
+ "_que": "Misión 3 bis (MISION §3): comienzo y tope (corridas × semillas) de cada fase. Lo lee banco/presupuesto.js (cuenta las dos máquinas, PC y servercasa). El director cambia «desde» al empezar cada fase. Lo anterior al 2026-12-04 00:23 sale como «historia (misiones 1–3)». Los trabajos con TIPO=montaje no gastan el tope de la fase, pero si llevan PARTE se cuentan en esa parte (p. ej. PARTE=andamiaje: tope de 20 que dio el director para probar el andamiaje en la Fase 0, ampliado a 30, 32 y 36 el 04/12 para calibrar_registro.js). Subtopes de la Fase 2 por familia: PARTE=A | B | C.",
+ "inicio_mision": "2026-12-04 00:23:00",
+ "fases": [
+  {
+   "fase": "0",
+   "desde": "2026-12-04 00:23:00",
+   "tope": null,
+   "subtopes": {
+    "andamiaje": 36
+   }
+  },
+  {
+   "fase": "1",
+   "desde": "2026-12-04 05:25:00",
+   "tope": 119,
+   "_nota": "Fase 1 (listón): k = 1 semilla por variante de R, sin la B de 3 s (M3B-07); tope 60; tope subido a 67 para repetir A-red y R (fallo del olor en el examen; M3B-09); tope 97 para repetir A-red, R, A3n y el registro de los dos controles (M3B-11); tope 113 para recalibrar el registro con 3 semillas y repetir A3n (M3B-12); tope 119: 6 recalibraciones con la DE anterior no valen (r6)"
+  },
+  {
+   "fase": "2",
+   "desde": "2099-01-01 00:00:00",
+   "tope": 360,
+   "subtopes": {
+    "A": 180,
+    "B": 60,
+    "C": 60
+   }
+  },
+  {
+   "fase": "3",
+   "desde": "2099-01-01 00:00:00",
+   "tope": 330,
+   "_nota": "M3B-05 (director): tope de la Fase 3 subido de 200 a 330 (5 candidatos × 66; REPARTO §7)"
+  },
+  {
+   "fase": "4",
+   "desde": "2099-01-01 00:00:00",
+   "tope": 60
+  }
+ ]
+}

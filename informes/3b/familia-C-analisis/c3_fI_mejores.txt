@@ -1,0 +1,4 @@
+{"gNa_nS":3000,"gK_nS":600,"tau_m_ms":30,"dVNa_mV":2.5}
+0nS:0 1nS:0 2nS:0 4nS:0 8nS:0 16nS:25 32nS:54 64nS:87 
+{"gNa_nS":2000,"gK_nS":400,"tau_m_ms":25,"dVNa_mV":5}
+0nS:0 1nS:0 2nS:6 4nS:16 8nS:29 16nS:45 32nS:65 64nS:98 

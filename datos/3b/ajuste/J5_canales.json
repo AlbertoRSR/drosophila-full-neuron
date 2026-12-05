@@ -251,5 +251,525 @@
     "n"
    ]
   }
+ },
+ "Wang2013_cineticas": {
+  "fuente": "Wang L, Nomura Y, Du Y, Dong K (2013) PLoS ONE 8(7):e67551; PDF descargas/articulos/Wang_2013.pdf (sha256 c3c4d5626519a445904b3f01ae789b04005cc4d5689da3a089b793b985047eff)",
+  "guion": "datos/3b/guiones/leer_wang2013.py",
+  "imagen_de_comprobacion": "datos/3b/figuras/wang2013_fig5_superposicion.png",
+  "marca": "🟡 leído de figura (Fig. 5B, 5D, ráster) y 🟢 tabla (Tabla 2, S1); ovocitos de Xenopus (⚪ de origen 🟢 en la Full)",
+  "Fig5B_entrada_inactivacion_rapida": {
+   "protocolo": "desde −120 mV, prepulso a V de 0–80 ms, test a −10 mV 20 ms; ajuste a 1 exponencial (n ≥ 12)",
+   "calibracion": {
+    "mV_y_ms_por_px": -0.02263,
+    "residuo_ms": 0.005,
+    "mV_por_px_x": 0.01695
+   },
+   "puntos": [
+    {
+     "V_mV": -50,
+     "serie": "DmNav9-1",
+     "tau_ms": 11.5,
+     "EEM_ms": 0.94,
+     "px_centro": [
+      1308.5,
+      363.5
+     ]
+    },
+    {
+     "V_mV": -50,
+     "serie": "+TipE",
+     "tau_ms": 10.89,
+     "EEM_ms": 0.35,
+     "px_centro": [
+      1308.5,
+      390.5
+     ]
+    },
+    {
+     "V_mV": -50,
+     "serie": "+TEH1",
+     "tau_ms": 6.92,
+     "EEM_ms": 0.32,
+     "px_centro": [
+      1308.5,
+      565.7
+     ]
+    },
+    {
+     "V_mV": -45,
+     "serie": "DmNav9-1",
+     "tau_ms": 7.75,
+     "EEM_ms": "< medio símbolo (0.23 ms)",
+     "px_centro": [
+      1603.5,
+      529.0
+     ]
+    },
+    {
+     "V_mV": -45,
+     "serie": "+TipE",
+     "tau_ms": 7.57,
+     "EEM_ms": 1.11,
+     "px_centro": [
+      1603.5,
+      537.0
+     ]
+    },
+    {
+     "V_mV": -45,
+     "serie": "+TEH1",
+     "tau_ms": 4.32,
+     "EEM_ms": 0.3,
+     "px_centro": [
+      1603.5,
+      680.7
+     ]
+    },
+    {
+     "V_mV": -40,
+     "serie": "DmNav9-1",
+     "tau_ms": 6.52,
+     "EEM_ms": 0.35,
+     "px_centro": [
+      1898.5,
+      583.5
+     ]
+    },
+    {
+     "V_mV": -40,
+     "serie": "+TipE",
+     "tau_ms": 6.1,
+     "EEM_ms": 0.68,
+     "px_centro": [
+      1898.5,
+      602.0
+     ]
+    },
+    {
+     "V_mV": -40,
+     "serie": "+TEH1",
+     "tau_ms": 3.62,
+     "EEM_ms": 0.32,
+     "px_centro": [
+      1898.5,
+      711.7
+     ]
+    }
+   ]
+  },
+  "Fig5D_recuperacion_inactivacion_rapida": {
+   "protocolo": "−10 mV 100 ms, vuelta a V de 0–20 ms, test a −10 mV 20 ms; 1 exponencial (n ≥ 10)",
+   "calibracion": {
+    "ms_por_px": -0.01646,
+    "residuo_ms": 0.005,
+    "mV_por_px_x": 0.14085
+   },
+   "puntos": [
+    {
+     "V_mV": -120,
+     "serie": "+TEH1",
+     "tau_ms": 1.29,
+     "EEM_ms": 0.18,
+     "px_centro": [
+      1342.5,
+      1828.3
+     ]
+    },
+    {
+     "V_mV": -120,
+     "serie": "+TipE",
+     "tau_ms": 0.41,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1342.5,
+      1882.0
+     ]
+    },
+    {
+     "V_mV": -100,
+     "serie": "+TEH1",
+     "tau_ms": 1.82,
+     "EEM_ms": 0.24,
+     "px_centro": [
+      1484.5,
+      1796.3
+     ]
+    },
+    {
+     "V_mV": -100,
+     "serie": "DmNav9-1",
+     "tau_ms": 0.96,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1484.5,
+      1848.5
+     ]
+    },
+    {
+     "V_mV": -100,
+     "serie": "+TipE",
+     "tau_ms": 0.86,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1484.5,
+      1854.5
+     ]
+    },
+    {
+     "V_mV": -90,
+     "serie": "+TEH1",
+     "tau_ms": 2.26,
+     "EEM_ms": 0.32,
+     "px_centro": [
+      1555.5,
+      1769.3
+     ]
+    },
+    {
+     "V_mV": -90,
+     "serie": "DmNav9-1",
+     "tau_ms": 1.11,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1555.5,
+      1839.5
+     ]
+    },
+    {
+     "V_mV": -90,
+     "serie": "+TipE",
+     "tau_ms": 1.07,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1555.5,
+      1841.5
+     ]
+    },
+    {
+     "V_mV": -80,
+     "serie": "+TEH1",
+     "tau_ms": 3.07,
+     "EEM_ms": 0.56,
+     "px_centro": [
+      1626.5,
+      1720.0
+     ]
+    },
+    {
+     "V_mV": -80,
+     "serie": "DmNav9-1",
+     "tau_ms": 1.4,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1626.5,
+      1821.5
+     ]
+    },
+    {
+     "V_mV": -80,
+     "serie": "+TipE",
+     "tau_ms": 1.37,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1626.5,
+      1823.5
+     ]
+    },
+    {
+     "V_mV": -70,
+     "serie": "+TEH1",
+     "tau_ms": 5.14,
+     "EEM_ms": 0.5,
+     "px_centro": [
+      1697.5,
+      1594.7
+     ]
+    },
+    {
+     "V_mV": -70,
+     "serie": "DmNav9-1",
+     "tau_ms": 2.18,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1697.5,
+      1774.5
+     ]
+    },
+    {
+     "V_mV": -70,
+     "serie": "+TipE",
+     "tau_ms": 1.81,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1697.5,
+      1796.5
+     ]
+    },
+    {
+     "V_mV": -60,
+     "serie": "+TEH1",
+     "tau_ms": 7.89,
+     "EEM_ms": 0.78,
+     "px_centro": [
+      1768.5,
+      1427.3
+     ]
+    },
+    {
+     "V_mV": -60,
+     "serie": "DmNav9-1",
+     "tau_ms": 3.3,
+     "EEM_ms": 0.4,
+     "px_centro": [
+      1768.5,
+      1706.0
+     ]
+    },
+    {
+     "V_mV": -60,
+     "serie": "+TipE",
+     "tau_ms": 2.58,
+     "EEM_ms": "< medio símbolo (0.16 ms)",
+     "px_centro": [
+      1768.5,
+      1750.0
+     ]
+    },
+    {
+     "V_mV": -50,
+     "serie": "DmNav9-1",
+     "tau_ms": 5.46,
+     "EEM_ms": 0.69,
+     "px_centro": [
+      1839.5,
+      1575.0
+     ]
+    },
+    {
+     "V_mV": -50,
+     "serie": "+TipE",
+     "tau_ms": 4.33,
+     "EEM_ms": 0.44,
+     "px_centro": [
+      1839.5,
+      1643.5
+     ]
+    },
+    {
+     "V_mV": -40,
+     "serie": "+TipE",
+     "tau_ms": 6.32,
+     "EEM_ms": 0.7,
+     "px_centro": [
+      1910.5,
+      1522.5
+     ]
+    }
+   ],
+   "nota": "DmNav9-1 a −120 mV queda tapado por el símbolo de +TipE (≈ 0,4 ms): no se lee."
+  },
+  "sigma_lectura_ms": {
+   "Fig5B_cuadrados": 0.045,
+   "Fig5B_triangulos": 0.091,
+   "Fig5D_cuadrados": 0.033,
+   "Fig5D_triangulos": 0.066,
+   "nota": "2 px en los cuadrados y 4 px en los triángulos (el vértice se confunde con la barra de error); en 5D, +TEH1 a −60 mV, ±0,2 ms y en 5B/5D, donde dos símbolos se solapan (−45 mV en 5B; −100…−80 mV en 5D), ±0,05 ms más"
+  },
+  "Fig6": "La Fig. 6 (inactivación lenta) se resume en la Tabla 1 (V½ y k, ya en Wang2013_Para), la Tabla S1 (entrada) y la Tabla 2 (recuperación): se dan las tablas, no se digitaliza la figura.",
+  "Fig3B_suelo_inactivacion_rapida": {
+   "que": "I/Imax que queda tras prepulsos de 100 ms a −5 y 0 mV (desde −120 mV; test a −10 mV 20 ms): la fracción que no se inactiva en 100 ms",
+   "solo_DmNav9-1": "La Fig. 3B solo enseña DmNav9-1 ± TipE ± TEH1. Las variantes DmNav26 y DmNav22 no tienen figura de inactivación: su suelo NO es comprobable.",
+   "calibracion": {
+    "unidades_por_px": -0.002108,
+    "residuo": 0.0005,
+    "mV_por_px_x": 0.15321
+   },
+   "puntos": [
+    {
+     "V_mV": 0,
+     "serie": "+TEH1",
+     "I_Imax": 0.137,
+     "EEM": 0.044,
+     "px_centro": [
+      1875.0,
+      682.7
+     ]
+    },
+    {
+     "V_mV": 0,
+     "serie": "DmNav9-1",
+     "I_Imax": 0.095,
+     "EEM": "< medio símbolo (0.021)",
+     "px_centro": [
+      1875.0,
+      702.5
+     ]
+    },
+    {
+     "V_mV": 0,
+     "serie": "+TipE",
+     "I_Imax": 0.077,
+     "EEM": "< medio símbolo (0.021)",
+     "px_centro": [
+      1875.0,
+      711.0
+     ]
+    },
+    {
+     "V_mV": -5,
+     "serie": "+TEH1",
+     "I_Imax": 0.137,
+     "EEM": 0.044,
+     "px_centro": [
+      1842.4,
+      682.7
+     ]
+    },
+    {
+     "V_mV": -5,
+     "serie": "DmNav9-1",
+     "I_Imax": 0.097,
+     "EEM": "< medio símbolo (0.021)",
+     "px_centro": [
+      1842.4,
+      701.5
+     ]
+    },
+    {
+     "V_mV": -5,
+     "serie": "+TipE",
+     "I_Imax": 0.081,
+     "EEM": "< medio símbolo (0.021)",
+     "px_centro": [
+      1842.4,
+      709.0
+     ]
+    }
+   ],
+   "suelo_medio_-5_y_0_mV": {
+    "DmNav9-1": 0.096,
+    "+TipE": 0.079,
+    "+TEH1": 0.137
+   },
+   "sigma_lectura": 0.01,
+   "nota_sigma": "2–4 px (0,004–0,008) más el solape de los tres símbolos entre −20 y −10 mV (por eso solo se leen −5 y 0 mV)",
+   "imagen_de_comprobacion": "datos/3b/figuras/wang2013_fig3B_superposicion.png",
+   "aviso": "El ajuste de Boltzmann de la Tabla 1 va de 1 a 0 (sin suelo): el suelo es un dato aparte de la figura."
+  },
+  "Fig5A_y_5C_niveles_finales_a_ojo": {
+   "nota": "leído a ojo, σ ≈ 0,02",
+   "A_corriente_normalizada_a_80ms_en_-45mV": {
+    "DmNav9-1": 0.7,
+    "+TipE": 0.73,
+    "+TEH1": 0.38
+   },
+   "C_I_Ipico_a_20ms_en_-70mV": {
+    "DmNav9-1": 0.94,
+    "+TipE": 0.96,
+    "+TEH1": 0.82
+   }
+  },
+  "Tabla2_recuperacion_inactivacion_lenta": {
+   "protocolo": "60 s a −10 mV, vuelta a −120 mV 0–30 s; 2 exponenciales; media ± EEM",
+   "unidad_tau": "s (no impresa en la tabla; decidido por el biólogo por el protocolo, informes/3b/firma-biologo-A.md «Dudas del documentalista»; marca de la unidad ⚪)",
+   "filas": {
+    "DmNav9-1": {
+     "tau1": [
+      0.23,
+      0.02
+     ],
+     "f1": [
+      0.81,
+      0.01
+     ],
+     "tau2": [
+      5.1,
+      0.45
+     ],
+     "f2": [
+      0.19,
+      0.01
+     ],
+     "n": 9
+    },
+    "+TipE": {
+     "tau1": [
+      0.24,
+      0.02
+     ],
+     "f1": [
+      0.79,
+      0.01
+     ],
+     "tau2": [
+      4.8,
+      0.42
+     ],
+     "f2": [
+      0.21,
+      0.02
+     ],
+     "n": 8
+    },
+    "+TEH1": {
+     "tau1": [
+      0.24,
+      0.03
+     ],
+     "f1": [
+      0.59,
+      0.02
+     ],
+     "tau2": [
+      7.1,
+      0.38
+     ],
+     "f2": [
+      0.41,
+      0.01
+     ],
+     "n": 10
+    }
+   }
+  },
+  "TablaS1_entrada_inactivacion_lenta": {
+   "protocolo": "prepulso a −10 mV de 0–25 s, 100 ms a −120 mV, test; 1 exponencial; media ± EEM",
+   "unidad_tau": "s (impresa «msec» en el suplemento; el biólogo la lee en segundos por el protocolo de 0–25 s, informes/3b/firma-biologo-A.md «Dudas del documentalista»; marca de la unidad ⚪)",
+   "filas": {
+    "DmNav9-1": {
+     "tau": [
+      3.58,
+      0.81
+     ],
+     "f": [
+      0.99,
+      0.01
+     ],
+     "n": 10
+    },
+    "+TipE": {
+     "tau": [
+      5.34,
+      0.43
+     ],
+     "f": [
+      0.99,
+      0.01
+     ],
+     "n": 9
+    },
+    "+TEH1": {
+     "tau": [
+      2.37,
+      0.35
+     ],
+     "f": [
+      0.99,
+      0.01
+     ],
+     "n": 12
+    }
+   }
+  }
  }
 }

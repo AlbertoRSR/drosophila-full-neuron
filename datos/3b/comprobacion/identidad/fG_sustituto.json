@@ -1,0 +1,156 @@
+{
+ "definicion": "M3B-13 (a), SUSTITUTO de f_G: la anotación de neuropilo por glomérulo de cada sinapsis NO está en los datos de la red\n(las sinapsis de FlyWire solo dicen AL_R/AL_L). Aquí: f_G' = sinapsis de ENTRADA de la Full desde ORN y PN de G /\nentrada total desde ORN y PN uniglomerulares. NO es la f_G del criterio: el matemático decide si vale. No concluye.\nLee ../ajuste/glomerulos_full.json. Salida: ../comprobacion/identidad/fG_sustituto.json. Documentalista, 2026-12-04.",
+ "celulas": {
+  "7178": {
+   "entrada_total_ORN_PN_uniglomerular": 5812,
+   "DL4": {
+    "entrada": 35,
+    "fG_sustituto": 0.006,
+    "fG_sobre_toda_la_entrada": 0.0028
+   },
+   "VL1": {
+    "entrada": 7,
+    "fG_sustituto": 0.0012,
+    "fG_sobre_toda_la_entrada": 0.0006
+   },
+   "reparto_uniforme": 0.0169,
+   "entrada_total_todas": 12573
+  },
+  "58146": {
+   "entrada_total_ORN_PN_uniglomerular": 6459,
+   "DL4": {
+    "entrada": 59,
+    "fG_sustituto": 0.0091,
+    "fG_sobre_toda_la_entrada": 0.0046
+   },
+   "VL1": {
+    "entrada": 0,
+    "fG_sustituto": 0.0,
+    "fG_sobre_toda_la_entrada": 0.0
+   },
+   "reparto_uniforme": 0.0169,
+   "entrada_total_todas": 12784
+  },
+  "110077": {
+   "entrada_total_ORN_PN_uniglomerular": 6157,
+   "DL4": {
+    "entrada": 22,
+    "fG_sustituto": 0.0036,
+    "fG_sobre_toda_la_entrada": 0.0017
+   },
+   "VL1": {
+    "entrada": 7,
+    "fG_sustituto": 0.0011,
+    "fG_sobre_toda_la_entrada": 0.0005
+   },
+   "reparto_uniforme": 0.0169,
+   "entrada_total_todas": 13008
+  },
+  "115447": {
+   "entrada_total_ORN_PN_uniglomerular": 5548,
+   "DL4": {
+    "entrada": 40,
+    "fG_sustituto": 0.0072,
+    "fG_sobre_toda_la_entrada": 0.0033
+   },
+   "VL1": {
+    "entrada": 2,
+    "fG_sustituto": 0.0004,
+    "fG_sobre_toda_la_entrada": 0.0002
+   },
+   "reparto_uniforme": 0.0169,
+   "entrada_total_todas": 11944
+  }
+ },
+ "veredicto_sustituto_ORN_PN": {
+  "por_celula": {
+   "7178": {
+    "DL4": "dudoso",
+    "VL1": "no"
+   },
+   "58146": {
+    "DL4": "dudoso",
+    "VL1": "no"
+   },
+   "110077": {
+    "DL4": "no",
+    "VL1": "no"
+   },
+   "115447": {
+    "DL4": "dudoso",
+    "VL1": "no"
+   }
+  },
+  "coinciden": 1,
+  "contradicen": 0,
+  "con_dudosos": 3,
+  "resultado": "NO SE PUEDE DECIR"
+ },
+ "veredicto_sustituto_toda_la_entrada": {
+  "por_celula": {
+   "7178": {
+    "DL4": "no",
+    "VL1": "no"
+   },
+   "58146": {
+    "DL4": "no",
+    "VL1": "no"
+   },
+   "110077": {
+    "DL4": "no",
+    "VL1": "no"
+   },
+   "115447": {
+    "DL4": "no",
+    "VL1": "no"
+   }
+  },
+  "coinciden": 4,
+  "contradicen": 0,
+  "con_dudosos": 0,
+  "resultado": "COMPATIBLE"
+ },
+ "nota_veredicto": "La f_G del criterio (entrada por neuropilo de G / entrada en todo el lóbulo) NO existe en los datos. Los dos sustitutos acotan el denominador por abajo (solo ORN+PN uniglomerulares) y por arriba (toda la entrada). Comparación con Salman 2026 (no VL1 ni DL4).",
+ "control_DC3": {
+  "por_celula": {
+   "7178": {
+    "DC3_entrada": 42,
+    "fG_sustituto_ORN_PN": 0.0072,
+    "fG_sobre_toda_la_entrada": 0.0033
+   },
+   "58146": {
+    "DC3_entrada": 94,
+    "fG_sustituto_ORN_PN": 0.0146,
+    "fG_sobre_toda_la_entrada": 0.0074
+   },
+   "110077": {
+    "DC3_entrada": 124,
+    "fG_sustituto_ORN_PN": 0.0201,
+    "fG_sobre_toda_la_entrada": 0.0095
+   },
+   "115447": {
+    "DC3_entrada": 55,
+    "fG_sustituto_ORN_PN": 0.0099,
+    "fG_sobre_toda_la_entrada": 0.0046
+   }
+  },
+  "ORN_PN": [
+   "dudoso",
+   "si",
+   "si",
+   "dudoso"
+  ],
+  "toda_la_entrada": [
+   "no",
+   "dudoso",
+   "dudoso",
+   "no"
+  ]
+ },
+ "RESULTADO": "NO SE PUEDE DECIR: la f_G del criterio (por neuropilo) no está en los datos; los dos sustitutos dan veredictos distintos (NO SE PUEDE DECIR / COMPATIBLE) y ninguno pasa el control positivo DC3 en las 4 Full.",
+ "RESULTADO_REGLA_FINAL": {
+  "paso": "control positivo DC3",
+  "full_con_fDC3_ge_1pc": 2,
+  "resultado": "NO SE PUEDE DECIR"
+ }
+}

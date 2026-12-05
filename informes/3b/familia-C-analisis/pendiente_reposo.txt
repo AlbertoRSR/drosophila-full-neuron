@@ -1,0 +1,2 @@
+pendiente a −45,3 mV: -0.71 nS
+pendiente más negativa: -6.02 nS a -48 mV → gSello mínima para cerrar el pliegue ≈ 6.0 nS

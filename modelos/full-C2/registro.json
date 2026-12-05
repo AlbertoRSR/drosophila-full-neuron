@@ -1,0 +1,207 @@
+{
+ "_que": "Condiciones de cada registro (REPARTO.md §4). 3C, Salman y libre: calibrados por banco/m3b/examen/calibrar_registro.js (no se tocan a mano: el sello lo comprueba protocolos.js). red y sensibles: del modelador.",
+ "3C": {
+  "gSello_nS": 0,
+  "ESello_mV": 0,
+  "Ibias_pA": -18.41258630175131,
+  "I_escalon_pA": 146.78969301479162,
+  "ruido": {
+   "mediaE": 2.8610229492187504e-7,
+   "sigmaE": 9.5367431640625e-8,
+   "mediaI": 2.8610229492187504e-7,
+   "sigmaI": 9.5367431640625e-8,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "calibrado": true,
+  "_calibracion": {
+   "regla": "gSello mínima compatible con J2 (|z| ≤ 2)",
+   "sin_ruido": {
+    "z": {
+     "J2-V0": 0.00012490012015675892,
+     "J2-salto": 0.01836189641903927,
+     "J2-meseta": 0.005845325608523044
+    },
+    "Ibias_pA": 0.1658163265236725,
+    "I_escalon_pA": 137.5683236257797
+   },
+   "con_ruido": {
+    "z": {
+     "J2-V0": 0.029655264437222512,
+     "J2-salto": 0.6883063773363925,
+     "J2-meseta": -0.007918667597869475
+    },
+    "DE_antes_sin_disparos_mV": 2.6470376726043177,
+    "objetivo_DE_mV": 1.09,
+    "semillas": [
+     9201,
+     9202,
+     9203
+    ],
+    "aviso_z": null
+   },
+   "ruido": {
+    "s_nS": 9.5367431640625e-8,
+    "calibrado": true,
+    "nota": null
+   },
+   "rejilla": [
+    {
+     "gSello_nS": 0,
+     "Ibias_pA": 0.1658163265236725,
+     "I_escalon_pA": 137.5683236257797,
+     "z": {
+      "J2-V0": 0.00012490012015675892,
+      "J2-salto": 0.01836189641903927,
+      "J2-meseta": 0.005845325608523044
+     }
+    }
+   ],
+   "I_escalon_frente_a_50_125_pA": "solo informa (REPARTO §4)"
+  }
+ },
+ "Salman": {
+  "calibrado": true,
+  "gSello_nS": 0,
+  "ESello_mV": 0,
+  "LJP_mV": -13,
+  "Ibias_pA": -180.46905827529633,
+  "R_MOhm": 72.3699453243028,
+  "Re_MOhm": 0,
+  "_calibracion": {
+   "regla_Re": "R_e mínima compatible con J1-tau (gSello 0)",
+   "aviso": null,
+   "regla_LJP": "menor |z| en J3-S",
+   "J1": {
+    "Vpre_mV": -62.499989444444445,
+    "J1-tau": 12.068057519472303,
+    "z": 0.5296512077274891
+   },
+   "J3S": {
+    "J3-S": -17.295821221484875,
+    "z": -1.0330538450339235,
+    "barridos_simulados": 17,
+    "empuje_mV": 9
+   },
+   "z_J1tau_con_Re_0": 0.5296512077274891,
+   "por_LJP": [
+    {
+     "LJP_mV": 0,
+     "Re_MOhm": 0,
+     "gSello_nS": 0,
+     "Ibias_pA": -55.64946560167872,
+     "R_MOhm": 121.44660690550582,
+     "J1-tau": 35.18296749681199,
+     "z_J1tau": 1.5055990829113584,
+     "J3S": {
+      "J3-S": -35.08155329460751,
+      "z": -4.617575838869664,
+      "barridos_simulados": 3,
+      "empuje_mV": 2
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": 35.18296749681199,
+       "z": 1.5055990829113584
+      }
+     ]
+    },
+    {
+     "LJP_mV": -13,
+     "Re_MOhm": 0,
+     "gSello_nS": 0,
+     "Ibias_pA": -180.46905827529633,
+     "R_MOhm": 72.3699453243028,
+     "J1-tau": 12.068057519472303,
+     "z_J1tau": 0.5296512077274891,
+     "J3S": {
+      "J3-S": -17.295821221484875,
+      "z": -1.0330538450339235,
+      "barridos_simulados": 17,
+      "empuje_mV": 9
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": 12.068057519472303,
+       "z": 0.5296512077274891
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "libre": {
+  "R_MOhm": 322.11209999991013,
+  "Ibias_seki_pA": -38.78292410624631,
+  "Ibias_A3n_pA": 227.47832808911494,
+  "ruido_A3n": {
+   "mediaE": 3.3941125496954285,
+   "sigmaE": 1.1313708498984762,
+   "mediaI": 3.3941125496954285,
+   "sigmaI": 1.1313708498984762,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "ruido_A3n_calibrado": true,
+  "_calibracion": {
+   "reposo_mV": -45.3182000000009,
+   "seki": {
+    "calibrado": true
+   },
+   "A3n": {
+    "objetivo_mV": -30.8182000000009,
+    "calibrado": true
+   },
+   "ruido": {
+    "s_nS": 1.1313708498984762,
+    "DE_sin_disparos_mV": 1.3882816629048509,
+    "objetivo_DE_mV": 1.37,
+    "calibrado": true,
+    "nota": null
+   },
+   "nota": "condiciones de protocolo calibradas a un objetivo fijo: no cuentan como números libres (REPARTO §4), se declaran"
+  }
+ },
+ "red": {
+  "olor_Hz": 40,
+  "_calibracion": {
+   "guion": "banco/m3b/calibrar_olor.js",
+   "sha_guion": "dd4a186dfeb4f016d258566fe6f326255d191a63e6ea577a44405a8a2a0034a7",
+   "resultado": "banco/resultados/m3b/olor_full-C2_opc-FASE2-LOCAL1_20261204-112754-2fb54a.json",
+   "sha_resultado": "071c3c6bb30d9da63120cabc180c41bcc4997d2d3153be1fce0ab8d912b919ba",
+   "regla": "el olor_Hz más pequeño con J6 a ≤ σ_lectura del más cercano a 83 Hz",
+   "J6_Hz": 0,
+   "z_J6": -5.167754909511086,
+   "convergio": false,
+   "semillas": [
+    9301,
+    9302
+   ],
+   "maquina": "servercasa"
+  }
+ },
+ "sensibles": [
+  "tau_m_ms",
+  "gNa_nS"
+ ],
+ "_sensibles": "pendiente: 1–2 rutas de parametros.json, las declara el modelador (REPARTO §3.3, bloque R)",
+ "no_calibrado": [],
+ "_sello": {
+  "guion": "banco/m3b/examen/calibrar_registro.js",
+  "sha_guion": "eb9029b7335c1da275f0d53153aa9cdf4d968175331ec1cd473d62a18be90487",
+  "resultado": "banco/resultados/m3b/registro_full-C2_opc-FASE2-LOCAL1_20261204-154200-d02d66.json",
+  "sha_resultado": "45271e4aec4130fcd964ab579b25ea0f9ad4d2ad88612dee4221deae2233b62a",
+  "corrida": "20261204-154200-d02d66",
+  "maquina": "servercasa",
+  "commit": "6593e1149ea288e0b981acf5547aa07e922b0937",
+  "sha_modelo_sin_registro": "ff922691381bdea8776f6e222689a4bc1d250765cfbe5e6f9f497e410e06e8e3",
+  "sha_calibrado": "073bbf33d4c67087792e74b3270cc6b122b4feacdad0b66954f72182174a267d",
+  "fecha": "2026-12-04T14:44:57.840Z"
+ }
+}

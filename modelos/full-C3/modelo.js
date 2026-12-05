@@ -1,0 +1,127 @@
+// modelos/full-C3/modelo.js — FAMILIA C, variante C3 (M3B-16): disparo NATURAL. Cambia la plantilla + V_r por la repolarización del potasio
+// sostenido tipo Shab (el de C2), en densidad alta. Un disparo = cruce de V_cuenta (0 mV) hacia arriba en el árbol; se rearma bajo V_rearme.
+// (Base: full-C2. «árbol de sodio con soma satélite» (modelador C; plan: informes/3b/plan-C.md v2).
+// Dos compartimentos: SOMA pasivo (donde está el electrodo) y ÁRBOL (todo el neuropilo, casi isopotencial) con el sodio Para de disparo.
+// El umbral NO es un parámetro: sale de la disponibilidad del sodio (inactivación rápida h y lenta s, curvas medidas: Wang 2013, O'Dowd 1988).
+//
+//   Soma:  C_s·dV_s/dt = −(C_s/τ_m)(V_s − E_L) − g_c(V_s − V_d) + I_el + gSello(ESello − V_s)
+//   Árbol: C_d·dV_d/dt = −(C_d/τ_m)(V_d − E_L) − g_c(V_d − V_s) + ḡ_Na·m∞(V_d)·[(1−p)·h·s + p]·(E_Na − V_d) + I_sin + ruido
+//          − gK·n·(V_d − E_K)   [C2: potasio sostenido tipo Shab; n∞ = 1/(1+e^(−(V−V½K)/kK)); dn/dt = (n∞ − n)/τ_n]
+//          dh/dt = (h∞ − h)/τ_h(V_d);  s = w_a·s_a + w_b·s_b;  ds_x/dt = (s∞ − s_x)/τ_x(V_d)
+//   Disparo (C3): natural; ver cabecera.
+//   I_gap entra con peso 0 (sin dato de uniones eléctricas en la Full; biólogo, M3B-06).
+// Arranque: en el PRIMER paso (y tras reposo()) la célula se coloca en su ESTADO ESTACIONARIO con las entradas constantes de ese paso
+// (I_el, gSello, ruido medio): «llevaba mucho rato así» (M3B-11). Sin azar propio: el ruido es el del banco.
+// Integración: subpasos; soma y árbol con Euler exponencial (entradas fijas a mitad del subpaso); compuertas con Euler exponencial.
+'use strict'
+const crypto = require('crypto'), fs = require('fs')
+const VERSION = 'full-C3/modelo.js sha256:' + crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex').slice(0, 16)
+
+const bol = (V, Vh, k) => 1 / (1 + Math.exp((V - Vh) / k))          // decreciente (inactivación); para activación se usa k < 0
+// τ_h(V): interpolación en log de la tabla (ms). Wang 2013 Fig. 5D (recuperación, DmNav9-1) y 5B (entrada); a −50 mV media geométrica de
+// las dos medidas (5,46 y 11,5). Extremos sin dato (⚪): −120 mV → 0,8 ms; 0 y +40 mV → 0,5 ms.
+const TAUH_V = [-120, -100, -90, -80, -70, -60, -50, -45, -40, 0, 40]
+const TAUH_T = [0.8, 0.96, 1.11, 1.4, 2.18, 3.3, 7.92, 7.75, 6.52, 0.5, 0.5]
+function tauH(V, escala) {
+  if (V <= TAUH_V[0]) return TAUH_T[0] * escala
+  for (let i = 1; i < TAUH_V.length; i++) if (V <= TAUH_V[i]) {
+    const f = (V - TAUH_V[i - 1]) / (TAUH_V[i] - TAUH_V[i - 1])
+    return Math.exp(Math.log(TAUH_T[i - 1]) * (1 - f) + Math.log(TAUH_T[i]) * f) * escala
+  }
+  return TAUH_T[TAUH_T.length - 1] * escala
+}
+
+class Celula {
+  constructor(p, opc) {
+    this.p = p; this.dt = opc.dt
+    this.nSub = Math.max(1, Math.round(opc.dt / (opc.dtSub ?? p.dtSub_ms))); this.h_ = opc.dt / this.nSub
+    this.tausExc = opc.tausExc || []; this.tauInhI = opc.tauInhI || 1
+    const cm = p.Cm_uF_cm2 * 0.01                                       // pF/µm²
+    this.Cs = p.A_soma_um2 * cm; this.Cd = p.A_arbol_um2 * cm
+    this.gs = this.Cs / p.tau_m_ms; this.gd = this.Cd / p.tau_m_ms
+    const d = p.dVNa_mV
+    this.Va = p.Na_act_V12_mV + d; this.ka = p.Na_act_k_mV
+    this.Vh = p.Na_inact_V12_mV + d; this.kh = p.Na_inact_k_mV
+    this.Vsl = p.Na_lenta_V12_mV + d; this.ksl = p.Na_lenta_k_mV
+    this.tauHesc = p.tau_Na_escala
+    this.tDisparos = []; this.reposo()
+  }
+  mInf(V) { return 1 / (1 + Math.exp(-(V - this.Va) / this.ka)) }
+  hInf(V) { return bol(V, this.Vh, this.kh) }
+  nInf(V) { const p = this.p; return 1 / (1 + Math.exp(-(V - p.K_V12_mV) / p.K_k_mV)) }
+  // inactivación lenta opcional del potasio (solo para la sensibilidad que pidió el biólogo; K_inact_tau_ms = 0 → apagada)
+  qInf(V) { const p = this.p; return p.K_inact_tau_ms > 0 ? 1 / (1 + Math.exp((V - p.K_inact_V12_mV) / p.K_inact_k_mV)) : 1 }
+  sInf(V) { return bol(V, this.Vsl, this.ksl) }
+  // τ de la inactivación lenta (ms): de su valor de recuperación (−120 mV) a su valor de entrada (−10 mV), con un paso sigmoide centrado en
+  // la curva s∞ (⚪ supuesto de forma). Wang 2013 Tabla 2 (recuperación 0,23 s y 5,1 s) y Tabla S1 (entrada 3,58 s), en segundos.
+  tauS(V, rec) { const p = this.p, f = 1 / (1 + Math.exp(-(V - this.Vsl) / this.ksl)); return (rec + (p.tau_lenta_entrada_ms - rec) * f) * this.tauHesc }
+  gNaEf(V) { const p = this.p, s = p.w_a * this.sa + p.w_b * this.sb; return p.gNa_nS * this.mInf(V) * ((1 - p.p_persistente) * this.h * s + p.p_persistente) }
+  reposo() { this.t = 0; this.tDisparos.length = 0; this.armado = true; this.porAsentar = true
+    this.dVd = 0; this.Vs = this.Vd = this.p.E_L_mV; this.h = 1; this.sa = this.sb = 1; this.n = 0; this.q = 1 }
+  // Estado estacionario con entradas constantes: corriente total en el árbol = 0 (bisección en V_d), soma pasivo en equilibrio.
+  asentar(Iel, gS, ES, gExt, JExt) {
+    const p = this.p, gc = p.g_c_nS
+    const fAt = Vd => {
+      this.h = this.hInf(Vd); this.sa = this.sb = this.sInf(Vd); this.n = this.nInf(Vd); this.q = this.qInf(Vd)
+      const Vs = (this.gs * p.E_L_mV + gc * Vd + Iel + gS * ES) / (this.gs + gc + gS)
+      return { I: -this.gd * (Vd - p.E_L_mV) - gc * (Vd - Vs) + this.gNaEf(Vd) * (p.E_Na_mV - Vd) - p.gK_nS * this.n * this.q * (Vd - p.E_K_mV) + JExt - gExt * Vd, Vs }
+    }
+    // Con el sodio puede haber varias raíces: se toma la MÁS BAJA en la que la corriente pasa de entrante a saliente (estable).
+    let a = -130, b = null
+    for (let V = -130; V <= 60; V += 0.25) { if (fAt(V).I <= 0) { b = V; break } a = V }
+    if (b === null) { this.Vd = 60; this.Vs = fAt(60).Vs; this.porAsentar = false; return }
+    for (let i = 0; i < 60; i++) { const m = 0.5 * (a + b); if (fAt(m).I > 0) a = m; else b = m }
+    const Vd = 0.5 * (a + b), r = fAt(Vd); this.Vd = Vd; this.Vs = r.Vs; this.porAsentar = false
+  }
+  paso(ent) {
+    const p = this.p, hh = this.h_, nE = ent.exc ? ent.exc.length : 0, gc = p.g_c_nS
+    const Iel = ent.Iel || 0, gS = ent.gSello || 0, ES = ent.ESello || 0
+    if (this.porAsentar) {
+      let g0 = 0, J0 = 0; if (ent.ruido) { g0 = ent.ruido.ge + ent.ruido.gi; J0 = ent.ruido.ge * ent.ruido.Ee + ent.ruido.gi * ent.ruido.Ei }
+      this.asentar(Iel, gS, ES, g0, J0)
+    }
+    let k = 0
+    for (let s = 0; s < this.nSub; s++) {
+      const tm = (s + 0.5) * hh, tAbs = this.t + s * hh
+      // entradas en el árbol (sinapsis y ruido del banco); I_gap con peso 0
+      let Gx = 0, Jx = (ent.inhI ? ent.inhI * Math.exp(-tm / this.tauInhI) : 0)
+      for (let j = 0; j < nE; j++) Jx += ent.exc[j] * Math.exp(-tm / this.tausExc[j])
+      for (let q = 0; q < (ent.nCond || 0); q++) { const g = ent.cond[3 * q] * Math.exp(-tm / ent.cond[3 * q + 1]); Gx += g; Jx += g * ent.cond[3 * q + 2] }
+      if (ent.ruido) { Gx += ent.ruido.ge + ent.ruido.gi; Jx += ent.ruido.ge * ent.ruido.Ee + ent.ruido.gi * ent.ruido.Ei }
+      // soma (pasivo): Euler exponencial con V_d fijo en el subpaso
+      { const G = this.gs + gc + gS, J = this.gs * p.E_L_mV + gc * this.Vd + Iel + gS * ES, Vi = J / G
+        this.Vs = Vi + (this.Vs - Vi) * Math.exp(-hh * G / this.Cs) }
+      { const gNa = this.gNaEf(this.Vd), gK = p.gK_nS * this.n * this.q
+        const G = this.gd + gc + gNa + gK + Gx, J = this.gd * p.E_L_mV + gc * this.Vs + gNa * p.E_Na_mV + gK * p.E_K_mV + Jx, Vi = J / G
+        this.Vd = Vi + (this.Vd - Vi) * Math.exp(-hh * G / this.Cd) }
+      // compuertas (Euler exponencial)
+      const V = this.Vd
+      { const ni = this.nInf(V); this.n = ni + (this.n - ni) * Math.exp(-hh / p.K_tau_ms)
+        if (p.K_inact_tau_ms > 0) { const qi = this.qInf(V); this.q = qi + (this.q - qi) * Math.exp(-hh / p.K_inact_tau_ms) } }
+      const th = tauH(V, this.tauHesc); this.h = this.hInf(V) + (this.h - this.hInf(V)) * Math.exp(-hh / th)
+      const si = this.sInf(V)
+      this.sa = si + (this.sa - si) * Math.exp(-hh / this.tauS(V, p.tau_lenta_rec_a_ms))
+      this.sb = si + (this.sb - si) * Math.exp(-hh / this.tauS(V, p.tau_lenta_rec_b_ms))
+      // disparo natural: cruce de V_cuenta hacia arriba en el árbol; se rearma al bajar de V_rearme
+      if (this.armado && this.Vd >= p.V_cuenta_mV) { k++; this.tDisparos.push(tAbs + hh); this.armado = false }
+      else if (!this.armado && this.Vd < p.V_rearme_mV) this.armado = true
+    }
+    this.t += this.dt
+    if (this.tDisparos.length > 4096) this.tDisparos.splice(0, 2048)
+    return k
+  }
+  v() { return this.Vs }
+  vRamas() { return this.Vd }
+  vZona() { return this.Vd }
+  describir() { return { nombre: 'full-C3', familia: 'C (libre), variante C3: disparo natural', compartimentos: 2, variables: ['V_s', 'V_d', 'h', 's_a', 's_b', 'n'],
+    disparo: 'natural (Na sube, K Shab repolariza); cuenta = cruce de V_cuenta hacia arriba en el árbol; umbral emergente de m∞·h·s (Para)', subpaso_ms: this.h_, arranque: 'estado estacionario en el primer paso con sus entradas',
+    asentar_ms: 0, version: VERSION } }
+}
+
+module.exports = {
+  nombre: 'full-C3',
+  crearPoblacion(idx, parametros, opc) {
+    const p = parametros.valores
+    return { neus: idx.map(() => new Celula(p, opc)), version: VERSION }
+  },
+}

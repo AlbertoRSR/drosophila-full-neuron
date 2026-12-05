@@ -1,0 +1,29 @@
+{
+ "etiqueta": "examen-3b",
+ "commit": "ec3212659743dbc50ea8519582669a0088b9e335",
+ "fecha": "2026-12-04T20:45:31.227Z",
+ "quien": "matematico",
+ "archivos": {
+  "banco/m3b/elegir.js": "224a55c9a56bbf708cfeacf9de535f50faab5ab820ee767b5a3d411904125a7d",
+  "banco/m3b/examen/A2grad_tasas.json": "e141457446bd60f98d6645a2df9b32408890ad42de94437068e8985543ac225f",
+  "banco/m3b/examen/REPARTO.md": "3ee0d36a302793a09c1b77add34a0fcb0eba3efdca2537033358612d3784d0a6",
+  "banco/m3b/examen/calibrar_registro.js": "416f31d94dfa3a2099b3126171dbabb4dae6bc8aa43ebee4e6d2d44815c9dc6e",
+  "banco/m3b/examen/exportar_barridos.py": "fc24c6cc4b20e2d1a2a8b885234b04e74dfae8757f4e6156c55bb97512b351d7",
+  "banco/m3b/examen/identidad.json": "b8410803234139764cf81c9fef9dfb4418f6efc8564c9c28a74eee4e61739677",
+  "banco/m3b/examen/juguetes.js": "e96db432e4bc2494bb387175f7d87559f8434ed5cbc6a8944c825920757c204e",
+  "banco/m3b/examen/medidas.js": "8d961b76e537b6749e38340c756b3c820b7f93b8c25814bf409be1c26b9b25be",
+  "banco/m3b/examen/protocolos.js": "746ce49a807a4b09bfbaf0d7dd9b6f73475d94c82523c58345d3b5868b8cfe53",
+  "banco/m3b/examen/rasgos.js": "c498df8e64b73d0d2966b2a67ca2cdf599f24bc6575a1f3ff6789a2355cab9f6",
+  "banco/m3b/examen/reales.py": "28fc81c309233fe2c27f05c454f8a15be481ebe25b782ec72b3095abcd9a3897",
+  "banco/m3b/examen/reales_ajuste.json": "9aacb6abcd82c00aaafe681d3229facb6a2620b41ba0fe61abe831dcd7018733",
+  "banco/m3b/examen/robustez.js": "6c3fc84a68796a24c7192d98b9e51b5b60209d4124ec4c1e1ebf31a05ccfb359",
+  "banco/m3b/fase0/salida/pasivo_salman.json": "c881d83f191f12d3d800a8ecbab3b5e29216f3e73a5df8ec4afaa21399c50904",
+  "banco/m3b/fase0/salman_leer.py": "7523fa57c53498bb396cab3cae157accdc102a992bbdf8dee2d28ec7f2c9c73b",
+  "banco/m3b/juicio.js": "373b5899115e9f9acbf6e18d2de401deccadd3cb17f5c993049b99395d35662f",
+  "banco/m3b/tolerancias.json": "235f11daa2d850a1b99aaea5b73d75462671be89e91ad091a0b24055bc23137c",
+  "datos/3b/comprobacion/matematico/juguete_barridos.json": "7828e113f436b4deeab3ab2ed5431d6bfbf807d9b98b1efa1919f5658dc5fbec",
+  "datos/3b/comprobacion/matematico/reales_comprobacion.json": "868420c0c8154a750cf8699184ec4a14345c944c2fe59e3845e6ef667cca522b",
+  "datos/3b/comprobacion/matematico/salman_barridos.json": "9d38bf00048ebbab8002063523d741deb67c1d6476e98192f2b41fd6a71a466e"
+ },
+ "_que": "Huellas de examen-3b (banco/m3b/congelar.js). banco/m3b/puerta.js comprueba que no cambian. Descongelar = MISION §4.1."
+}

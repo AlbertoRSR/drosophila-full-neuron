@@ -1,0 +1,10 @@
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":400}
+0nS:0 1nS:0 2nS:6 4nS:16 8nS:29 16nS:45 32nS:65 64nS:98 
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":200}
+0nS:0 1nS:0 2nS:0 4nS:0 8nS:13 16nS:56 32nS:3 64nS:1 
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":1000}
+0nS:0 1nS:0 2nS:42 4nS:45 8nS:50 16nS:58 32nS:72 64nS:91 
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":400,"K_tau_ms":1.25}
+0nS:0 1nS:0 2nS:6 4nS:22 8nS:39 16nS:60 32nS:93 64nS:4 
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":400,"K_tau_ms":5}
+0nS:0 1nS:0 2nS:7 4nS:15 8nS:23 16nS:33 32nS:48 64nS:72 

@@ -1,0 +1,27 @@
+{
+ "etiqueta": "banco-3b",
+ "commit": "286b19ada5d2afb9b041e4ff023f0ce7d450cc1f",
+ "fecha": "2026-12-04T09:59:14.647Z",
+ "quien": "técnico",
+ "archivos": {
+  "banco/huella.js": "413d90463db56f59951369435cedd2a7c6bd0060606e8dae244fcef78d21c5ea",
+  "banco/m3b/aislada.js": "bf327f66f0d9b4cafa7aafed8fe03319edda52b4612c2789b0fc3e5eb142cc03",
+  "banco/m3b/azar.js": "779e341f486605694d5fcefea34a1de72a352dc29e0282e36f55315e6110a5d5",
+  "banco/m3b/congelar.js": "bac4ad28e02ebdc03f1e541338847926574cd40ea470329c8e0c8013a9787723",
+  "banco/m3b/contrato.js": "f2fe27e19fa07a72179b60e026842dd7053277db549d1e5d46b5019e0ab1132e",
+  "banco/m3b/copia_bruto.sh": "421a082f9092c9d6c4d2247a50829b8e51ace7500a45f1570efff3804473ea7c",
+  "banco/m3b/huellas.js": "711bb380b323ef5cc63fb79366236472158dfc6535582978ba400291f15c2d34",
+  "banco/m3b/puerta.js": "f38d627cec4483ca7ef6d36194e5d5906f78e4a293fd1ed6d553e48599e2d9c1",
+  "banco/m3b/red.js": "4fd485d2c9002c4fcf90f9a64ba94ed242465a9c8228d9ff721b7c029566d27a",
+  "banco/manifiesto.py": "03f0a8615904d786414370a67b9fffdfff93cc376b7acd418e1b2f7134be3596",
+  "banco/presupuesto.js": "162002e17031200a3260d378ef0d78ba685c4c321b3c7f9b7be0f57df2855a47",
+  "banco/turno.sh": "dcd2432aa2af4d4ad209e140f458cae2f36c0a8ae17b4d2efeec8238ca6c4db5",
+  "entrega/full-v2/integrar.js": "fdc6d23a6682a8489be6dc7d2022ce2344934ac0d3d220f1563d6ecbdbeab876",
+  "motor2/datos_red/opciones_al.js": "c0f69ab4e1d14501eac44ca04b5d1b02fe786851ecf54aff37b9c2a4cb94c179",
+  "motor2/flybrain-real.js": "e225872f0176671481fa4db9e52cdc1c2cd1ef4bcd1af7b0e61a18bf43b7ac16",
+  "remoto/puente_pc.py": "f47de9d9290d48ed40209bf4cf38b12a6f3f5c86532779d3224c4905244dbc5e",
+  "remoto/remoto.py": "6cc87f1362f8e81dcce7bfc03bfc7c33944aeaf41f815a995de34694ad4d2827",
+  "remoto/trabajador_local.py": "6b0d61357313e0cc3ee677b9e721cdf7a9690be395f52a32c2efbc446194f3ac"
+ },
+ "_que": "Huellas de banco-3b (banco/m3b/congelar.js). banco/m3b/puerta.js comprueba que no cambian. Descongelar = MISION §4.1."
+}

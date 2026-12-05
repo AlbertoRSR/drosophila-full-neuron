@@ -1,0 +1,2140 @@
+{
+ "fecha": "2026-12-04T10:19:06.751Z",
+ "juguete_sin_huellas": false,
+ "modo": "listón",
+ "semillas": [
+  1001,
+  1002,
+  1003,
+  1004,
+  1005
+ ],
+ "remuestreos": 2000,
+ "semilla_bootstrap": 20261204,
+ "avisos": [
+  "modo listón: controles comparados como candidatos",
+  "semillas fuera de 121–140: esto NO es el torneo (MISION §4.8)"
+ ],
+ "ninguno_pasa": "NINGUNO PASA: «no ha salido un candidato que pase la puerta absoluta en todos los bloques (condiciones: examen-3b congelado, semillas 1001,1002,1003,1004,1005, una máquina; fallos: full-v3 → B/A/R; ln-generica → B/A/R)». Se ordena igualmente, entre todos los candidatos, para informar.",
+ "puerta": {
+  "full-v3": {
+   "B": false,
+   "A": false,
+   "R": false,
+   "S": true,
+   "N": true,
+   "todo": false
+  },
+  "ln-generica": {
+   "B": false,
+   "A": false,
+   "R": false,
+   "S": true,
+   "N": true,
+   "todo": false
+  }
+ },
+ "suma_z2": {
+  "full-v3": {
+   "B": 87.974,
+   "A": 78.348,
+   "R": 79.733,
+   "S": 4.346,
+   "N": 14.006
+  },
+  "ln-generica": {
+   "B": 110.987,
+   "A": 167.197,
+   "R": 97.102,
+   "S": 6.25,
+   "N": 8.713
+  }
+ },
+ "ajuste": {
+  "full-v3": {
+   "suma_z2": 16.3,
+   "k": null,
+   "n": 8,
+   "AIC": null,
+   "BIC": null,
+   "sin_J_Salman": {
+    "suma_z2": 3.72,
+    "AIC": null,
+    "nota": "J1-tau, J3-S y J4 fuera: tipo no verificado (M3B-13)"
+   },
+   "depende_de_J4": []
+  },
+  "ln-generica": {
+   "suma_z2": 34.451,
+   "k": 0,
+   "n": 8,
+   "AIC": 34.45,
+   "BIC": 34.45,
+   "sin_J_Salman": {
+    "suma_z2": 21.321,
+    "AIC": 21.32,
+    "nota": "J1-tau, J3-S y J4 fuera: tipo no verificado (M3B-13)"
+   },
+   "depende_de_J4": []
+  }
+ },
+ "identidad_salman": "no_verificada",
+ "orden_bloques": [
+  "B",
+  "A",
+  "R",
+  "S",
+  "N"
+ ],
+ "bloques_de_la_puerta": [
+  "B",
+  "A",
+  "R",
+  "N"
+ ],
+ "pares": [
+  {
+   "a": "full-v3",
+   "b": "ln-generica",
+   "por_bloque": {
+    "B": {
+     "dif": -23.013,
+     "ic": [
+      -23.5,
+      -22.498
+     ]
+    },
+    "A": {
+     "dif": -88.849,
+     "ic": [
+      -113.323,
+      -35.997
+     ]
+    },
+    "R": {
+     "dif": -17.369,
+     "ic": [
+      -17.369,
+      -17.369
+     ],
+     "determinista": true
+    },
+    "S": {
+     "dif": -1.904,
+     "ic": [
+      -1.904,
+      -1.904
+     ],
+     "determinista": true
+    },
+    "N": {
+     "dif": 5.293,
+     "ic": [
+      5.293,
+      5.293
+     ],
+     "determinista": true
+    }
+   },
+   "decide": {
+    "bloque": "B",
+    "gana": "full-v3"
+   }
+  }
+ ],
+ "ganador": "full-v3",
+ "como": "no pierde contra ningún otro candidato",
+ "controles_que_ganan_a_todos": [],
+ "pliegues": [
+  {
+   "candidato": "full-v3",
+   "ajustado_con": [],
+   "bloques_de_fuente_no_usada": [
+    "B",
+    "A",
+    "S",
+    "N"
+   ],
+   "pasa_en_ellos": [
+    "S",
+    "N"
+   ],
+   "marca": "validación",
+   "nota_S": "el pliegue con Salman es «otra población» (identidad no verificada, M3B-13)",
+   "depende_de_J4": []
+  },
+  {
+   "candidato": "ln-generica",
+   "ajustado_con": [],
+   "bloques_de_fuente_no_usada": [
+    "B",
+    "A",
+    "S",
+    "N"
+   ],
+   "pasa_en_ellos": [
+    "S",
+    "N"
+   ],
+   "marca": "validación",
+   "nota_S": "el pliegue con Salman es «otra población» (identidad no verificada, M3B-13)",
+   "depende_de_J4": []
+  }
+ ],
+ "juicio": {
+  "full-v3": [
+   {
+    "codigo": "J1-tau",
+    "base": "J1-tau",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 3.3219836437573473,
+    "de": 0,
+    "real": 6.7522,
+    "sigma": {
+     "lectura": 0.1,
+     "entre": 1.0918,
+     "modelo": 0,
+     "total": 1.0963700287767812
+    },
+    "z": -0.6469588474007433,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 2.1927400575535625,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-V0",
+    "base": "J2-V0",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": -44.80579853963412,
+    "de": 0,
+    "real": -45.3,
+    "sigma": {
+     "lectura": 0.16,
+     "entre": 4,
+     "modelo": 0,
+     "total": 4.003198721022978
+    },
+    "z": 0.12345164324982369,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 8.006397442045955,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-salto",
+    "base": "J2-salto",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 8.764617886178868,
+    "de": 0,
+    "real": 17.9,
+    "sigma": {
+     "lectura": 0.2,
+     "entre": 8.95,
+     "modelo": 0,
+     "total": 8.952234357968965
+    },
+    "z": -1.0204583290080127,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 17.90446871593793,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-meseta",
+    "base": "J2-meseta",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": -24.1647,
+    "de": 0,
+    "real": -24.17,
+    "sigma": {
+     "lectura": 0.16,
+     "entre": 4,
+     "modelo": 0,
+     "total": 4.003198721022978
+    },
+    "z": 0.0013239412703068352,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 8.006397442045955,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J3-3C",
+    "base": "J3-3C",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": -23.6423,
+    "de": 0,
+    "real": -17,
+    "sigma": {
+     "lectura": 0.8,
+     "entre": 4,
+     "modelo": 0,
+     "total": 4.079215610874228
+    },
+    "z": -1.6283277555354494,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 8.158431221748456,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J3-S",
+    "base": "J3-S",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": -26.22696666666667,
+    "de": 0,
+    "real": -12.17,
+    "sigma": {
+     "lectura": 1,
+     "entre": 4.86,
+     "modelo": 0,
+     "total": 4.9618141843483015
+    },
+    "z": -2.8330296428690125,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 9.923628368696603,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J4",
+    "base": "J4",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": -0.05563892857142841,
+    "de": 0,
+    "real": 1.037,
+    "sigma": {
+     "lectura": 0.139,
+     "entre": 0.519,
+     "modelo": 0,
+     "total": 0.5372913548532118
+    },
+    "z": -2.0336060104111255,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 1.0745827097064236,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J6",
+    "base": "J6",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 81.2369345547664,
+    "de": 0.6097719995258101,
+    "real": 83,
+    "sigma": {
+     "lectura": 1.4,
+     "entre": 16,
+     "modelo": 0.2726983283431362,
+     "total": 16.063448084962367
+    },
+    "z": -0.10975635093464578,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0.6097719995258101,
+     "limite": 32.122266420662164,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R1",
+    "base": "R1",
+    "bloque": "B",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R3",
+    "base": "R3",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 0.0019284999999999853,
+    "de": 0,
+    "real": 0.1801,
+    "sigma": {
+     "lectura": 0.0292,
+     "entre": 0.0901,
+     "modelo": 0,
+     "total": 0.09471351540303
+    },
+    "z": -1.8811623583163943,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 0.18942703080606,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R4",
+    "base": "R4",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 1,
+    "de": 0,
+    "real": 8,
+    "sigma": {
+     "lectura": 2.8284271247461903,
+     "entre": 4,
+     "modelo": 0,
+     "total": 4.898979485566356
+    },
+    "z": -1.4288690166235207,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 9.797958971132712,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R5",
+    "base": "R5",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 0,
+    "de": 0,
+    "real": 2,
+    "sigma": {
+     "lectura": 1.4142135623730951,
+     "entre": 1,
+     "modelo": 0,
+     "total": 1.7320508075688774
+    },
+    "z": -1.1547005383792515,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 3.464101615137755,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R7",
+    "base": "R7",
+    "bloque": "B",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.5,
+    "z": 3.01,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R9",
+    "base": "R9",
+    "bloque": "B",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": -2.8029890156490973,
+    "de": 0,
+    "t": null,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R6",
+    "base": "R6",
+    "bloque": "B",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     22.871597857142852,
+     22.871597857142852,
+     22.871597857142852,
+     22.871597857142852,
+     22.871597857142852
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-pend",
+    "base": "S-pend",
+    "bloque": "S",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": -0.14491603024228328,
+    "de": 0,
+    "real": 0.345,
+    "sigma": {
+     "lectura": 0,
+     "entre": 0.235,
+     "modelo": 0,
+     "total": 0.235
+    },
+    "z": -2.08474906486078,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 0.47,
+     "ok": true,
+     "z": 0
+    },
+    "clase": "grandes"
+   },
+   {
+    "codigo": "S-reobase",
+    "base": "S-reobase",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     11.5
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-clase",
+    "base": "S-clase",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     "grandes"
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-rebote",
+    "base": "S-rebote",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     0
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "N1-mV",
+    "base": "N1-mV",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 0.0002736876973946579,
+    "de": 0,
+    "real": 4.142,
+    "sigma": {
+     "lectura": 0.3,
+     "entre": 2.066,
+     "modelo": 0,
+     "total": 2.087667598062488
+    },
+    "z": -1.9839012284074522,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 4.175335196124976,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "N1-Hz",
+    "base": "N1-Hz",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 0,
+    "de": 0,
+    "real": 5.459,
+    "sigma": {
+     "lectura": 0.3,
+     "entre": 2.777,
+     "modelo": 0,
+     "total": 2.7931575322562816
+    },
+    "z": -1.954418945926863,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 5.586315064512563,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "N2-adapt",
+    "base": "N2-adapt",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true
+   },
+   {
+    "codigo": "N2-semianchura",
+    "base": "N2-semianchura",
+    "bloque": "N",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     1.9000000000000001
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "A1-0",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.95,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A1-1",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.95,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A1-2",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.95,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A1-3",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.95,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-0",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-1",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-2",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-3",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-0",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 2.0410596677500012,
+    "de": 1.750298784953352,
+    "t": 2.6075251851036243,
+    "z": 1.3924748148963757,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-1",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 0.4455955277387858,
+    "de": 1.8405162442629497,
+    "t": 0.5413600089646738,
+    "z": 3.458639991035326,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A2g-2",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 0.7895533439698085,
+    "de": 1.778489493641693,
+    "t": 0.9926934937150966,
+    "z": 3.0073065062849036,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A2g-3",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 4.358554931670467,
+    "de": 3.0842749766749455,
+    "t": 3.159907979861439,
+    "z": 0.8400920201385609,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2gT-0",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.10477606078973925,
+    "de": 0.08990966679909072,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.040208825359424556,
+     "total": 0.1287041166271876
+    },
+    "z": 3.3194271512525466,
+    "veredicto": "FALLA",
+    "variabilidad": {
+     "de_modelo": 0.08990966679909072,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-1",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.022839089462893175,
+    "de": 0.09271862015953351,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.041465027491339866,
+     "total": 0.12910208559453085
+    },
+    "z": 3.943862782637157,
+    "veredicto": "FALLA",
+    "variabilidad": {
+     "de_modelo": 0.09271862015953351,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-2",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.0396058585799471,
+    "de": 0.0898843792660345,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.04019751643084516,
+     "total": 0.12870058402046225
+    },
+    "z": 3.8258889434547294,
+    "veredicto": "FALLA",
+    "variabilidad": {
+     "de_modelo": 0.0898843792660345,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-3",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.23163164609596656,
+    "de": 0.16483035664485518,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.07371437644268607,
+     "total": 0.1427648741614478
+    },
+    "z": 2.103937370227059,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0.16483035664485518,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A3n",
+    "base": "A3n",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.5,
+    "z": 3.01,
+    "veredicto": "FALLA",
+    "nota": "registro no calibrado"
+   },
+   {
+    "codigo": "R-A1-entradax0.85",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A1-entradax1.15",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A1-para_kax0.9",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A1-para_kax1.1",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.48990002040399916
+    ],
+    "umbral": 1,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A1-rm_cerca_kOhmcm2x0.9",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A1-rm_cerca_kOhmcm2x1.1",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-entradax0.85",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-entradax1.15",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-para_kax0.9",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-para_kax1.1",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-rm_cerca_kOhmcm2x0.9",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-rm_cerca_kOhmcm2x1.1",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2g-entradax0.85",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 3,
+    "p": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "umbral": 1,
+    "z": 3.01,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A2g-entradax1.15",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2g-para_kax0.9",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 1,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2g-para_kax1.1",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 2,
+    "p": 0.5,
+    "wilson": [
+     0.15003570882017148,
+     0.8499642911798285
+    ],
+    "umbral": 1,
+    "z": 4,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A2g-rm_cerca_kOhmcm2x0.9",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 3,
+    "p": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "umbral": 1,
+    "z": 3.01,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A2g-rm_cerca_kOhmcm2x1.1",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 3,
+    "p": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "umbral": 1,
+    "z": 3.01,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-int-entrada",
+    "base": "R-int",
+    "bloque": "R",
+    "tipo": "elasticidad",
+    "decide": true,
+    "e": 0.08822340268150183,
+    "z": 0.0529340416089011,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-int-para_ka",
+    "base": "R-int",
+    "bloque": "R",
+    "tipo": "elasticidad",
+    "decide": true,
+    "e": -1.041964784030942,
+    "z": 0.6251788704185652,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-int-rm_cerca_kOhmcm2",
+    "base": "R-int",
+    "bloque": "R",
+    "tipo": "elasticidad",
+    "decide": true,
+    "e": 0.6654254738939104,
+    "z": 0.39925528433634627,
+    "veredicto": "CUMPLE"
+   }
+  ],
+  "ln-generica": [
+   {
+    "codigo": "J1-tau",
+    "base": "J1-tau",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 16.12808379609518,
+    "de": 0,
+    "real": 6.7522,
+    "sigma": {
+     "lectura": 0.1,
+     "entre": 1.0918,
+     "modelo": 0,
+     "total": 1.0963700287767812
+    },
+    "z": 0.7941604449268556,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 2.1927400575535625,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-V0",
+    "base": "J2-V0",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": -53.966359999999995,
+    "de": 2.2506462056489887,
+    "real": -45.3,
+    "sigma": {
+     "lectura": 0.16,
+     "entre": 4,
+     "modelo": 1.006519581826622,
+     "total": 4.12779380160885
+    },
+    "z": -2.09951378787918,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 2.2506462056489887,
+     "limite": 8.006397442045955,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-salto",
+    "base": "J2-salto",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 0,
+    "de": 0,
+    "real": 17.9,
+    "sigma": {
+     "lectura": 0.2,
+     "entre": 8.95,
+     "modelo": 0,
+     "total": 8.952234357968965
+    },
+    "z": -1.9995008267479109,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 17.90446871593793,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "J2-meseta",
+    "base": "J2-meseta",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true
+   },
+   {
+    "codigo": "J3-3C",
+    "base": "J3-3C",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true
+   },
+   {
+    "codigo": "J3-S",
+    "base": "J3-S",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true
+   },
+   {
+    "codigo": "J4",
+    "base": "J4",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true
+   },
+   {
+    "codigo": "J6",
+    "base": "J6",
+    "bloque": "ajuste",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 93.85761181524956,
+    "de": 11.484433867548393,
+    "real": 83,
+    "sigma": {
+     "lectura": 1.4,
+     "entre": 16,
+     "modelo": 5.135994962187804,
+     "total": 16.862338042265034
+    },
+    "z": 0.6438971741661933,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 11.484433867548393,
+     "limite": 32.122266420662164,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R1",
+    "base": "R1",
+    "bloque": "B",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R3",
+    "base": "R3",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 0.01583999999999978,
+    "de": 0.01766714464762215,
+    "real": 0.1801,
+    "sigma": {
+     "lectura": 0.0292,
+     "entre": 0.0901,
+     "modelo": 0.00790098728008094,
+     "total": 0.09504249365415451
+    },
+    "z": -1.7282795693231485,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0.01766714464762215,
+     "limite": 0.18942703080606,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R4",
+    "base": "R4",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 77.8,
+    "de": 0.4472135954999579,
+    "real": 8,
+    "sigma": {
+     "lectura": 2.8284271247461903,
+     "entre": 4,
+     "modelo": 0.19999999999999998,
+     "total": 4.903060268852505
+    },
+    "z": 14.236006937017674,
+    "veredicto": "FALLA",
+    "variabilidad": {
+     "de_modelo": 0.4472135954999579,
+     "limite": 9.797958971132712,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R5",
+    "base": "R5",
+    "bloque": "B",
+    "tipo": "numero",
+    "decide": true,
+    "n": 5,
+    "media": 38.4,
+    "de": 0.5477225575051661,
+    "real": 2,
+    "sigma": {
+     "lectura": 1.4142135623730951,
+     "entre": 1,
+     "modelo": 0.24494897427831777,
+     "total": 1.7492855684535902
+    },
+    "z": 20.80849499729107,
+    "veredicto": "FALLA",
+    "variabilidad": {
+     "de_modelo": 0.5477225575051661,
+     "limite": 3.464101615137755,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "R7",
+    "base": "R7",
+    "bloque": "B",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.5,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R9",
+    "base": "R9",
+    "bloque": "B",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 2.8185436914111346,
+    "de": 0.2329653904754165,
+    "t": 27.053182786880736,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R6",
+    "base": "R6",
+    "bloque": "B",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     2.3354738775510198,
+     2.357995970695968,
+     2.4058747985347986,
+     2.420565146520143,
+     2.3879304945054955
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-pend",
+    "base": "S-pend",
+    "bloque": "S",
+    "tipo": "numero",
+    "decide": true,
+    "z": 2.5,
+    "veredicto": "SIN DECIDIR",
+    "no_medible": true,
+    "nota": "el modelo no dispara en el protocolo de Salman",
+    "clase": null
+   },
+   {
+    "codigo": "S-reobase",
+    "base": "S-reobase",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     null
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-clase",
+    "base": "S-clase",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     null
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "S-rebote",
+    "base": "S-rebote",
+    "bloque": "S",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     0
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "N1-mV",
+    "base": "N1-mV",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": -0.7228174353692531,
+    "de": 0,
+    "real": 4.142,
+    "sigma": {
+     "lectura": 0.3,
+     "entre": 2.066,
+     "modelo": 0,
+     "total": 2.087667598062488
+    },
+    "z": -2.3302643772812153,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 4.175335196124976,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "N1-Hz",
+    "base": "N1-Hz",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 0.6513022020040775,
+    "de": 0,
+    "real": 5.459,
+    "sigma": {
+     "lectura": 0.3,
+     "entre": 2.777,
+     "modelo": 0,
+     "total": 2.7931575322562816
+    },
+    "z": -1.7212411911877799,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 5.586315064512563,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "N2-adapt",
+    "base": "N2-adapt",
+    "bloque": "N",
+    "tipo": "numero",
+    "decide": true,
+    "n": 1,
+    "media": 66.96035242290749,
+    "de": 0,
+    "real": 76.8,
+    "sigma": {
+     "lectura": 0,
+     "entre": 17.386,
+     "modelo": 0,
+     "total": 17.386
+    },
+    "z": -0.5659523511499198,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0,
+     "limite": 34.772,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "N2-semianchura",
+    "base": "N2-semianchura",
+    "bloque": "N",
+    "tipo": "informa",
+    "decide": false,
+    "valores": [
+     1
+    ],
+    "z": null,
+    "veredicto": "INFORMA"
+   },
+   {
+    "codigo": "A1-0",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A1-1",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A1-2",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A1-3",
+    "base": "A1",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.95,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "A2r-0",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-1",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-2",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2r-3",
+    "base": "A2r",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 5,
+    "p": 1,
+    "wilson": [
+     0.5655085052479191,
+     1
+    ],
+    "umbral": 0.9,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-0",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 7.636103074541407,
+    "de": 5.909393694787423,
+    "t": 2.8894411913917946,
+    "z": 1.1105588086082054,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-1",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 13.409649490484265,
+    "de": 4.985620948341656,
+    "t": 6.014273472824277,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-2",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 13.955355602834796,
+    "de": 4.1994214568305726,
+    "t": 7.430814958418722,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "A2g-3",
+    "base": "A2g",
+    "bloque": "A",
+    "tipo": "pendiente",
+    "decide": true,
+    "n": 5,
+    "media": 4.5375624491324,
+    "de": 6.1417951271764855,
+    "t": 1.6520085542278498,
+    "z": 2.3479914457721502,
+    "veredicto": "SIN DECIDIR"
+   },
+   {
+    "codigo": "A2gT-0",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.3066858186321179,
+    "de": 0.20158374738405863,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.09015099246198009,
+     "total": 0.1519052383622105
+    },
+    "z": 1.4832548488593371,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0.20158374738405863,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-1",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.4796494122248718,
+    "de": 0.1297887542934141,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.05804329546301832,
+     "total": 0.13534040101982572
+    },
+    "z": 0.3868068025560196,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0.1297887542934141,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-2",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.49183474589998255,
+    "de": 0.09368255099928513,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.04189611046799848,
+     "total": 0.12924118566597387
+    },
+    "z": 0.31077751177419005,
+    "veredicto": "CUMPLE",
+    "variabilidad": {
+     "de_modelo": 0.09368255099928513,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A2gT-3",
+    "base": "A2gT",
+    "bloque": "A",
+    "tipo": "numero_min",
+    "decide": true,
+    "n": 5,
+    "media": 0.19324767951510913,
+    "de": 0.20324492286595616,
+    "real": 0.532,
+    "sigma": {
+     "lectura": 0.008,
+     "entre": 0.122,
+     "modelo": 0.09089389272199587,
+     "total": 0.15234729972716185
+    },
+    "z": 2.2235531649826483,
+    "veredicto": "SIN DECIDIR",
+    "variabilidad": {
+     "de_modelo": 0.20324492286595616,
+     "limite": 0.24452402744924678,
+     "ok": true,
+     "z": 0
+    }
+   },
+   {
+    "codigo": "A3n",
+    "base": "A3n",
+    "bloque": "A",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 5,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.43449149475208104
+    ],
+    "umbral": 0.5,
+    "z": 3.01,
+    "veredicto": "FALLA",
+    "nota": "registro no calibrado"
+   },
+   {
+    "codigo": "R-A1-entradax0.85",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.48990002040399916
+    ],
+    "umbral": 1,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A1-entradax1.15",
+    "base": "R-A1",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 0,
+    "p": 0,
+    "wilson": [
+     0,
+     0.48990002040399916
+    ],
+    "umbral": 1,
+    "z": 6,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A2r-entradax0.85",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2r-entradax1.15",
+    "base": "R-A2r",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 4,
+    "p": 1,
+    "wilson": [
+     0.5100999795960008,
+     1
+    ],
+    "umbral": 0.66,
+    "z": 0,
+    "veredicto": "CUMPLE"
+   },
+   {
+    "codigo": "R-A2g-entradax0.85",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 3,
+    "p": 0.75,
+    "wilson": [
+     0.3006360524426366,
+     0.9544139373553637
+    ],
+    "umbral": 1,
+    "z": 3.01,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-A2g-entradax1.15",
+    "base": "R-A2g",
+    "bloque": "R",
+    "tipo": "si_no",
+    "decide": true,
+    "n": 4,
+    "k": 2,
+    "p": 0.5,
+    "wilson": [
+     0.15003570882017148,
+     0.8499642911798285
+    ],
+    "umbral": 1,
+    "z": 4,
+    "veredicto": "FALLA"
+   },
+   {
+    "codigo": "R-int-entrada",
+    "base": "R-int",
+    "bloque": "R",
+    "tipo": "elasticidad",
+    "decide": true,
+    "e": 0.3421092930316193,
+    "z": 0.2052655758189716,
+    "veredicto": "CUMPLE"
+   }
+  ]
+ }
+}

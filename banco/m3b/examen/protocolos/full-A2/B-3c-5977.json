@@ -1,0 +1,59 @@
+{
+ "nombre": "B-3c-5977",
+ "bloque": "B",
+ "registro": "3c",
+ "grabar_cada_ms": 1,
+ "V_objetivo_mV": -45.3,
+ "decide": true,
+ "DE_objetivo_mV": 1.09,
+ "tramos": [
+  {
+   "ms": 12000,
+   "etiqueta": "pre",
+   "Iel": 129.25483918598366,
+   "gSello": 0,
+   "ESello": 0,
+   "ruido": {
+    "mediaE": 4.77407723272144,
+    "sigmaE": 1.5913590775738131,
+    "mediaI": 4.77407723272144,
+    "sigmaI": 1.5913590775738131,
+    "tau_ms": 3,
+    "Ee": 8.9,
+    "Ei": -71
+   }
+  },
+  {
+   "ms": 5977,
+   "etiqueta": "escalon",
+   "Iel": 2023.420689251319,
+   "gSello": 0,
+   "ESello": 0,
+   "ruido": {
+    "mediaE": 4.77407723272144,
+    "sigmaE": 1.5913590775738131,
+    "mediaI": 4.77407723272144,
+    "sigmaI": 1.5913590775738131,
+    "tau_ms": 3,
+    "Ee": 8.9,
+    "Ei": -71
+   }
+  },
+  {
+   "ms": 2000,
+   "etiqueta": "post",
+   "Iel": 129.25483918598366,
+   "gSello": 0,
+   "ESello": 0,
+   "ruido": {
+    "mediaE": 4.77407723272144,
+    "sigmaE": 1.5913590775738131,
+    "mediaI": 4.77407723272144,
+    "sigmaI": 1.5913590775738131,
+    "tau_ms": 3,
+    "Ee": 8.9,
+    "Ei": -71
+   }
+  }
+ ]
+}

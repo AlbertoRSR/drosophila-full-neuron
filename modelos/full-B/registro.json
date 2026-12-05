@@ -1,0 +1,232 @@
+{
+ "_que": "Condiciones de cada registro (REPARTO.md §4). 3C, Salman y libre: calibrados por banco/m3b/examen/calibrar_registro.js (no se tocan a mano: el sello lo comprueba protocolos.js). red y sensibles: del modelador.",
+ "3C": {
+  "gSello_nS": 0,
+  "ESello_mV": 0,
+  "Ibias_pA": -11.053566429939941,
+  "I_escalon_pA": 28.993846522220867,
+  "ruido": {
+   "mediaE": 4.215005184895919,
+   "sigmaE": 1.4050017282986396,
+   "mediaI": 4.215005184895919,
+   "sigmaI": 1.4050017282986396,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "calibrado": true,
+  "_calibracion": {
+   "regla": "gSello mínima compatible con J2 (|z| ≤ 2)",
+   "sin_ruido": {
+    "z": {
+     "J2-V0": 0.02191019415892064,
+     "J2-salto": -0.8618926694731734,
+     "J2-meseta": -0.0022232221331552372
+    },
+    "Ibias_pA": 0.00055264288691248,
+    "I_escalon_pA": 25.845744553990176
+   },
+   "con_ruido": {
+    "z": {
+     "J2-V0": 0.01931475420601907,
+     "J2-salto": -1.1155567091335692,
+     "J2-meseta": 0.0057787122112744884
+    },
+    "DE_antes_sin_disparos_mV": 1.0923536333576402,
+    "objetivo_DE_mV": 1.09,
+    "semillas": [
+     9201,
+     9202,
+     9203
+    ],
+    "aviso_z": null
+   },
+   "ruido": {
+    "s_nS": 1.4050017282986396,
+    "calibrado": true,
+    "nota": null
+   },
+   "rejilla": [
+    {
+     "gSello_nS": 0,
+     "Ibias_pA": 0.00055264288691248,
+     "I_escalon_pA": 25.845744553990176,
+     "z": {
+      "J2-V0": 0.02191019415892064,
+      "J2-salto": -0.8618926694731734,
+      "J2-meseta": -0.0022232221331552372
+     }
+    }
+   ],
+   "I_escalon_frente_a_50_125_pA": "solo informa (REPARTO §4)"
+  }
+ },
+ "Salman": {
+  "calibrado": true,
+  "gSello_nS": 0,
+  "ESello_mV": 0,
+  "LJP_mV": 0,
+  "Ibias_pA": -5.645876737874371,
+  "R_MOhm": 735.962355117063,
+  "Re_MOhm": 0,
+  "_calibracion": {
+   "regla_Re": "R_e mínima compatible con J1-tau (gSello 0)",
+   "aviso": null,
+   "regla_LJP": "menor |z| en J3-S",
+   "J1": {
+    "Vpre_mV": -49.500357888888885,
+    "J1-tau": 5.055931394192591,
+    "z": -0.26387650387061784
+   },
+   "J3S": {
+    "J3-S": -11.566480939081627,
+    "z": 0.12163274127074969,
+    "barridos_simulados": 42,
+    "empuje_mV": 21.5
+   },
+   "z_J1tau_con_Re_0": -0.26387650387061784,
+   "por_LJP": [
+    {
+     "LJP_mV": 0,
+     "Re_MOhm": 0,
+     "gSello_nS": 0,
+     "Ibias_pA": -5.645876737874371,
+     "R_MOhm": 735.962355117063,
+     "J1-tau": 5.055931394192591,
+     "z_J1tau": -0.26387650387061784,
+     "J3S": {
+      "J3-S": -11.566480939081627,
+      "z": 0.12163274127074969,
+      "barridos_simulados": 42,
+      "empuje_mV": 21.5
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": 5.055931394192591,
+       "z": -0.26387650387061784
+      }
+     ]
+    },
+    {
+     "LJP_mV": -13,
+     "Re_MOhm": 0,
+     "gSello_nS": 0,
+     "Ibias_pA": -23.444315786386227,
+     "R_MOhm": 704.6762589612904,
+     "J1-tau": 4.906506039421882,
+     "z_J1tau": -0.29123952840848394,
+     "J3S": {
+      "J3-S": -0.10842201358609849,
+      "z": 2.4308806291983505,
+      "barridos_simulados": 58,
+      "empuje_mV": 30
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": 4.906506039421882,
+       "z": -0.29123952840848394
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "libre": {
+  "R_MOhm": 755.5800999999917,
+  "Ibias_seki_pA": -6.219856769652849,
+  "Ibias_A3n_pA": 9.399187833565007,
+  "ruido_A3n": {
+   "mediaE": 5.833187327906252,
+   "sigmaE": 1.9443957759687507,
+   "mediaI": 5.833187327906252,
+   "sigmaI": 1.9443957759687507,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "ruido_A3n_calibrado": true,
+  "_calibracion": {
+   "reposo_mV": -45.300400000000074,
+   "seki": {
+    "calibrado": true
+   },
+   "A3n": {
+    "objetivo_mV": -30.800400000000074,
+    "calibrado": true
+   },
+   "ruido": {
+    "s_nS": 1.9443957759687507,
+    "DE_sin_disparos_mV": 1.3732696647064635,
+    "objetivo_DE_mV": 1.37,
+    "calibrado": true,
+    "nota": null
+   },
+   "nota": "condiciones de protocolo calibradas a un objetivo fijo: no cuentan como números libres (REPARTO §4), se declaran"
+  }
+ },
+ "red": {
+  "olor_Hz": 274.88752487446794,
+  "_calibracion": {
+   "guion": "banco/m3b/calibrar_olor.js",
+   "sha_guion": "dd4a186dfeb4f016d258566fe6f326255d191a63e6ea577a44405a8a2a0034a7",
+   "resultado": "banco/resultados/m3b/olor_full-B_opc-FASE2-LOCAL1_20261204-105949-d95d35.json",
+   "sha_resultado": "e67a69122fdae7e4fa26e7702a1c865c2f180dddc16a9b2e80cd4a55928ab09b",
+   "regla": "el olor_Hz más pequeño con J6 a ≤ σ_lectura del más cercano a 83 Hz",
+   "J6_Hz": 50.1765211265903,
+   "z_J6": -2.043658965003571,
+   "convergio": false,
+   "semillas": [
+    9301,
+    9302
+   ],
+   "maquina": "servercasa"
+  }
+ },
+ "sensibles": [
+  "dT_mV",
+  "Cm_uF_cm2"
+ ],
+ "_sensibles": {
+  "guion": "banco/m3b/sensibilidad.js",
+  "sha_guion": "7e799531780f27402125faa661dd7722ca64ecb348dedce4044f76367943fa27",
+  "resultado": "banco/resultados/m3b/sensibilidad_full-B_opc-FASE2-LOCAL1_20261204-105903-25c66e.json",
+  "sha_resultado": "9344a397b871bfe4e16746f3900fad1694093eeb13825df08f588ee9d4833b6e",
+  "regla": "S = máx |z(×1,1) − z(×0,9)| / 0,2 sobre J2-V0, J2-salto, J2-meseta, J1-tau y J3-S; sin ruido; registro fijo",
+  "S": [
+   {
+    "parametro": "dT_mV",
+    "S": 9.35337929113779
+   },
+   {
+    "parametro": "Cm_uF_cm2",
+    "S": 6.203960463728109
+   },
+   {
+    "parametro": "gamma",
+    "S": 4.913879090203179
+   },
+   {
+    "parametro": "tau_m_ms",
+    "S": 4.283324709800631
+   }
+  ],
+  "maquina": "servercasa"
+ },
+ "no_calibrado": [],
+ "_sello": {
+  "guion": "banco/m3b/examen/calibrar_registro.js",
+  "sha_guion": "eb9029b7335c1da275f0d53153aa9cdf4d968175331ec1cd473d62a18be90487",
+  "resultado": "banco/resultados/m3b/registro_full-B_opc-FASE2-LOCAL1_20261204-105833-91781a.json",
+  "sha_resultado": "0e22e913e6e76a88d5a14fc713f9f44987d6b4da2a80417001431f66903f617d",
+  "corrida": "20261204-105833-91781a",
+  "maquina": "servercasa",
+  "commit": "8ba26862247862fab654ae4ccb7f0740a52b84b6",
+  "sha_modelo_sin_registro": "76ebe44e21dc22fc8e885b0dfd67649ef1d98ad2b39674d0674cd0f01ee6d905",
+  "sha_calibrado": "93f46d9042c8845e409fcadd4b40440250c7b0ad6a63ae77974d133402aa385d",
+  "fecha": "2026-12-04T09:59:03.146Z"
+ }
+}

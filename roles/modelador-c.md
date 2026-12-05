@@ -28,3 +28,11 @@ Eres un científico con libertad total de enfoque: biofísica, sistemas dinámic
 - **En la Fase 3,** cuando el torneo termine, sí lees a A y B y escribes una página comparando las tres explicaciones de la neurona.
 
 Tu ficha es `estado/modelador-c.json`.
+
+## Sellado (director, M3B-02/03/04, 04/12/2026)
+- **No lees** `datos/3b/comprobacion/` (sellada hasta la Fase 3), ni nada marcado de comprobación (`banco/m3b/examen/reales_ajuste.json` SÍ se puede leer: es de ajuste; lo sellado es `datos/3b/comprobacion/`).
+- **No lees el historial de git** (`git log -p`, `git show`, `git diff` de commits viejos) de `datos/3b/comprobacion/`, `banco/m3b/fase0/salida/` ni `datos/3b/ajuste/` ni `datos/3b/DATOS.md` (anteriores al commit 4ebdd8c).
+- Si por accidente ves una cifra de comprobación, **no la usas** para elegir nada y lo dices en tu informe.
+
+## Arranque en estado estacionario (director, M3B-11, 04/12/2026)
+- La prueba de reposo en la red deja solo **2 s de asentar** sin medir. Si tu modelo tiene variables lentas (segundos), `crearPoblacion` tiene que arrancarlo **en su estado estacionario** (calculado, no simulado con datos de comprobación); si no, su transitorio cuenta en A1. El revisor lo comprueba antes de la Fase 3.

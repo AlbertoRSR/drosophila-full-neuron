@@ -1,0 +1,5 @@
+{
+ "_que": "Identidad de las células de Salman (M3B-13). «no_verificada»: S fuera de la puerta y orden B→A→R→S→N (opción c). Pasa a «compatible» SOLO si la comprobación (a) de REPARTO §3.4 (DL4/VL1 en FlyWire) sale «compatible» (la (b), olor de IN 4/IN 5, es «no se puede decir»: canales planos); entonces S vuelve a la puerta y al orden B→S→A→R→N. Cambiarlo es un descongelado escrito (regla fijada antes de mirar).",
+ "salman": "no_verificada",
+ "comprobaciones": { "morfologia_flywire": "no se puede decir (el sustituto f_G' no supera el control DC3: 2 de 4; documentalista, commit 1671c84)", "olor_IN4_IN5": "no se puede decir (IN 4/IN 5 planos, sin marca de olor)" }
+}

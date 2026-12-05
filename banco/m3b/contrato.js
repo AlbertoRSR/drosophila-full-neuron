@@ -20,11 +20,14 @@ function constantesMotor() {
     Enic: num(/E_NICOTINICO = ([\d.]+)/) }
 }
 
-/** Lista de archivos de código y datos de la carpeta del modelo (para su huella), sin .bak. */
+/** Lista de archivos de código y datos de la carpeta del modelo (para su huella), sin .bak. Solo las extensiones que la cola copia al
+ *  espejo del PC y de servercasa (remoto/puente_pc.py, EXT), para que la huella de la carpeta sea la misma en las dos máquinas. */
+const EXT = ['.js', '.json', '.npy', '.gz', '.txt', '.csv', '.mjs', '.cjs']
 function archivosDe(dir) {
   const out = []
   const rec = d => { for (const f of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
     if (f.name.startsWith('.') || f.name.includes('.bak')) continue
+    if (!f.isDirectory() && !EXT.includes(path.extname(f.name))) continue
     const p = path.join(d, f.name); if (f.isDirectory()) rec(p); else out.push(p) } }
   rec(dir); return out
 }
@@ -33,7 +36,8 @@ function archivosDe(dir) {
 function cargarModelo(carpeta) {
   const abs = path.isAbsolute(carpeta) ? carpeta : path.join(EQ, carpeta)
   const fMod = path.join(abs, 'modelo.js'), fPar = path.join(abs, 'parametros.json'), fLee = path.join(abs, 'LEEME.md')
-  for (const f of [fMod, fPar, fLee]) if (!fs.existsSync(f)) throw new Error(`contrato: falta ${path.relative(EQ, f)} (modelos/CONTRATO.md)`)
+  // LEEME.md se exige aquí; en el espejo del PC o de servercasa no está (solo se copian .js, .json…), y allí no se exige
+  for (const f of process.env.LAB_ESPEJO ? [fMod, fPar] : [fMod, fPar, fLee]) if (!fs.existsSync(f)) throw new Error(`contrato: falta ${path.relative(EQ, f)} (modelos/CONTRATO.md)`)
   const mod = require(fMod), par = JSON.parse(fs.readFileSync(fPar, 'utf8'))
   if (typeof mod.crearPoblacion !== 'function') throw new Error(`contrato: ${path.relative(EQ, fMod)} no exporta crearPoblacion(idx, parametros, opc)`)
   if (typeof mod.nombre !== 'string' || !mod.nombre) throw new Error('contrato: el modelo debe exportar «nombre»')

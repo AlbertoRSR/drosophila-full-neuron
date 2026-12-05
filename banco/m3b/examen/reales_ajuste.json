@@ -1,0 +1,93 @@
+{
+ "_que": "Valores reales de AJUSTE del examen 3b (abierto). Se rehace con python3 banco/m3b/examen/reales.py",
+ "rasgos": {
+  "J1-tau": {
+   "tipo_no_verificado": true,
+   "real": 6.7522,
+   "escala": "log",
+   "sigma_lectura_log": 0.1,
+   "sigma_entre_log": 1.0918,
+   "n": 16,
+   "unidad": "ms",
+   "marca": "🟢",
+   "fuente": "datos/3b/ajuste/salman_ajuste.json → J1_J3_por_celula.*.tau_1exp_carga_ms (media geométrica de 16; 1 exponencial: la 2.ª está mal determinada en 7/16, DATOS.md nota a)"
+  },
+  "J2-V0": {
+   "real": -45.3,
+   "sigma_lectura": 0.16,
+   "sigma_entre": 4.0,
+   "n": 1,
+   "unidad": "mV (corregido −13)",
+   "marca": "🟡",
+   "fuente": "bm3C_pasivo.json; MISION J2"
+  },
+  "J2-salto": {
+   "real": 17.9,
+   "sigma_lectura": 0.2,
+   "sigma_entre": 8.95,
+   "n": 1,
+   "unidad": "mV",
+   "marca": "🟡",
+   "fuente": "DATOS.md J2-salto (flanco_inicio, ±40 ms)"
+  },
+  "J2-meseta": {
+   "real": -24.17,
+   "sigma_lectura": 0.16,
+   "sigma_entre": 4.0,
+   "n": 1,
+   "unidad": "mV",
+   "marca": "🟡",
+   "fuente": "bm3C_pasivo.json → mascara_60ms.V_meseta_0.2_0.7s_mV (= R8; R8 pasa a ajuste)"
+  },
+  "J3-3C": {
+   "real": -17.0,
+   "sigma_lectura": 0.8,
+   "sigma_entre": 4.0,
+   "n": 1,
+   "unidad": "mV",
+   "marca": "🟡",
+   "fuente": "DATOS.md J3-3C"
+  },
+  "J3-S": {
+   "tipo_no_verificado": true,
+   "real": -12.17,
+   "sigma_lectura": 1.0,
+   "sigma_entre": 4.86,
+   "n": 4,
+   "por_celula": {
+    "A-N5": -21.68,
+    "A-N7": -11.59,
+    "A-N8": -12.27,
+    "S-N2": -12.07
+   },
+   "unidad": "mV (escala del archivo; el modelo resta su LJP declarado, 0 o −13)",
+   "marca": "🟢",
+   "fuente": "salman_barridos.json (regla del examen): umbral del primer disparo grande del barrido de menor ΔI que los da, mediana por archivo y luego por célula",
+   "contaminado": "dice qué células dan disparos grandes y con qué corriente: es inevitable (REPARTO §3.3)"
+  },
+  "J4": {
+   "tipo_no_verificado": true,
+   "real": 1.037,
+   "sigma_lectura": 0.139,
+   "sigma_entre": 0.519,
+   "n": 1,
+   "n_barridos": 37,
+   "IC95": [
+    0.757,
+    1.303
+   ],
+   "unidad": "mV/disparo",
+   "marca": "🟢",
+   "fuente": "salman_barridos.json, ABAF-N5, barridos con ≥ 3 disparos grandes (regla del examen)"
+  },
+  "J6": {
+   "real": 83.0,
+   "sigma_lectura": 1.4,
+   "sigma_entre": 16.0,
+   "n": 6,
+   "unidad": "Hz (Δ sobre la basal)",
+   "marca": "🟡",
+   "fuente": "S6E_full.json; σ_entre = cota del documentalista (techo gris − media)"
+  }
+ }
+}

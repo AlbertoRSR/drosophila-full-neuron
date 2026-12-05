@@ -44,7 +44,8 @@ function comparables(resultados, { distintas = [], permitirSucio = false } = {})
   const nodes = new Set(hs.map(h => h.node).filter(Boolean))
   if (nodes.size > 1) motivos.push(`versiones de Node distintas: ${[...nodes].join(', ')}`)
   // 4. código sin guardar
-  if (!permitirSucio) hs.forEach((h, q) => { const s = (h.sucio_al_ejecutar || []).filter(f => ES_BANCO(f) || /^(banco|motor2|motor3|nucleo_v6|modelos)\//.test(f))
+  const esCodigo = f => /\.(js|mjs|cjs|py|sh|json)$/.test(f) && !/^banco\/(manifiestos|resultados|registros)\//.test(f) && (ES_BANCO(f) || /^(banco|motor2|motor3|nucleo_v6|modelos)\//.test(f))
+  if (!permitirSucio) hs.forEach((h, q) => { const s = (h.sucio_al_ejecutar || []).filter(esCodigo)
     if (s.length) motivos.push(`resultado ${q}: corrió con código sin guardar (${s.slice(0, 3).join(', ')})`) })
   return { ok: motivos.length === 0, motivos, maquina: unicas.length === 1 ? unicas[0] : null, opciones }
 }

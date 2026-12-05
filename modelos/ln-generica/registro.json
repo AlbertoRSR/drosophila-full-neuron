@@ -1,0 +1,410 @@
+{
+ "_que": "Condiciones de cada registro (REPARTO.md §4). 3C, Salman y libre: calibrados por banco/m3b/examen/calibrar_registro.js (no se tocan a mano: el sello lo comprueba protocolos.js). red y sensibles: del modelador.",
+ "3C": {
+  "gSello_nS": 2,
+  "ESello_mV": 0,
+  "Ibias_pA": -107.03862186119014,
+  "I_escalon_pA": 17.27742122574324,
+  "ruido": {
+   "mediaE": 0.1116653242143298,
+   "sigmaE": 0.03722177473810993,
+   "mediaI": 0.1116653242143298,
+   "sigmaI": 0.03722177473810993,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "calibrado": true,
+  "_calibracion": {
+   "regla": "NINGUNA gSello compatible con J2 (|z| ≤ 2): la de menor |z| de J2-salto",
+   "sin_ruido": {
+    "z": {
+     "J2-V0": -1.3083248136014554,
+     "J2-salto": -1.9529074582748154,
+     "J2-meseta": -6.387766828988559
+    },
+    "Ibias_pA": -102.03862186119014,
+    "I_escalon_pA": 12.5
+   },
+   "con_ruido": {
+    "z": {
+     "J2-V0": -1.3750447849331966,
+     "J2-salto": -2.011348144974069,
+     "J2-meseta": -6.476212767184748
+    },
+    "DE_antes_sin_disparos_mV": 0.45359108663004805,
+    "objetivo_DE_mV": 1.09,
+    "semillas": [
+     9201,
+     9202,
+     9203
+    ],
+    "aviso_z": "alguna z de J2 con ruido fuera de |z| ≤ 2"
+   },
+   "ruido": {
+    "s_nS": 0.03722177473810993,
+    "calibrado": true,
+    "nota": null
+   },
+   "rejilla": [
+    {
+     "gSello_nS": 0,
+     "Ibias_pA": -0.1405305774270369,
+     "I_escalon_pA": 18.75,
+     "z": {
+      "J2-V0": -2.160031786402075,
+      "J2-salto": -2.002813950908827,
+      "J2-meseta": -6.8680327697981856
+     }
+    },
+    {
+     "gSello_nS": 0.25,
+     "Ibias_pA": -11.759998588059268,
+     "I_escalon_pA": 15.625,
+     "z": {
+      "J2-V0": -2.040791371602433,
+      "J2-salto": -1.9927797440464268,
+      "J2-meseta": -6.926486025883411
+     }
+    },
+    {
+     "gSello_nS": 0.5,
+     "Ibias_pA": -25,
+     "I_escalon_pA": 18.75,
+     "z": {
+      "J2-V0": -1.1718055708844435,
+      "J2-salto": -2.0127928418295085,
+      "J2-meseta": -6.576915570474593
+     }
+    },
+    {
+     "gSello_nS": 0.75,
+     "Ibias_pA": -36.9838115172958,
+     "I_escalon_pA": 18.75,
+     "z": {
+      "J2-V0": -1.1184757749626373,
+      "J2-salto": -2.0121857698096592,
+      "J2-meseta": -6.4996773363654
+     }
+    },
+    {
+     "gSello_nS": 1,
+     "Ibias_pA": -50.06147122287848,
+     "I_escalon_pA": 25.390625,
+     "z": {
+      "J2-V0": -1.1666989304116502,
+      "J2-salto": -1.9952978907048309,
+      "J2-meseta": -6.288895894123038
+     }
+    },
+    {
+     "gSello_nS": 1.25,
+     "Ibias_pA": -61.53896746502055,
+     "I_escalon_pA": 15.625,
+     "z": {
+      "J2-V0": -1.0842369176283062,
+      "J2-salto": -2.0238787139225822,
+      "J2-meseta": -6.541019276032512
+     }
+    },
+    {
+     "gSello_nS": 1.5,
+     "Ibias_pA": -75.55723859902349,
+     "I_escalon_pA": 18.75,
+     "z": {
+      "J2-V0": -1.2071449393702234,
+      "J2-salto": -2.0012821085864902,
+      "J2-meseta": -6.47449747220561
+     }
+    },
+    {
+     "gSello_nS": 1.75,
+     "Ibias_pA": -84.59995081850586,
+     "I_escalon_pA": 18.75,
+     "z": {
+      "J2-V0": -1.275705303837797,
+      "J2-salto": -2.013223597785092,
+      "J2-meseta": -6.464480482594424
+     }
+    },
+    {
+     "gSello_nS": 2,
+     "Ibias_pA": -102.03862186119014,
+     "I_escalon_pA": 12.5,
+     "z": {
+      "J2-V0": -1.3083248136014554,
+      "J2-salto": -1.9529074582748154,
+      "J2-meseta": -6.387766828988559
+     }
+    }
+   ],
+   "I_escalon_frente_a_50_125_pA": "solo informa (REPARTO §4)"
+  }
+ },
+ "Salman": {
+  "calibrado": true,
+  "gSello_nS": 0,
+  "ESello_mV": 0,
+  "LJP_mV": -13,
+  "Ibias_pA": -14.132094985952813,
+  "R_MOhm": 1159.0698887084557,
+  "Re_MOhm": 2.5,
+  "_calibracion": {
+   "regla_Re": "R_e mínima compatible con J1-tau (gSello 0)",
+   "aviso": null,
+   "regla_LJP": "J3-S sin valor con 0 y con −13: −13 (la corrección de la 3C)",
+   "J1": {
+    "Vpre_mV": -62.498023473127525,
+    "J1-tau": 16.12808379609518,
+    "z": 0.7941604449268556
+   },
+   "J3S": {
+    "J3-S": null,
+    "z": null,
+    "barridos_simulados": 112,
+    "empuje_mV": null
+   },
+   "z_J1tau_con_Re_0": null,
+   "por_LJP": [
+    {
+     "LJP_mV": 0,
+     "Re_MOhm": 0,
+     "gSello_nS": 0,
+     "Ibias_pA": 1015.2863621928989,
+     "R_MOhm": null,
+     "J1-tau": null,
+     "z_J1tau": null,
+     "J3S": {
+      "J3-S": null,
+      "z": null,
+      "barridos_simulados": 0,
+      "empuje_mV": null
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 2.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 7.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 10,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 12.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 15,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 17.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 20,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 22.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 25,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 27.5,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 0.25,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 0.5,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 0.75,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 1,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 1.25,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 1.5,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 1.75,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 30,
+       "gSello_nS": 2,
+       "J1-tau": null,
+       "z": null
+      }
+     ]
+    },
+    {
+     "LJP_mV": -13,
+     "Re_MOhm": 2.5,
+     "gSello_nS": 0,
+     "Ibias_pA": -14.132094985952813,
+     "R_MOhm": 1159.0698887084557,
+     "J1-tau": 16.12808379609518,
+     "z_J1tau": 0.7941604449268556,
+     "J3S": {
+      "J3-S": null,
+      "z": null,
+      "barridos_simulados": 112,
+      "empuje_mV": null
+     },
+     "rejilla": [
+      {
+       "Re_MOhm": 0,
+       "gSello_nS": 0,
+       "J1-tau": null,
+       "z": null
+      },
+      {
+       "Re_MOhm": 2.5,
+       "gSello_nS": 0,
+       "J1-tau": 16.12808379609518,
+       "z": 0.7941604449268556
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "libre": {
+  "R_MOhm": 605.5884906542091,
+  "Ibias_seki_pA": -2.724771267304331,
+  "Ibias_A3n_pA": 0,
+  "ruido_A3n": {
+   "mediaE": 0.018954174113469387,
+   "sigmaE": 0.006318058037823129,
+   "mediaI": 0.018954174113469387,
+   "sigmaI": 0.006318058037823129,
+   "tau_ms": 3,
+   "Ee": 8.9,
+   "Ei": -71
+  },
+  "ruido_A3n_calibrado": true,
+  "_calibracion": {
+   "reposo_mV": -53.444470093457916,
+   "seki": {
+    "calibrado": true
+   },
+   "A3n": {
+    "objetivo_mV": -38.944470093457916,
+    "calibrado": true
+   },
+   "ruido": {
+    "s_nS": 0.006318058037823129,
+    "DE_sin_disparos_mV": 1.3527323994588647,
+    "objetivo_DE_mV": 1.37,
+    "calibrado": true,
+    "nota": null
+   },
+   "nota": "condiciones de protocolo calibradas a un objetivo fijo: no cuentan como números libres (REPARTO §4), se declaran"
+  }
+ },
+ "red": {
+  "olor_Hz": 17.187537718914015,
+  "_calibracion": {
+   "guion": "banco/m3b/calibrar_olor.js",
+   "sha_guion": "f4e1b52c0cd7b11ad62e8152621eec6d405688d5b9f076802a34d94fc79ac487",
+   "resultado": "banco/resultados/m3b/olor_ln-generica_opc-LOCAL1_20261204-052551-597645.json",
+   "sha_resultado": "7612f5c9491fbbc32c70250f2ea83578ae697086bde790bf5f4781f113d770f2",
+   "regla": "el olor_Hz más pequeño con J6 a ≤ σ_lectura del más cercano a 83 Hz",
+   "J6_Hz": 83.20952935315589,
+   "z_J6": 0.013045739077807412,
+   "convergio": true,
+   "semillas": [
+    9301,
+    9302
+   ],
+   "maquina": "servercasa"
+  }
+ },
+ "sensibles": [],
+ "_sensibles": "pendiente: 1–2 rutas de parametros.json, las declara el modelador (REPARTO §3.3, bloque R)",
+ "no_calibrado": [],
+ "_sello": {
+  "guion": "banco/m3b/examen/calibrar_registro.js",
+  "sha_guion": "416f31d94dfa3a2099b3126171dbabb4dae6bc8aa43ebee4e6d2d44815c9dc6e",
+  "resultado": "banco/resultados/m3b/registro_ln-generica_opc-LOCAL1-TIPOmontaje_20261204-203223-0d5d7d.json",
+  "sha_resultado": "282234cd431d904a06e1203ba3a98f8f663dc2ae192977a291f08ecc1fb2f1ff",
+  "corrida": "20261204-203223-0d5d7d",
+  "maquina": "servercasa",
+  "commit": "78348d68bad9f0a48957b79795650eeb8bed7bde",
+  "sha_modelo_sin_registro": "b7af8da88908db04e804b87431be3ebddb34172e85457250dfc60f0c9601f06a",
+  "sha_calibrado": "b5793e718355b2043d5c1dc3f1d916f0fa0803985502375273367dbe1f00feba",
+  "fecha": "2026-12-04T19:33:45.087Z"
+ }
+}

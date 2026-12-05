@@ -1,0 +1,61 @@
+{
+ "_que": "Examen 3b (misión 3 bis, 0.5; matemático, 04/12/2026). Catálogo de RASGOS: qué se mide, cómo se juzga y de dónde sale cada σ. Los VALORES reales y las σ numéricas están en banco/m3b/examen/reales_ajuste.json (abierto) y datos/3b/comprobacion/matematico/reales_comprobacion.json (SELLADO); los calcula banco/m3b/examen/reales.py. Reglas: banco/m3b/examen/REPARTO.md. Juzga banco/m3b/juicio.js; decide banco/m3b/elegir.js.",
+ "regla_z": {
+  "z": "(media del modelo − real) / σ;  σ = √(σ_lectura² + σ_entre² + σ_modelo²);  σ_modelo = DE entre semillas / √n",
+  "veredicto": "|z| ≤ 2 CUMPLE · 2 < |z| ≤ 3 SIN DECIDIR · |z| > 3 FALLA",
+  "recuentos": "σ_lectura = max(1, √real)",
+  "si_no": "p = proporción de semillas que lo cumplen; CUMPLE si p ≥ umbral; FALLA si el límite superior de Wilson (95 %) < umbral; si no, SIN DECIDIR. z equivalente = 0 si cumple; si no, (umbral − p)/√(umbral(1−umbral)/n), con tope 6",
+  "pendiente": "t = media/(DE/√n) entre semillas (con DE = 0: t = +∞ si media > 0, −∞ si no). z equivalente = max(0, 4 − t): t ≥ 2 → CUMPLE; 1 ≤ t < 2 → SIN DECIDIR; t < 1 → FALLA. Una forma se juzga como pendiente, no como banda (MISION §2.1)",
+  "variabilidad": "Para cada rasgo numérico que decide: el modelo FALLA aparte («<código>-var») si su DE entre semillas > 2·√(σ_lectura² + σ_entre²). Un modelo no puede cumplir por ser ruidoso (MISION §2.1)",
+  "numero_min": "Unilateral (tamaño mínimo): z = max(0, (real − media del modelo)/σ), σ como en la regla z; sin rasgo de variabilidad",
+  "no_medible": "Si el modelo no produce la magnitud (p. ej. no dispara y el rasgo es la pendiente de su F–I): z = 2,5 (SIN DECIDIR), salvo que el rasgo diga otra cosa (REPARTO §3)",
+  "log": "Los rasgos con escala «log» se juzgan con ln(valor); sus σ son DE de ln entre células"
+ },
+ "cv_entre_una_celula": 0.5,
+ "sigma_voltaje_una_celula_mV": 4.0,
+ "rasgos": {
+  "J1-tau":   { "bloque": "ajuste", "conjunto": "Salman", "tipo": "numero", "escala": "log", "decide": true, "corrida": "S-salman", "medida": "medidas.medirAjusteSalman", "sigma_lectura": "0,1 en ln (ajuste de 1 exponencial)", "sigma_entre": "DE de ln τ_1exp entre las 16 de Salman (medida)", "nota": "τ de UNA exponencial de la carga del voltaje registrado (V + I·R_e): la componente rápida puede ser el electrodo (REPARTO §4)" },
+  "J2-V0":    { "bloque": "ajuste", "conjunto": "3C", "tipo": "numero", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirAjuste3C", "sigma_lectura": "0,16 mV (DATOS.md)", "sigma_entre": "4 mV: una célula; cota baja de las DE de umbral entre LN (Seki 2010 Tabla 1)", "nota": "además es la condición de partida: si el modelo no está a −45,3 ± 1 mV antes del escalón, la corrida B no es fiel (REPARTO §5)" },
+  "J2-salto": { "bloque": "ajuste", "conjunto": "3C", "tipo": "numero", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirAjuste3C", "sigma_lectura": "0,2 mV", "sigma_entre": "0,5·real (una célula)" },
+  "J2-meseta":{ "bloque": "ajuste", "conjunto": "3C", "tipo": "numero", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirAjuste3C", "sigma_lectura": "0,16 mV", "sigma_entre": "4 mV (una célula)", "nota": "es R8: R8 pasa a ajuste (REPARTO §3.1)" },
+  "J3-3C":    { "bloque": "ajuste", "conjunto": "3C", "tipo": "numero", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirAjuste3C", "sigma_lectura": "0,8 mV (DATOS.md)", "sigma_entre": "4 mV (una célula)" },
+  "J3-S":     { "bloque": "ajuste", "conjunto": "Salman", "tipo": "numero", "decide": true, "corrida": "S-salman", "medida": "medidas.medirAjusteSalman", "sigma_lectura": "1 mV (regla de umbral a 5 kHz)", "sigma_entre": "DE entre las 4 células de disparos grandes (medida)", "nota": "escala del archivo: el modelo resta su LJP declarado (0 o −13) y suma I·R_e" },
+  "J4":       { "bloque": "ajuste", "conjunto": "Salman", "tipo": "numero", "decide": true, "corrida": "S-salman", "medida": "medidas.medirAjusteSalman", "sigma_lectura": "IC del remuestreo de barridos /3,92", "sigma_entre": "0,5·real (una célula, a propósito: MISION J4)" },
+  "J6":       { "bloque": "ajuste", "conjunto": "S6E", "tipo": "numero", "decide": true, "corrida": "A-red", "medida": "medidas.medirAjusteRed", "sigma_lectura": "1,4 Hz", "sigma_entre": "16 Hz: cota del documentalista (techo gris − media; n = 6)", "nota": "solo una escala (MISION J6)" },
+
+  "R1":  { "bloque": "B", "tipo": "si_no", "umbral": 0.95, "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "exige": "0 disparos en los 2,02 s antes del escalón" },
+  "R3":  { "bloque": "B", "tipo": "numero", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "sigma_lectura": "0,029 s (pluma)", "sigma_entre": "0,5·real (una célula)", "nota": "sin disparos en el escalón: latencia = duración del escalón (censurada)" },
+  "R4":  { "bloque": "B", "tipo": "numero", "recuento": true, "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "sigma_lectura": "max(1, √real)", "sigma_entre": "0,5·real (una célula)" },
+  "R5":  { "bloque": "B", "tipo": "numero", "recuento": true, "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "sigma_lectura": "max(1, √real)", "sigma_entre": "0,5·real (una célula)", "exige": "disparos en la 2.ª mitad del escalón" },
+  "R7":  { "bloque": "B", "tipo": "si_no", "umbral": 0.5, "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "exige": "último disparo en el último 25 % y ≥ 2 en la 2.ª mitad, en ≥ 50 % de las semillas (la célula real lo hace; una sola célula: mi juicio)" },
+  "R9":  { "bloque": "B", "tipo": "pendiente", "decide": true, "corrida": "B-3c-5977", "medida": "medidas.medirB", "exige": "tasa durante − tasa antes > 0, con t ≥ 2 entre semillas" },
+  "R6":  { "bloque": "B", "tipo": "informa", "corrida": "B-3c-5977", "medida": "medidas.medirB", "nota": "altura del disparo: solo informa mientras no se sepa la corriente (MISION)" },
+  "B3s": { "bloque": "B", "tipo": "informa", "corrida": "B-3c-3000", "medida": "medidas.medirB", "nota": "lo mismo con el escalón de 3 s de la leyenda: solo informa" },
+
+  "S-pend": { "bloque": "S", "tipo": "numero", "decide": true, "corrida": "S-salman", "medida": "medidas.medirS", "sigma_lectura": "0", "sigma_entre": "DE entre las células de SU clase (grandes n = 3 sin ABAF-N5, cuya F–I se vio; pequeños n = 3; medida)", "nota": "pendiente de la F–I (Hz por mV de empuje pasivo) por encima de la reobase, comparada con las células reales de la misma clase que el modelo. Si el modelo no dispara: no medible (z = 2,5)" },
+  "S-reobase": { "bloque": "S", "tipo": "informa", "corrida": "S-salman", "medida": "medidas.medirS", "nota": "CONTAMINADO (REPARTO §3.3): la reobase de las células que disparan está en ajuste (J3-S)" },
+  "S-clase": { "bloque": "S", "tipo": "informa", "corrida": "S-salman", "medida": "medidas.medirS", "nota": "CONTAMINADO: qué fracción dispara y con qué clase se ha leído fuera del sellado" },
+  "S-rebote": { "bloque": "S", "tipo": "informa", "corrida": "S-salman", "medida": "medidas.medirS", "nota": "CONTAMINADO y sin poder de decisión (0,5 s desde −60 pA)" },
+  "S-umbral-previo": { "bloque": "S", "tipo": "informa", "nota": "CONTAMINADO; depende de la clase y de la historia de disparos" },
+  "S-FI-R": { "bloque": "S", "tipo": "informa", "nota": "CONTAMINADO; y lo da cualquier modelo óhmico" },
+
+  "N1-mV": { "bloque": "N", "tipo": "numero", "decide": true, "corrida": "N-nagel", "medida": "medidas.medirNagel", "sigma_lectura": "0,3 mV/década (lectura de figura)", "sigma_entre": "DE entre las 8 LN de Nagel y Wilson 2016 (medida)", "nota": "pendiente del rebote (mV) frente a log10 de la duración: LN GH298, no Full" },
+  "N1-Hz": { "bloque": "N", "tipo": "numero", "decide": true, "corrida": "N-nagel", "medida": "medidas.medirNagel", "sigma_lectura": "0,3 Hz/década", "sigma_entre": "DE entre las 8 LN (medida)" },
+  "N2-adapt": { "bloque": "N", "tipo": "numero", "decide": true, "corrida": "N-seki", "medida": "medidas.medirSeki", "sigma_lectura": "0", "sigma_entre": "√(media de las DE dentro de clase² + DE entre las medias de las 4 clases²), Seki 2010 Tabla 1", "nota": "cerebro aislado; LN no Full. Si el modelo no llega a > 5 disparos en 1 s: no medible" },
+  "N2-semianchura": { "bloque": "N", "tipo": "informa", "corrida": "N-seki", "medida": "medidas.medirSeki", "nota": "v2: SOLO INFORMA para todos (REPARTO §3.3): en un modelo con disparo de plantilla o periodo refractario elegido mide esa elección, no la célula; y Seki 2010 no se puede usar para fijar anchuras ni tref" },
+  "N2-acomod": { "bloque": "N", "tipo": "informa", "nota": "acomodación de la amplitud: informa" },
+
+  "A1":   { "bloque": "A", "tipo": "si_no", "umbral": 0.95, "por_full": true, "decide": true, "corrida": "A-red", "medida": "medidas.medirA", "exige": "cada Full ≤ 1 disparo/s en los 2 s de reposo" },
+  "A2r":  { "bloque": "A", "tipo": "si_no", "umbral": 0.90, "por_full": true, "decide": true, "corrida": "A-red", "medida": "medidas.medirA", "exige": "cada Full con pico (Hanning 150 ms) ≥ 20 Hz en el olor X4 (10⁻²)" },
+  "A2g":  { "bloque": "A", "tipo": "pendiente", "por_full": true, "decide": true, "corrida": "A-red", "medida": "medidas.medirA", "exige": "cada Full: pendiente del pico frente a log10(concentración) (10⁻⁶, 10⁻⁴, 10⁻²) con t ≥ 2. Una ráfaga fija falla" },
+  "A2gT": { "bloque": "A", "tipo": "numero_min", "por_full": true, "decide": true, "corrida": "A-red", "medida": "medidas.medirA", "sigma_lectura": "√2·0,084 mV / pico medio a 10⁻² (lectura de la 2D)", "sigma_entre": "DE de G entre las 6 Full de la Fig. 2D con los tres puntos", "exige": "TAMAÑO de la gradación: G = (Δpico(10⁻²) − Δpico(10⁻⁶)) / Δpico(10⁻²), Δ = pico − tasa de reposo; unilateral: z = max(0, (G_real − G_modelo)/σ). Razón: cerca del umbral la tasa es una función convexa del voltaje, así que su ganancia relativa no puede ser menor que la del voltaje (2D, en mV). Una ráfaga casi fija falla" },
+  "A3n":  { "bloque": "A", "tipo": "si_no", "umbral": 0.5, "decide": true, "corrida": "A3n", "medida": "medidas.medirA3n", "exige": "≥ 1 disparo en los últimos 4 s, ≤ 10 Hz de media, sucesos sueltos (≤ 3 disparos por suceso; suceso = disparos a < 50 ms) e irregulares (CV de los intervalos entre sucesos ≥ 0,5; Poisson 1, reloj ≈ 0; con < 4 sucesos no se exige), en ≥ 50 % de las semillas (M3B-22; umbrales por teoría, sin mirar disparos)" },
+  "A2cel":{ "bloque": "A", "tipo": "informa", "nota": "la Full que recibe menos entrada responde algo menos" },
+  "A2-2D":{ "bloque": "A", "tipo": "informa", "nota": "Fig. 2D en mV: se enseña frente a los picos del modelo" },
+
+  "R-A1":  { "bloque": "R", "tipo": "si_no", "umbral": 1.0, "decide": true, "corrida": "robustez", "nota": "en cada variante (±10 % de los parámetros sensibles, ±15 % de la entrada), las 4 Full y todas las semillas cumplen A1" },
+  "R-A2r": { "bloque": "R", "tipo": "si_no", "umbral": 0.66, "decide": true, "corrida": "robustez", "nota": "en cada variante, proporción de (Full × semilla) con pico ≥ 20 Hz" },
+  "R-A2g": { "bloque": "R", "tipo": "si_no", "umbral": 1.0, "decide": true, "corrida": "robustez", "nota": "en cada variante, cada Full con pendiente media > 0" },
+  "R-int": { "bloque": "R", "tipo": "elasticidad", "decide": true, "corrida": "robustez", "nota": "por cada par (+, −): e = ln((y₊+1)/(y₋+1)) / ln(f₊/f₋), y = disparos medios en el X4 (Full y semillas). z equivalente = 3·|e|/5: |e| > 5 (p. ej. de 2 a 40 disparos con ±10 %) FALLA: es un interruptor" }
+ }
+}

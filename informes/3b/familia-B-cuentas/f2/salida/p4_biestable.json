@@ -1,0 +1,73 @@
+{
+ "guion": "informes/3b/familia-B-cuentas/f2/p4_biestable.js",
+ "maquina": "servercasa",
+ "fecha": "2026-12-04T10:29:52.749Z",
+ "corridas_x_semilla_cola": 0,
+ "modelos": {
+  "modelos/full-B-sinJ4": [
+   {
+    "I_pA": 25,
+    "desde_reposo_Hz": 0,
+    "desde_punto_fijo_Hz": 0,
+    "V_soma_punto_fijo": -27.69,
+    "h": 0.1157,
+    "s": 0.0853,
+    "vmax_sin_disparo": -27.3
+   },
+   {
+    "I_pA": 30,
+    "desde_reposo_Hz": 8,
+    "desde_punto_fijo_Hz": 0,
+    "V_soma_punto_fijo": -24.1,
+    "h": 0.0674,
+    "s": 0.0617,
+    "vmax_sin_disparo": -23.5
+   },
+   {
+    "I_pA": 32,
+    "desde_reposo_Hz": 35.5,
+    "desde_punto_fijo_Hz": 0,
+    "V_soma_punto_fijo": -22.62,
+    "h": 0.0535,
+    "s": 0.055,
+    "vmax_sin_disparo": -21.9
+   },
+   {
+    "I_pA": 35,
+    "desde_reposo_Hz": 66.5,
+    "desde_punto_fijo_Hz": 0,
+    "V_soma_punto_fijo": -20.34,
+    "h": 0.0373,
+    "s": 0.0472,
+    "vmax_sin_disparo": -19.2
+   },
+   {
+    "I_pA": 40,
+    "desde_reposo_Hz": 96.5,
+    "desde_punto_fijo_Hz": 0,
+    "V_soma_punto_fijo": 20,
+    "h": 0.0321,
+    "s": 0.0654,
+    "vmax_sin_disparo": 34441630.3
+   },
+   {
+    "I_pA": 60,
+    "desde_reposo_Hz": 166.5,
+    "desde_punto_fijo_Hz": 138.5,
+    "V_soma_punto_fijo": 20,
+    "h": 0.0383,
+    "s": 0.1747,
+    "vmax_sin_disparo": 895525519.7
+   },
+   {
+    "I_pA": 120,
+    "desde_reposo_Hz": 269,
+    "desde_punto_fijo_Hz": 260.5,
+    "V_soma_punto_fijo": 20,
+    "h": 0.0417,
+    "s": 0.3384,
+    "vmax_sin_disparo": 250610323.7
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "g_c_nS": 16}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "g_c_nS": 64}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "g_c_nS": 100}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "Cm_uF_cm2": 0.8}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "Cm_uF_cm2": 1.5}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "Cm_uF_cm2": 2.6}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "E_Na_mV": 55}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "E_Na_mV": 85}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "E_Na_mV": 113}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "dVdt_disparo_mV_ms": 10}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "dVdt_disparo_mV_ms": 40}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "V_r_mV": -60}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "V_r_mV": -40}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "w_espiga_ms": 0.5}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "w_espiga_ms": 2.0}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "V_espiga_mV": 0}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "V_espiga_mV": 40}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "tau_Na_escala": 0.7142857142857143}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "tau_Na_escala": 1.4}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "w_a": 0.59, "w_b": 0.41000000000000003}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 500, "tau_lenta_rec_b_ms": 7100}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 450}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 2.5, "gNa_nS": 550}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 1.25, "gNa_nS": 500}
+{"p_persistente": 0, "tau_m_ms": 20, "dVNa_mV": 3.75, "gNa_nS": 500}
+{"p_persistente": 0, "tau_m_ms": 17.5, "dVNa_mV": 2.5, "gNa_nS": 500}
+{"p_persistente": 0, "tau_m_ms": 22.5, "dVNa_mV": 2.5, "gNa_nS": 500}

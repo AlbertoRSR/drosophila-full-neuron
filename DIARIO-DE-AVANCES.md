@@ -56,4 +56,18 @@ Un auditor y seis jueces, entre ellos un **teórico de sistemas dinámicos** nue
 - **El examen se escribe antes:** unos datos sirven para ajustar y otros, que nadie mira hasta el final, para comprobar. Se exige que la respuesta crezca con la intensidad del olor y que el acierto no dependa de un solo número.
 - Alberto escribe a varios laboratorios para pedir los datos que faltan.
 
+## 04/12 · El torneo: ningún modelo gana
+
+- **Antes del torneo**, el candidato biofísico (A) resultó tener unos 10–11 números libres, más del tope de 8. El equipo lo reconoció en un informe, dos jueces externos lo revisaron y Alberto decidió que corriera **fuera de concurso**.
+- Al contar a los otros dos con el mismo cuidado, **B y C también pasaban de 8** (10 y 13).
+- **El torneo se hizo completo:** 318 simulaciones con semillas nuevas, comparando con datos que nadie había mirado.
+- **Resultado: no hay ganador.** Ningún modelo cumple la regla de los números libres, y ninguno reproduce la Full: los cinco fallan la Fig. 3C, la respuesta al olor en la red y la robustez. El más cercano es el reducido (B), pero dispara una ráfaga y se calla.
+- **La conclusión es un dato que falta, no un modelo mejor:** con lo publicado no se puede fijar la Full. Hacen falta medidas de la propia célula: cómo funciona su canal de sodio (lo más importante), su potasio, la capacidad de su membrana y la temperatura de los registros. El juez biofísico apunta además que el sodio usado (medido en ovocitos de rana) y su posición en el cuerpo de la célula son el fallo principal de los modelos de canales.
+- El equipo entrega su informe final en PDF (31 páginas) y **se para** hasta conseguir esos datos.
+
+## 05/12 · En pausa, buscando datos
+
+- La misión 3 bis queda cerrada. No se cambia la Full de la red.
+- Se pedirán al laboratorio de Wilson las medidas del sodio de la Full o de otras neuronas locales, si existen.
+
 *(continúa…)*

@@ -1,0 +1,191 @@
+{
+ "_que": "Números del candidato A2 de la familia A (full-A2, M3B-23): full-A con un solo cambio, el supuesto del reposo. E_fuga ya no se fija con J2-V0 («3C sin sostén»), sino con el reposo libre de Salman. Todo lo demás, igual que full-A y por las mismas reglas (cuentas/calibrar_a2.jsonl).",
+ "valores": {
+  "areas_um2": [
+   6413.7,
+   17811.1,
+   20560.2,
+   14686.0
+  ],
+  "g_axial_nS": [
+   94.886,
+   4.906,
+   0.942
+  ],
+  "Rm_kohm_cm2": 26.0,
+  "Cm_uF_cm2": 1.0,
+  "E_fuga_mV": -64.6,
+  "sitio_Na": "soma",
+  "gNa_nS": 200.0,
+  "gKdr_nS": 150.0,
+  "E_Na_mV": 70.0,
+  "E_K_mV": -98.0,
+  "Na": {
+   "variante": "DmNav22",
+   "act_V12": -26.7,
+   "act_k": 5.8,
+   "inr_V12": -40.7,
+   "inr_k": 4.8,
+   "inl_V12": -49.2,
+   "inl_k": 3.7,
+   "p_persistente": 0.1,
+   "tau_m_min": 0.05,
+   "tau_m_amp": 0.3,
+   "tau_m_V": -35.0,
+   "tau_m_ancho": 20.0,
+   "tau_h": {
+    "c": 0.9269,
+    "d": 14.1049,
+    "Vp": -43.2,
+    "k1": 5.242,
+    "k2": 10.596
+   },
+   "tau_s_hip": 230.0,
+   "tau_s_dep": 3580.0
+  },
+  "Kdr": {
+   "act_V12": -10.0,
+   "act_k": 9.0,
+   "tau_n_min": 1.0,
+   "tau_n_amp": 4.0,
+   "tau_n_V": -20.0,
+   "tau_n_ancho": 25.0
+  },
+  "escala_tau_Na": 1.0,
+  "escala_tau_K": 1.0,
+  "umbral_disparo_mV": -20.0,
+  "rearme_mV": -35.0,
+  "dtSub_ms": 0.0025,
+  "gA_nS": 0.0,
+  "KA": {
+   "act_V12": -20.3,
+   "act_k": 9.0,
+   "inact_V12": -72.9,
+   "inact_k": 6.0,
+   "tau_a_ms": 1.0,
+   "tau_b_dep_ms": 37.0,
+   "tau_b_hip_ms": 109.0
+  }
+ },
+ "origen": {
+  "areas_um2": "🟢 árbol de FlyWire de la Full 7178 (descargas/geometria/720575940609282825.swc), área escalada a la malla (neuronas_fusion.csv.gz); grupos por área acumulada: soma+neurita+tronco (0–10 %), 10–40 %, 40–75 %, 75–100 % (cuentas/reducido.py, CORTES=0.02,0.10,0.40,0.75; los 3 primeros fundidos por ser isopotenciales)",
+  "g_axial_nS": "⚪ calibrado a la respuesta del ÁRBOL en el soma (no a datos de la Full): cuentas/salida/reducido_6c.json, Ri = 200 Ω·cm",
+  "Rm_kohm_cm2": "⚪ calibrado: forma pasiva de la 3C (J2-salto/J2-meseta, ajuste) con gSello 0 → 26 (z ≈ 0); dentro de PN (Gouwens y Wilson 2009: Rm·Cm 17–31 ms). cuentas/salida/ajuste/pasivo3c_Rm*.json",
+  "Cm_uF_cm2": "⚪ de origen 🟢: Gouwens y Wilson 2009 Tabla 1 (0,8–2,6); fijado en 1 (no identificable sin la corriente real)",
+  "E_fuga_mV": "⚪ calibrado: la que deja el reposo estacionario ESTABLE más cerca del reposo libre de Salman (datos/3b/ajuste/salman_reposo_libre.json: −44,25 mV del archivo → −57,25 con LJP −13 supuesto; σ entre células 17 mV; ⚪ de uso: tipo no verificado, LJP supuesto, corriente 0 no comprobable). Resultado: −64,6 mV → reposo −58,9 (z ≈ −0,1), al borde de un pliegue (autovalor −0,002/ms; con −64,4 ya es inestable). El dato apenas la fija (σ 17 mV).",
+  "sitio_Na": "elección discreta: bloque del soma (variante b ≡ c del plan: soma, neurita y tronco son isopotenciales en el árbol). La variante uniforme (a) se probó y se descartó (umbral no sube, reposo inestable)",
+  "gNa_nS": "⚪ calibrado con J3-S, reajustado con el E_fuga de A2: mínimo |z| otra vez en 200 nS (cuentas/calibrar_a2.jsonl)",
+  "gKdr_nS": "⚪ regla física (calibración declarada): el mínimo de la rejilla que repolariza el disparo por debajo de −40 mV en ≤ 5 ms con E_fuga en su margen",
+  "E_Na_mV": "⚪ de origen 🟢: baño ≈ 130 mM Na⁺, interior 5–15 mM (biólogo) → +70; margen +55…+113",
+  "E_K_mV": "🟢 calculado: K⁺ 3 mM fuera, ≈ 141 mM en la pipeta (Barth-Maron 2023), kT/e 25,4 → −98; coincide con −97 de Gouwens y Wilson 2009",
+  "Na": "⚪ de origen 🟢: variante DmNav22 de Wang 2013 Tabla 1 (elegida por la regla frente a O'Dowd 1988: 1,95; cuenta como elección discreta); cinéticas de DmNav9-1 (Wang Fig. 5B/5D, prestadas; cuentas/salida/canales.json; error máximo 36 % a −50 mV, donde entrada y recuperación chocan: se prioriza Wang y O'Dowd 4,6 ms a −70 va a la sensibilidad); persistente 10 % (Wang Fig. 2A, de DmNav9-1; margen 0–14 %); τ_m ⚪ sin dato; inactivación lenta s: s∞ de DmNav22, τ_s de 0,23 s (Tabla 2, 81 %) a 3,58 s (Tabla S1), unidades en s (biólogo); componente de 5,1 s (19 %) fuera",
+  "Kdr": "⚪ de origen 🟢: Shab, V½ = −10 mV (margen −14…−6): Peng y Wu 2007 Tabla 2, neuronas T4 silvestres «mostly Shab» (CORRECCIÓN del veto P7 del biólogo, firma-biologo-A-f2.md; la v1 usaba −15, de la IP de pico, que no vale); k 9, n⁴ y τ_n 1–5 ms ⚪ sin dato",
+  "KA": "⚪ de origen 🟢: par de Groschner 2018 (−20,3 / −72,9; τ_b 37 ms) firmado; PROBADO Y NO ENTRA (gA_nS = 0): no mejora J3-S (ΔΣz² ≈ 0 < 2,5). cuentas/salida/ka_*.jsonl",
+  "umbral_disparo_mV": "numérico: cruce de −20 mV en el soma para contar disparos (contrato)",
+  "rearme_mV": "numérico",
+  "dtSub_ms": "numérico (no es de la célula): 0,0025 ms. El reposo de A2 está al borde de un pliegue y el esquema (Euler implícito + Rush-Larsen) es de primer orden; con 0,025 el paso a la mitad oficial daba 1,96 mV. Réplica local: 0,025 → 1,96; 0,01 → 0,84; 0,005 → 0,42; 0,0025 → 0,21 mV (informes/3b/familia-A-cuentas/paso_mitad_local.js)",
+  "escala_tau_Na": "sensibilidad de temperatura ×/÷1,4 (biólogo, Q2); 1 por defecto",
+  "escala_tau_K": "ídem",
+  "ajustado_con_detalle": {
+   "Rm_kohm_cm2": "J2-salto/J2-meseta (forma pasiva de la 3C)",
+   "E_fuga_mV": "Salman reposo libre (datos/3b/ajuste/salman_reposo_libre.json; −57,25 mV con LJP −13; σ 17 mV)",
+   "gNa_nS": "J3-S (Salman, tipo no verificado)",
+   "gKdr_nS": "regla física (sin dato)",
+   "variante": "J5 (O'Dowd 1988 frente a Wang 2013 Tabla 1)",
+   "sitio_Na": "J3-S y estabilidad (autovalores) en el sostén de Salman",
+   "fuentes_de_ajuste_usadas": [
+    "J1-tau",
+    "J2-V0",
+    "J2-salto",
+    "J2-meseta",
+    "J3-3C (cota)",
+    "J3-S",
+    "J4 (comprobación interna; no fija ninguna pieza)",
+    "J5",
+    "J6 (escala del olor y Σz²)",
+    "Salman reposo libre"
+   ],
+   "no_usadas": [
+    "Seki 2010",
+    "Nagel y Wilson 2016",
+    "cualquier dato de comprobación (B, S, N, A, R)"
+   ],
+   "J6": "solo escala del olor (calibrar_olor) y en la Σz² de ajuste (M3B-23)"
+  }
+ },
+ "uso": {
+  "*": "⚪: todos los canales vienen de otras preparaciones (ovocito, cultivo, células de Kenyon); la Full no tiene ningún canal medido",
+  "geometria": "la de la Full 7178 para las 4 Full de la red (las otras 3 dan R a ±25 %: cuentas/salida/pasivo_arbol.json)",
+  "entradas": "electrodo y sello en el bloque del soma; sinápticas, ruido y unión eléctrica en los 3 compartimentos de árbol según su área"
+ },
+ "numeros_libres": {
+  "n": 11,
+  "cuales": [
+   "Rm_kohm_cm2 (J2, forma pasiva)",
+   "E_fuga_mV (reposo libre de Salman, M3B-23)",
+   "gNa_nS (J3-S)",
+   "gKdr_nS (regla física; se cuenta)",
+   "variante de Para DmNav22 (elección discreta con O'Dowd, M3B-06 opción c)",
+   "sitio_Na = bloque del soma (elección discreta tomada mirando J3-S y la estabilidad en el sostén de Salman; matemático)",
+   "Kdr act_V12 (por sensibilidad, M3B-20)",
+   "Kdr act_k (por sensibilidad)",
+   "Kdr tau_n (por sensibilidad)",
+   "Cm_uF_cm2 (por sensibilidad)",
+   "escala_tau_Na (por sensibilidad)"
+  ],
+  "no_cuentan": [
+   "reducido de 4 compartimentos: regla fijada antes de mirar disparos (plan-A §6)",
+   "gA_nS = 0: la pieza no entró"
+  ],
+  "depende_de_J4": [],
+  "nota": "sin piezas añadidas solo por J4: la inactivación lenta es parte del canal de Wang; J4 se cumple con y sin ella (control)",
+  "sensibles": [
+   "gKdr_nS",
+   "gNa_nS"
+  ],
+  "firma_matematico": "pendiente para A2: mismas reglas que full-A (M3B-20: 6 + 5 por sensibilidad = 11); cambia solo el dato que fija E_fuga, que no suma ni resta (matemático, 04/12)",
+  "condicion_margenes": {
+   "resultado": "NO SUPERADA en parte (informes/3b/familia-A-cuentas/sens_reajuste.jsonl y sens_margenes.jsonl; familia-A.md §8)",
+   "robustos_dz_menor_1": [
+    "p_persistente 0–0,14",
+    "E_Na 55–113",
+    "Ri 100–300",
+    "Cm 0,8",
+    "τ_Na ×1,4"
+   ],
+   "dependen": [
+    "Kdr act_k (5: J2-V0 +1,9; 12: sin solución)",
+    "Kdr act_V12 (−14: sin solución)",
+    "Cm (2,6: sin solución)",
+    "τ_n del Kdr (×2: sin solución; ÷2: J4 no medible)",
+    "τ_Na ÷1,4 (J4 no medible)"
+   ],
+   "recuento_si_cuentan": "6 + Kdr k + Kdr V½ + τ_n + Cm = 10 > tope 8 → por MISION §2.6 sería una calibración, no un modelo validado (T4 del plan). Lo decide el matemático."
+  },
+  "ajustado_con": [
+   "J1-tau",
+   "J2-V0",
+   "J2-salto",
+   "J2-meseta",
+   "J3-3C",
+   "J3-S",
+   "J4",
+   "J6"
+  ]
+ },
+ "ajustado_con": [
+  "J1-tau",
+  "J2-V0",
+  "J2-salto",
+  "J2-meseta",
+  "J3-3C",
+  "J3-S",
+  "J4",
+  "J6"
+ ],
+ "depende_de_J4": [],
+ "sensibles": [
+  "gKdr_nS",
+  "gNa_nS"
+ ]
+}

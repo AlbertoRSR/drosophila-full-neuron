@@ -1,0 +1,3 @@
+{"K_inact_tau_ms":400}
+{"K_inact_tau_ms":1000}
+{"K_inact_tau_ms":1000,"K_inact_V12_mV":-40}

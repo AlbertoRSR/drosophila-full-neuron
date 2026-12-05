@@ -1,0 +1,10 @@
+E_K = -97.6 mV
+V½ -19 k 8: gK mínima para curva monótona en −70…−38 mV = 34 nS  (n∞(−45) = 0.037, corriente K a −45 = 67 pA)
+V½ -19 k 12: gK mínima para curva monótona en −70…−38 mV = 16 nS  (n∞(−45) = 0.103, corriente K a −45 = 87 pA)
+V½ -19 k 16: gK mínima para curva monótona en −70…−38 mV = 12 nS  (n∞(−45) = 0.165, corriente K a −45 = 104 pA)
+V½ -15 k 8: gK mínima para curva monótona en −70…−38 mV = 56 nS  (n∞(−45) = 0.023, corriente K a −45 = 68 pA)
+V½ -15 k 12: gK mínima para curva monótona en −70…−38 mV = 22 nS  (n∞(−45) = 0.076, corriente K a −45 = 88 pA)
+V½ -15 k 16: gK mínima para curva monótona en −70…−38 mV = 16 nS  (n∞(−45) = 0.133, corriente K a −45 = 112 pA)
+V½ -11 k 8: gK mínima para curva monótona en −70…−38 mV = 90 nS  (n∞(−45) = 0.014, corriente K a −45 = 67 pA)
+V½ -11 k 12: gK mínima para curva monótona en −70…−38 mV = 28 nS  (n∞(−45) = 0.056, corriente K a −45 = 82 pA)
+V½ -11 k 16: gK mínima para curva monótona en −70…−38 mV = 18 nS  (n∞(−45) = 0.107, corriente K a −45 = 101 pA)

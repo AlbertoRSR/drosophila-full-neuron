@@ -1,0 +1,9 @@
+Prueba de paso a la mitad de full-C2 (el estímulo de banco/m3b/pruebas/numericas.js), RMS del voltaje entre pasos sucesivos (dt, dt/2, dt/4, dt/8)
+esquema VIEJO (soma y árbol por separado), dtSub 0,025:            disparos 0 0 0 0 | RMS 6,71 / 4,41 / 1,13 mV   (falla)
+esquema NUEVO (acoplado, implícito + corrección), dtSub 0,025:     disparos 0 0 0 0 | RMS 1,16 / 1,00 / 0,62 mV
+esquema NUEVO, dtSub 0,0125:                                       RMS 1,00 / 0,62 / 0,34 mV
+esquema NUEVO, dtSub 0,00625:                                      RMS 0,62 / 0,34 / 0,17 mV
+esquema NUEVO, dtSub 0,003125 (el del candidato):                  RMS 0,34 / 0,17 / 0,09 mV  (pasa: < 0,5)
+variante descartada (compuertas con el V del punto medio):          RMS 7,43 / 5,17 / 3,50 mV
+C1 v2 (modelos/full-C, esquema viejo), dtSub 0,025:                 disparos 2 3 3 3 | RMS 4,02 / 0,03 / 0,48 mV   (probablemente falla)
+z de ajuste de C2 con el esquema nuevo: dtSub 0,003125 → Σz² 4,84; 0,0015625 → 4,70; |Δz| < 0,05 en todos los rasgos (banco ligero)

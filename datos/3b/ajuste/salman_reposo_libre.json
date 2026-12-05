@@ -1,0 +1,472 @@
+{
+ "dato": "Reposo libre (sostén 0) de las Full de Salman: mediana del voltaje sin ráfagas",
+ "fuente": "ABF en bruto de Salman, protocolo «Opto_odor_stim_new» (sostén 0 en la cabecera); canal «10_Vm»",
+ "guion": "datos/3b/guiones/salman_reposo_libre.py",
+ "marca": "🟢 de origen, ⚪ de uso: tipo no verificado (M3B-13 c); LJP −13 mV supuesto (no aplicado aquí: mV del archivo); corriente 0 no comprobable (no hay canal de corriente fiable)",
+ "valor_mV_sin_corregir_LJP": -44.25,
+ "sigma_entre_celulas_mV": 17.02,
+ "valor_mV_con_LJP_-13_supuesto": -57.25,
+ "entre_celulas": {
+  "n_celulas": 17,
+  "mediana_mV": -44.25,
+  "media_mV": -44.08,
+  "DE_entre_celulas_mV": 17.02,
+  "min": -67.23,
+  "max": -6.62
+ },
+ "por_celula_mV": {
+  "5HT-N1": -34.42,
+  "5HT-N10": -52.34,
+  "5HT-N2": -15.62,
+  "5HT-N3": -42.57,
+  "5HT-N4": -67.23,
+  "5HT-N5": -6.62,
+  "5HT-N6": -36.01,
+  "5HT-N7": -59.27,
+  "5HT-N8": -43.7,
+  "5HT-N9": -57.5,
+  "ABAF-N1": -30.33,
+  "ABAF-N2": -63.08,
+  "ABAF-N4": -57.56,
+  "ABAF-N5": -44.25,
+  "ABAF-N6": -53.8,
+  "ABAF-N7": -56.92,
+  "ABAF-N8": -28.17
+ },
+ "variante_canal_Im_scaled": {
+  "entre_celulas": {
+   "n_celulas": 17,
+   "mediana_mV": -39.98,
+   "media_mV": -36.81,
+   "DE_entre_celulas_mV": 18.53,
+   "min": -62.56,
+   "max": -0.54
+  },
+  "por_celula_mV": {
+   "5HT-N1": -32.65,
+   "5HT-N10": -48.83,
+   "5HT-N2": -14.37,
+   "5HT-N3": -39.98,
+   "5HT-N4": -62.56,
+   "5HT-N5": -7.02,
+   "5HT-N6": -33.87,
+   "5HT-N7": -55.54,
+   "5HT-N8": -20.45,
+   "5HT-N9": -53.71,
+   "ABAF-N1": -28.69,
+   "ABAF-N2": -57.86,
+   "ABAF-N4": -0.54,
+   "ABAF-N5": -40.52,
+   "ABAF-N6": -49.25,
+   "ABAF-N7": -53.1,
+   "ABAF-N8": -26.86
+  },
+  "nota": "el canal 0 (rotulado pA) da otro nivel; no se usa. Diferencia con 10_Vm por célula en el JSON"
+ },
+ "por_archivo": [
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N1/Pre 5HT/24527010.abf",
+   "celula": "5HT-N1",
+   "dur_s": 41.33,
+   "10_Vm": {
+    "mediana_mV": -34.42,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -32.65,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N10 Plus 5HT/Pre 5HT/23d18020.abf",
+   "celula": "5HT-N10",
+   "dur_s": 24.91,
+   "10_Vm": {
+    "mediana_mV": -52.34,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -48.83,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N2/Pre 5hT/24528007.abf",
+   "celula": "5HT-N2",
+   "dur_s": 39.79,
+   "10_Vm": {
+    "mediana_mV": -15.62,
+    "fraccion_tapada": 0.159
+   },
+   "Im_scaled": {
+    "mediana_mV": -14.37,
+    "fraccion_tapada": 0.131
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N3/Pre/24529000.abf",
+   "celula": "5HT-N3",
+   "dur_s": 131.24,
+   "10_Vm": {
+    "mediana_mV": -42.57,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -39.98,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N4/Pre/24529025.abf",
+   "celula": "5HT-N4",
+   "dur_s": 102.59,
+   "10_Vm": {
+    "mediana_mV": -67.23,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -62.56,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N5/Pre/24604001.abf",
+   "celula": "5HT-N5",
+   "dur_s": 24.61,
+   "10_Vm": {
+    "mediana_mV": -6.44,
+    "fraccion_tapada": 0.255
+   },
+   "Im_scaled": {
+    "mediana_mV": -7.02,
+    "fraccion_tapada": 0.056
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N5/Pre/24604002.abf",
+   "celula": "5HT-N5",
+   "dur_s": 6.84,
+   "10_Vm": {
+    "mediana_mV": -90.61,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -83.92,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N6/Pre/24625001.abf",
+   "celula": "5HT-N6",
+   "dur_s": 46.78,
+   "10_Vm": {
+    "mediana_mV": -36.01,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -33.87,
+    "fraccion_tapada": 0.003
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N7/Pre/24625017.abf",
+   "celula": "5HT-N7",
+   "dur_s": 13.98,
+   "10_Vm": {
+    "mediana_mV": -59.27,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -55.54,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N8/Pre/24625037.abf",
+   "celula": "5HT-N8",
+   "dur_s": 206.72,
+   "10_Vm": {
+    "mediana_mV": -43.7,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -20.45,
+    "fraccion_tapada": 0.001
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N9 Plus 5HT/Pre 5HT/23d18000.abf",
+   "celula": "5HT-N9",
+   "dur_s": 16.07,
+   "10_Vm": {
+    "mediana_mV": -57.5,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -53.71,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N1/23918041Actual ABAF.abf",
+   "celula": "ABAF-N1",
+   "dur_s": 29.75,
+   "10_Vm": {
+    "mediana_mV": -30.33,
+    "fraccion_tapada": 0.004
+   },
+   "Im_scaled": {
+    "mediana_mV": -28.99,
+    "fraccion_tapada": 0.008
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N1/Spikey.abf",
+   "celula": "ABAF-N1",
+   "dur_s": 29.75,
+   "10_Vm": {
+    "mediana_mV": -30.3,
+    "fraccion_tapada": 0.004
+   },
+   "Im_scaled": {
+    "mediana_mV": -28.69,
+    "fraccion_tapada": 0.008
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919000.abf",
+   "celula": "ABAF-N2",
+   "dur_s": 13.53,
+   "10_Vm": {
+    "mediana_mV": -13.7,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -13.43,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919001.abf",
+   "celula": "ABAF-N2",
+   "dur_s": 21.62,
+   "10_Vm": {
+    "mediana_mV": -104.77,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -96.44,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919019.abf",
+   "celula": "ABAF-N2",
+   "dur_s": 57.31,
+   "10_Vm": {
+    "mediana_mV": -61.43,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -56.02,
+    "fraccion_tapada": 0.036
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919024.abf",
+   "celula": "ABAF-N2",
+   "dur_s": 63.95,
+   "10_Vm": {
+    "mediana_mV": -62.81,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -57.92,
+    "fraccion_tapada": 0.089
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08016.abf",
+   "celula": "ABAF-N4",
+   "dur_s": 45.73,
+   "10_Vm": {
+    "mediana_mV": -48.16,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -45.17,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08022.abf",
+   "celula": "ABAF-N4",
+   "dur_s": 29.2,
+   "10_Vm": {
+    "mediana_mV": -55.24,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -51.57,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08043.abf",
+   "celula": "ABAF-N4",
+   "dur_s": 200.33,
+   "10_Vm": {
+    "mediana_mV": -57.92,
+    "fraccion_tapada": 0.044
+   },
+   "Im_scaled": {
+    "mediana_mV": -0.54,
+    "fraccion_tapada": 0.001
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N5/23n09016.abf",
+   "celula": "ABAF-N5",
+   "dur_s": 31.8,
+   "10_Vm": {
+    "mediana_mV": -52.98,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -49.44,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N5/23n09027.abf",
+   "celula": "ABAF-N5",
+   "dur_s": 139.43,
+   "10_Vm": {
+    "mediana_mV": -42.94,
+    "fraccion_tapada": 0.165
+   },
+   "Im_scaled": {
+    "mediana_mV": -39.36,
+    "fraccion_tapada": 0.166
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15024.abf",
+   "celula": "ABAF-N6",
+   "dur_s": 72.53,
+   "10_Vm": {
+    "mediana_mV": -7.6,
+    "fraccion_tapada": 0.085
+   },
+   "Im_scaled": {
+    "mediana_mV": -7.93,
+    "fraccion_tapada": 0.042
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15025.abf",
+   "celula": "ABAF-N6",
+   "dur_s": 24.91,
+   "10_Vm": {
+    "mediana_mV": -53.16,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -49.44,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15034.abf",
+   "celula": "ABAF-N6",
+   "dur_s": 133.34,
+   "10_Vm": {
+    "mediana_mV": -54.26,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -49.66,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21016.abf",
+   "celula": "ABAF-N7",
+   "dur_s": 12.73,
+   "10_Vm": {
+    "mediana_mV": -55.82,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -52.19,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21028.abf",
+   "celula": "ABAF-N7",
+   "dur_s": 1.5,
+   "10_Vm": {
+    "mediana_mV": NaN,
+    "fraccion_tapada": 1.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -44.95,
+    "fraccion_tapada": 0.0
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21029.abf",
+   "celula": "ABAF-N7",
+   "dur_s": 104.83,
+   "10_Vm": {
+    "mediana_mV": -58.11,
+    "fraccion_tapada": 0.047
+   },
+   "Im_scaled": {
+    "mediana_mV": -54.02,
+    "fraccion_tapada": 0.031
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22000.abf",
+   "celula": "ABAF-N8",
+   "dur_s": 31.05,
+   "10_Vm": {
+    "mediana_mV": -36.65,
+    "fraccion_tapada": 0.0
+   },
+   "Im_scaled": {
+    "mediana_mV": -34.79,
+    "fraccion_tapada": 0.004
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22018.abf",
+   "celula": "ABAF-N8",
+   "dur_s": 68.74,
+   "10_Vm": {
+    "mediana_mV": -49.93,
+    "fraccion_tapada": 0.089
+   },
+   "Im_scaled": {
+    "mediana_mV": -45.69,
+    "fraccion_tapada": 0.089
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22019.abf",
+   "celula": "ABAF-N8",
+   "dur_s": 116.11,
+   "10_Vm": {
+    "mediana_mV": -6.32,
+    "fraccion_tapada": 0.046
+   },
+   "Im_scaled": {
+    "mediana_mV": -7.02,
+    "fraccion_tapada": 0.053
+   }
+  }
+ ],
+ "aviso": "El olor (o la luz) pudo darse durante estos registros sin quedar marcado (IN 4/IN 5 planos): la máscara de ráfagas quita las respuestas con disparos, no las despolarizaciones sin disparo."
+}

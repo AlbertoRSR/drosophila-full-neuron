@@ -1,0 +1,9 @@
+{}
+{"dVdt_disparo_mV_ms": 10}
+{"dVdt_disparo_mV_ms": 40}
+{"Cm_uF_cm2": 0.8, "gNa_nS": 400}
+{"Cm_uF_cm2": 1.5, "gNa_nS": 750}
+{"Cm_uF_cm2": 2.6, "gNa_nS": 1300}
+{"tau_m_ms": 22.5}
+{"g_c_nS": 16}
+{"g_c_nS": 100}

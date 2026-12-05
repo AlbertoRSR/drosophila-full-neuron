@@ -1,0 +1,51 @@
+{
+  "_que": "ORDEN ACTIVA de la Fase 3: parte 1 (B-sinJ4, C, controles) y parte 2 (full-A2 FUERA DE CONCURSO por decisión de Alberto, M3B-35). elegir.js: oficial sin A2 y anexo con A2, tras el recuento de B y C (M3B-35.3).",
+  "fase": 3,
+  "ok_revisor": "OK REVISOR orden-F3-parte1 y OK REVISOR candidato-A (técnico), 2026-12-04 21:13, .sync/eventos.log; OK REVISOR examen-3b-r13 (21:47): las 155 corridas con r12 valen",
+  "candidatos": [
+    "modelos/full-B-sinJ4",
+    "modelos/full-C",
+    "modelos/full-A2"
+  ],
+  "controles": [
+    "modelos/full-v3",
+    "modelos/ln-generica"
+  ],
+  "maquina": "servercasa",
+  "examen_3b": "ec3212659743dbc50ea8519582669a0088b9e335",
+  "banco_3b": "286b19ada5d2afb9b041e4ff023f0ce7d450cc1f",
+  "semillas": {
+    "B": "121–140",
+    "A-red": "121–140",
+    "A3n": "121–125",
+    "S": "121",
+    "N": "121",
+    "R": "121–123 por variante"
+  },
+  "registros": "cada modelo con su registro.json sellado (--comprobar) y protocolos regenerados con protocolos.js justo antes de lanzar",
+  "firmado": "director (parte 1, 21:14; parte 2 con full-A2 fuera de concurso, M3B-35)",
+  "fecha": "2026-12-04 21:47",
+  "partes": {
+    "parte_1": {
+      "modelos": [
+        "modelos/full-B-sinJ4",
+        "modelos/full-C",
+        "modelos/full-v3",
+        "modelos/ln-generica"
+      ],
+      "corridas_x_semilla": 252,
+      "cuenta": "66 + 66 + 66 + 54"
+    },
+    "parte_2": {
+      "modelos": [
+        "modelos/full-A2"
+      ],
+      "corridas_x_semilla": 66,
+      "condicion": "solo si Alberto aprueba los 11 números libres de A2 (M3B-33); entonces se añade a «candidatos»"
+    }
+  },
+  "total_si_las_dos": "318 de 330",
+  "fuera_de_concurso": [
+    "modelos/full-A2"
+  ]
+}

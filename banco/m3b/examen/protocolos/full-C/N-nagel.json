@@ -1,0 +1,44 @@
+{
+ "nombre": "N-nagel",
+ "bloque": "N",
+ "registro": null,
+ "grabar_cada_ms": 1,
+ "tramos": [
+  {
+   "ms": 5000,
+   "etiqueta": "reposo",
+   "Iel": 0
+  },
+  {
+   "ms": 200,
+   "etiqueta": "hiper",
+   "Iel": -130.62563802469845
+  },
+  {
+   "ms": 6000,
+   "etiqueta": "rec",
+   "Iel": 0
+  },
+  {
+   "ms": 2000,
+   "etiqueta": "hiper",
+   "Iel": -130.62563802469845
+  },
+  {
+   "ms": 6000,
+   "etiqueta": "rec",
+   "Iel": 0
+  },
+  {
+   "ms": 10000,
+   "etiqueta": "hiper",
+   "Iel": -130.62563802469845
+  },
+  {
+   "ms": 6000,
+   "etiqueta": "rec",
+   "Iel": 0
+  }
+ ],
+ "_nota": "hiper = −20 mV de empuje pasivo (-130.6 pA; −20 pA en una LN de 1 GΩ)"
+}

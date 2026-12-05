@@ -1,0 +1,1243 @@
+{
+ "que": "Metadatos de IN 4 / IN 5 (sin respuesta de la célula)",
+ "guion": "datos/3b/guiones/metadatos_olor_salman.py",
+ "registros": [
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N1/Pre 5HT/24527010.abf",
+   "dur_s": 41.334,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N10 Plus 5HT/Pre 5HT/23d18020.abf",
+   "dur_s": 24.91,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.667,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N2/Pre 5hT/24528007.abf",
+   "dur_s": 39.786,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N3/Pre/24529000.abf",
+   "dur_s": 131.24,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N4/Pre/24529025.abf",
+   "dur_s": 102.586,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N5/Pre/24604001.abf",
+   "dur_s": 24.611,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N5/Pre/24604002.abf",
+   "dur_s": 6.839,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N5/Pre/24604007.abf",
+   "dur_s": 0.3,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N6/Pre/24625001.abf",
+   "dur_s": 46.775,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N7/Pre/24625017.abf",
+   "dur_s": 13.978,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N8/Pre/24625037.abf",
+   "dur_s": 206.719,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf-5ht/extraido/ILN2fs ABAFS 5HT/N9 Plus 5HT/Pre 5HT/23d18000.abf",
+   "dur_s": 16.074,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.667,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N1/23918041Actual ABAF.abf",
+   "dur_s": 29.752,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N1/Spikes.abf",
+   "error": "Support for float data is not implemented"
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N1/Spikey.abf",
+   "dur_s": 29.752,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919000.abf",
+   "dur_s": 13.528,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919001.abf",
+   "dur_s": 21.615,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919019.abf",
+   "dur_s": 57.308,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N2/23919024.abf",
+   "dur_s": 63.948,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.224,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08016.abf",
+   "dur_s": 45.727,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08022.abf",
+   "dur_s": 29.203,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N4/23n08043.abf",
+   "dur_s": 200.329,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N5/23n09016.abf",
+   "dur_s": 31.799,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.229,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N5/23n09027.abf",
+   "dur_s": 139.427,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15024.abf",
+   "dur_s": 72.534,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15025.abf",
+   "dur_s": 24.91,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N6/23n15034.abf",
+   "dur_s": 133.336,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21016.abf",
+   "dur_s": 12.73,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21028.abf",
+   "dur_s": 1.498,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": -4.649,
+     "max_V": -3.64,
+     "n_pulsos": 6,
+     "inicio_s": [
+      0.481,
+      0.491,
+      0.492,
+      0.493,
+      0.59,
+      0.59
+     ],
+     "duracion_s": [
+      0.008,
+      0.001,
+      0.001,
+      0.097,
+      0.0,
+      0.0
+     ],
+     "niveles_V_en_pulso": [
+      -4.14,
+      -4.13,
+      -4.05,
+      -3.95
+     ]
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": -4.649,
+     "max_V": -3.64,
+     "n_pulsos": 8,
+     "inicio_s": [
+      0.481,
+      0.49,
+      0.491,
+      0.492,
+      0.493,
+      0.59,
+      0.59,
+      0.591
+     ],
+     "duracion_s": [
+      0.008,
+      0.0,
+      0.001,
+      0.001,
+      0.097,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "niveles_V_en_pulso": [
+      -4.15,
+      -4.14,
+      -4.13,
+      -4.05,
+      -3.95
+     ]
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N7/23n21029.abf",
+   "dur_s": 104.832,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22000.abf",
+   "dur_s": 31.05,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22018.abf",
+   "dur_s": 68.74,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  },
+  {
+   "archivo": "descargas/salman-abf/extraido/ABAF/N8/23n22019.abf",
+   "dur_s": 116.114,
+   "fs_Hz": 50000,
+   "adc": [
+    [
+     "Im_scaled",
+     "pA"
+    ],
+    [
+     "10_Vm",
+     "mV"
+    ],
+    [
+     "IN 4",
+     "V"
+    ],
+    [
+     "IN 5",
+     "V"
+    ]
+   ],
+   "canales": {
+    "2": {
+     "nombre": "IN 4",
+     "min_V": 1.664,
+     "max_V": 1.668,
+     "estado": "plano"
+    },
+    "3": {
+     "nombre": "IN 5",
+     "min_V": 3.223,
+     "max_V": 3.228,
+     "estado": "plano"
+    }
+   }
+  }
+ ]
+}

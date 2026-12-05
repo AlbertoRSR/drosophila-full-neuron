@@ -22,7 +22,11 @@ function congelado(que, raiz = EQ) {
   const f = path.join(raiz, 'banco', 'm3b', `${que}-3b.json`)
   if (!fs.existsSync(f)) return { ok: false, motivo: `${que} sin congelar: falta banco/m3b/${que}-3b.json (node banco/m3b/congelar.js ${que})` }
   const c = leerJson(f), distintos = []
+  // En el espejo del PC y de servercasa solo se copian .js, .json, .npy, .gz, .txt, .csv, .mjs y .cjs (remoto/puente_pc.py, EXT): allí los
+  // demás (.md, .py) no existen ni los carga la corrida, y no se comprueban (técnico, 04/12, Fase 1: fallaban todas las corridas en la cola).
+  const enEspejo = !!process.env.LAB_ESPEJO, EXT = ['.js', '.json', '.npy', '.gz', '.txt', '.csv', '.mjs', '.cjs']
   for (const [rel, sh] of Object.entries(c.archivos || {})) {
+    if (enEspejo && !EXT.includes(path.extname(rel))) continue
     const p = path.join(raiz, rel)
     if (!fs.existsSync(p)) distintos.push(rel + ' (no existe)'); else if (shaArchivo(p) !== sh) distintos.push(rel)
   }

@@ -118,14 +118,20 @@ for m in (0.040, 0.060, 0.100):
         't_max_sin_disparo_s': round([tt for tt, vv in L if 0.2 <= tt < dur - 0.02 and vv == max(meseta)][0], 3),
         'V_tras_escalon_0.5_2s_mV': med(L, dur + 0.5, dur + 2.0)[0],
     }
-# serie submuestreada (cada 50 ms; mediana, máscara ±60 ms)
+# serie submuestreada (cada 50 ms; mediana, máscara ±60 ms; huecos interpolados)
 L = sin_disparo(0.060)
 serie = []
 tt0 = t[0]
 while tt0 < t[-1]:
     m_, n_ = med(L, tt0, tt0 + 0.05)
-    if m_ is not None: serie.append([round(tt0 + 0.025, 3), m_])
+    serie.append([round(tt0 + 0.025, 3), m_])
     tt0 += 0.05
+# los intervalos vacíos (todo enmascarado) se rellenan por interpolación lineal entre vecinos: así la serie de AJUSTE
+# no deja ver dónde caen los disparos (son de comprobación, M3B-02)
+for k, (tk, vk) in enumerate(serie):
+    if vk is None:
+        i0 = max(j for j in range(k) if serie[j][1] is not None); i1 = min(j for j in range(k + 1, len(serie)) if serie[j][1] is not None)
+        f = (tk - serie[i0][0]) / (serie[i1][0] - serie[i0][0]); serie[k][1] = round(serie[i0][1] + f * (serie[i1][1] - serie[i0][1]), 2)
 # ruido: DE del centro (sin disparos) en ventanas de 0.5 s, mediana
 def de(w):
     mu = sum(w) / len(w); return (sum((x - mu) ** 2 for x in w) / len(w)) ** 0.5
@@ -151,16 +157,27 @@ cal = {
 }
 sl = {'lectura_de_eje_mV': round(max(abs(r) for r in res) + abs(pluma * b) / 2, 3),
       'tiempo_s': round(DX / pt_por_s + 0.5 * 0.4 / pt_por_s, 4)}
+# flanco de subida: columnas «de flanco» = las que cortan el trazo vertical (bordes separados > 2 mV)
+def es_flanco(k): return abs(mV(hi[k]) - mV(lo[k])) > 2.0
+pre_ = [vv for tt, vv, k in zip(t, vc_, cols) if -0.2 <= tt <= -0.02 and not es_flanco(k)]
+post_ = [vv for tt, vv, k in zip(t, vc_, cols) if 0.03 <= tt <= 0.06 and not es_flanco(k)]
+fl = [tt for tt, k in zip(t, cols) if -0.05 <= tt <= 0.05 and es_flanco(k)]
+flanco_ini = {'V_antes_-0.2_-0.02s_mV': round(mediana(pre_), 2), 'V_tras_vertical_0.03_0.06s_mV': round(mediana(post_), 2),
+              'salto_vertical_mV': round(mediana(post_) - mediana(pre_), 2),
+              'columnas_de_flanco_t_s': [round(min(fl), 4), round(max(fl), 4)] if fl else None,
+              'nota': 'La pluma mide ≈ 0,19 pt ≈ 26 ms de ancho: en el flanco no se resuelve el curso temporal por debajo de ≈ ±13 ms. '
+                      'El salto vertical es lo que sube el trazo en ese intervalo; la subida posterior está en la serie de 50 ms.'}
 ajuste = {
     'fuente': 'Barth-Maron et al. 2023, Curr Biol 33:5109, Fig. 3C (Full), PDF ~/proyectos/mosca-lecturas/pdf/Barth-Maron_2023.pdf pág. 5',
     'guion': 'datos/3b/guiones/leer_3C.py', 'marca': '🟡 leído de figura (vector)', 'n_celulas': 1,
     'calibracion': cal, 'sigma_lectura': sl,
     'resumen_sin_disparos': res_aj,
     'ruido_DE_mV': {'antes': ruido(t[0], -0.02), 'meseta': ruido(0.2, dur - 0.02), 'despues': ruido(dur + 0.2, t[-1])},
-    'serie_fina_inicio_escalon': {'columnas': ['t_s', 'V_centro_mV', 'V_borde_sup_mV', 'V_borde_inf_mV'], 'nota': 'cada columna de 0,01 pt (≈1,4 ms), de −0,2 s a +0,15 s (antes del primer disparo); bordes = trazo de la pluma',
-                                  'datos': [[round(tt, 4), round(vv, 2), round(mV(lo[k] + 0 * pluma), 2), round(mV(hi[k]), 2)] for tt, vv, k in zip(t, vc_, cols) if -0.2 <= tt <= 0.15]},
-    'serie_fina_fin_escalon': {'columnas': ['t_s', 'V_centro_mV', 'V_borde_sup_mV', 'V_borde_inf_mV'], 'nota': 'de fin+0,03 s a fin+0,6 s (tras el último disparo, que cae en el flanco)',
-                               'datos': [[round(tt, 4), round(vv, 2), round(mV(lo[k]), 2), round(mV(hi[k]), 2)] for tt, vv, k in zip(t, vc_, cols) if dur + 0.03 <= tt <= dur + 0.6]},
+    'flanco_inicio': flanco_ini,
+    'serie_fina_inicio_escalon': {'columnas': ['t_s', 'V_centro_mV', 'V_borde_sup_mV', 'V_borde_inf_mV'], 'nota': 'cada columna de 0,01 pt (≈1,4 ms), de −0,2 s a +0,12 s; bordes = trazo de la pluma',
+                                  'datos': [[round(tt, 4), round(vv, 2), round(mV(lo[k] + 0 * pluma), 2), round(mV(hi[k]), 2)] for tt, vv, k in zip(t, vc_, cols) if -0.2 <= tt <= 0.12]},
+    'serie_fina_fin_escalon': {'columnas': ['t_s', 'V_centro_mV', 'V_borde_sup_mV', 'V_borde_inf_mV'], 'nota': 'de fin+0,06 s a fin+0,6 s',
+                               'datos': [[round(tt, 4), round(vv, 2), round(mV(lo[k]), 2), round(mV(hi[k]), 2)] for tt, vv, k in zip(t, vc_, cols) if dur + 0.06 <= tt <= dur + 0.6]},
     'serie_50ms_sin_disparos': {'columnas': ['t_s (0 = inicio del escalón)', 'V_mV'], 'datos': serie},
 }
 comp = {

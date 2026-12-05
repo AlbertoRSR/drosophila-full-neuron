@@ -1,0 +1,179 @@
+{
+ "nombre": "N-seki",
+ "bloque": "N",
+ "registro": null,
+ "grabar_cada_ms": 0.1,
+ "V_objetivo_mV": -50,
+ "tramos": [
+  {
+   "ms": 5000,
+   "etiqueta": "asentar",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 2,
+   "Iel": 34.69151743093984
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 4,
+   "Iel": 47.75408123340968
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 6,
+   "Iel": 60.816645035879525
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 8,
+   "Iel": 73.87920883834937
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 10,
+   "Iel": 86.94177264081921
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 12,
+   "Iel": 100.00433644328905
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 14,
+   "Iel": 113.06690024575892
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 16,
+   "Iel": 126.12946404822875
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 18,
+   "Iel": 139.1920278506986
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 20,
+   "Iel": 152.25459165316843
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 22,
+   "Iel": 165.31715545563827
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 24,
+   "Iel": 178.3797192581081
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 26,
+   "Iel": 191.44228306057798
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 28,
+   "Iel": 204.50484686304782
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  },
+  {
+   "ms": 3000,
+   "etiqueta": "escalon",
+   "empuje_mV": 30,
+   "Iel": 217.56741066551766
+  },
+  {
+   "ms": 8000,
+   "etiqueta": "pausa",
+   "Iel": 21.628953628469993
+  }
+ ]
+}

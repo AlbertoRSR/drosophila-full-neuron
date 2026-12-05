@@ -1,0 +1,54 @@
+[
+ {
+  "ms": 2000,
+  "etiqueta": "asentar"
+ },
+ {
+  "ms": 2000,
+  "etiqueta": "reposo"
+ },
+ {
+  "ms": 1000,
+  "etiqueta": "olor",
+  "serie": "X4",
+  "intensidad": 0.01,
+  "olor_extra_Hz": 192.1651
+ },
+ {
+  "ms": 8000,
+  "etiqueta": "pausa"
+ },
+ {
+  "ms": 1000,
+  "etiqueta": "olor",
+  "serie": "grad",
+  "intensidad": 0.000001,
+  "olor_extra_Hz": 36.1463
+ },
+ {
+  "ms": 8000,
+  "etiqueta": "pausa"
+ },
+ {
+  "ms": 1000,
+  "etiqueta": "olor",
+  "serie": "grad",
+  "intensidad": 0.0001,
+  "olor_extra_Hz": 80.5748
+ },
+ {
+  "ms": 8000,
+  "etiqueta": "pausa"
+ },
+ {
+  "ms": 1000,
+  "etiqueta": "olor",
+  "serie": "grad",
+  "intensidad": 0.01,
+  "olor_extra_Hz": 192.1651
+ },
+ {
+  "ms": 2000,
+  "etiqueta": "final"
+ }
+]

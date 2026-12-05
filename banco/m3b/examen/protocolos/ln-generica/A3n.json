@@ -1,0 +1,41 @@
+{
+ "nombre": "A3n",
+ "bloque": "A",
+ "registro": null,
+ "grabar_cada_ms": 1,
+ "objetivo": {
+  "depol_mV": 14.5,
+  "DE_mV": 1.37,
+  "V_mV": -38.944470093457916
+ },
+ "tramos": [
+  {
+   "ms": 1000,
+   "etiqueta": "arranque",
+   "Iel": 0,
+   "ruido": {
+    "mediaE": 0.018954174113469387,
+    "sigmaE": 0.006318058037823129,
+    "mediaI": 0.018954174113469387,
+    "sigmaI": 0.006318058037823129,
+    "tau_ms": 3,
+    "Ee": 8.9,
+    "Ei": -71
+   }
+  },
+  {
+   "ms": 10000,
+   "etiqueta": "meseta",
+   "Iel": 0,
+   "ruido": {
+    "mediaE": 0.018954174113469387,
+    "sigmaE": 0.006318058037823129,
+    "mediaI": 0.018954174113469387,
+    "sigmaI": 0.006318058037823129,
+    "tau_ms": 3,
+    "Ee": 8.9,
+    "Ei": -71
+   }
+  }
+ ]
+}

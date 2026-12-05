@@ -1,0 +1,189 @@
+{
+ "valores": {
+  "variante": "B2s",
+  "dtSub_ms": 0.025,
+  "Cm_uF_cm2": 1.0,
+  "areas_um2": {
+   "7178": [
+    477.5,
+    76351.0
+   ],
+   "58146": [
+    375.3,
+    62866.0
+   ],
+   "110077": [
+    325.3,
+    65258.0
+   ],
+   "115447": [
+    458.1,
+    66724.0
+   ]
+  },
+  "areas_um2_media": [
+   409.1,
+   67799.8
+  ],
+  "tau_m_ms": 87.7,
+  "gamma": 0.187,
+  "EL_mV": -46.133,
+  "VT_mV": -58,
+  "dT_mV": 5.5,
+  "p_persist": 0.1,
+  "dNa_mV": 0.0,
+  "h_V12_mV": -40.0,
+  "h_k_mV": 6.05,
+  "tau_h_puntos_ms": [
+   [
+    -100,
+    0.96
+   ],
+   [
+    -90,
+    1.11
+   ],
+   [
+    -80,
+    1.4
+   ],
+   [
+    -70,
+    2.18
+   ],
+   [
+    -60,
+    3.3
+   ],
+   [
+    -50,
+    11.5
+   ],
+   [
+    -45,
+    7.75
+   ],
+   [
+    -40,
+    6.52
+   ],
+   [
+    -10,
+    1.0
+   ]
+  ],
+  "con_lenta": true,
+  "s_V12_mV": -44.5,
+  "s_k_mV": 5.6,
+  "tau_s_puntos_ms": [
+   [
+    -120,
+    1160
+   ],
+   [
+    -10,
+    3580
+   ]
+  ],
+  "factor_tau": 1.0,
+  "delta": 0.2,
+  "Vcut_mV": 0.0,
+  "Vpico_mV": 20.0,
+  "tpico_ms": 1.0,
+  "tref_ms": 2.0,
+  "Vr_mV": null,
+  "factor_gap": 0.0,
+  "lenta_forma": "canal"
+ },
+ "origen": {
+  "variante": "elección discreta: zona de disparo en el SOMA (B2-s) frente al árbol (B2-d) y 1 compartimento (B1), elegida con datos de ajuste (informes/3b/familia-B.md §4)",
+  "dtSub_ms": "subpaso numérico (⚪)",
+  "Cm_uF_cm2": "1 µF/cm² (⚪; margen 0,8–2,6 de Gouwens y Wilson 2009, Tabla 1; sensibilidad sin efecto en el ajuste)",
+  "areas_um2": "FlyWire/FAFB, área del soma y del árbol de cada Full (datos/3b/ajuste/geometria_full.json) 🟢",
+  "areas_um2_media": "media de las 4 Full 🟢",
+  "tau_m_ms": "J1 (τ1, τ2, w de 16 células de Salman, «tipo no verificado») + J2 (forma de la carga de la 3C), con ρ fijo por la geometría (familia-B-cuentas/f2/pasivo.py) ⚪ calibrado",
+  "gamma": "Gc/Gd, con la fracción rápida de la carga (J1, J2) ⚪ calibrado",
+  "EL_mV": "J2-V0 (reposo calculado = −45,3 mV) ⚪ de origen 🟡",
+  "VT_mV": "J3-S (familia-B-cuentas/f2/umbral.js) ⚪ calibrado",
+  "dT_mV": "pendiente de activación de DmNav9-1, Wang 2013 Tabla 1 ⚪ de origen 🟢 (margen 3–7,5)",
+  "p_persist": "Wang 2013 Fig. 2A (10 %) ⚪ de origen 🟢 (margen 0–14 %)",
+  "dNa_mV": "variante de Para: DmNav9-1 + O'Dowd (0); perfil plano con el ajuste (M3B-06)",
+  "h_V12_mV": "O'Dowd y Aldrich 1988 Tabla 1 ⚪ de origen 🟢",
+  "h_k_mV": "O'Dowd y Aldrich 1988 (z = 4,2 → k 6,05) ⚪ de origen 🟢",
+  "tau_h_puntos_ms": "Wang 2013 DmNav9-1, Fig. 5D (−100…−60) y 5B (−50…−40) 🟡; 1 ms a −10 mV ⚪ supuesto",
+  "con_lenta": "inactivación lenta de Para (Wang 2013)",
+  "s_V12_mV": "Wang 2013 Tabla 1 DmNav9-1 ⚪ de origen 🟢",
+  "s_k_mV": "ídem",
+  "tau_s_puntos_ms": "Wang 2013 Tabla 2 (media ponderada 1,16 s a −120 mV) y Tabla S1 (3,58 s a −10 mV), en segundos; interpolación ⚪",
+  "factor_tau": "1 (sensibilidad ×/÷1,4, Q2 del biólogo)",
+  "delta": "J4 ⚪ sin origen: no es la inactivación lenta medida (daría 3–6·10⁻⁴); freno por disparo no medido",
+  "lenta_forma": "«canal»: la inactivación lenta multiplica también la parte persistente; sin dato (grado D), elegida mirando J4",
+  "Vcut_mV": "caricatura del disparo ⚪",
+  "Vpico_mV": "caricatura ⚪",
+  "tpico_ms": "caricatura ⚪ (sensibilidad 0,5–2 ms sin efecto)",
+  "tref_ms": "caricatura ⚪ (no sale de Seki)",
+  "Vr_mV": "null = EL ⚪",
+  "factor_gap": "0: sin dato de uniones eléctricas en la Full (firma del biólogo)"
+ },
+ "uso": {
+  "variante": "ver LEEME.md",
+  "dtSub_ms": "ver LEEME.md",
+  "Cm_uF_cm2": "ver LEEME.md",
+  "areas_um2": "Cs y Cd de cada Full (en la red, por indice_cerebro; aislada, la 7178)",
+  "areas_um2_media": "ver LEEME.md",
+  "tau_m_ms": "Gs = Cs/τm, Gd = Cd/τm",
+  "gamma": "Gc = γ·Gd",
+  "EL_mV": "fuga de los dos compartimentos",
+  "VT_mV": "θ = VT − ΔT·ln(s·(p+(1−p)h))",
+  "dT_mV": "ver LEEME.md",
+  "p_persist": "ver LEEME.md",
+  "dNa_mV": "ver LEEME.md",
+  "h_V12_mV": "ver LEEME.md",
+  "h_k_mV": "ver LEEME.md",
+  "tau_h_puntos_ms": "ver LEEME.md",
+  "con_lenta": "ver LEEME.md",
+  "s_V12_mV": "ver LEEME.md",
+  "s_k_mV": "ver LEEME.md",
+  "tau_s_puntos_ms": "ver LEEME.md",
+  "factor_tau": "ver LEEME.md",
+  "delta": "s ← (1−δ)s en cada disparo",
+  "Vcut_mV": "ver LEEME.md",
+  "Vpico_mV": "ver LEEME.md",
+  "tpico_ms": "ver LEEME.md",
+  "tref_ms": "ver LEEME.md",
+  "Vr_mV": "ver LEEME.md",
+  "factor_gap": "ver LEEME.md",
+  "lenta_forma": "ver LEEME.md"
+ },
+ "numeros_libres": {
+  "n": 7,
+  "cuales": [
+   "tau_m_ms (J1, J2)",
+   "gamma (J1, J2)",
+   "EL_mV (J2-V0)",
+   "VT_mV (J3-S)",
+   "delta (J4)",
+   "elección: zona de disparo en el soma (B2-s), con ajuste",
+   "elección: inactivación lenta sobre el canal entero (lenta_forma), por J4"
+  ],
+  "nota": "Δ_Na (variante de Para, M3B-06), ΔT, p y τs: con VT reajustado el ajuste no depende de ellos (5 reajustes, Σz² ≤ 0,6) → fijados en su valor de partida; si el matemático exige contar la variante, n = 8 (tope). Registro aparte (registro.json, M3B-05)."
+ },
+ "ajustado_con": [
+  "J1-tau",
+  "J2-V0",
+  "J2-salto",
+  "J3-3C",
+  "J3-S",
+  "J4",
+  "J6"
+ ],
+ "ajustado_con_extra": [
+  "J1: τ1, τ2, w y fracción de la 1.ª muestra por célula (datos/3b/ajuste/salman_ajuste.json)",
+  "J2: τ lenta y fracción rápida de la 3C (bm3C_pasivo.json)",
+  "geometría FlyWire (ρ)"
+ ],
+ "depende_de_J4": [
+  "delta (salto del umbral por disparo)",
+  "lenta_forma = canal (la inactivación lenta multiplica también la parte persistente)"
+ ]
+}

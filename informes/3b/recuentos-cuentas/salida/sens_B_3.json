@@ -1,0 +1,154 @@
+{
+ "guion": "informes/3b/recuentos-cuentas/sens_reajuste.js",
+ "FAM": "B",
+ "base": {
+  "J3-S": 0.009598782907607963,
+  "J4": -1.9236980551987262,
+  "J2-salto": -1.999500826747911,
+  "J3-3C(cota)": -1.22572584461365
+ },
+ "maquina": "servercasa",
+ "fecha": "2026-12-04T20:48:07.625Z",
+ "corridas_x_semilla_cola": 0,
+ "resultados": [
+  {
+   "caso": "p 0",
+   "cambio": {
+    "p_persist": 0
+   },
+   "z": {
+    "J3-S": -0.13021255718418537,
+    "J4": -1.8972633329151662,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": 0
+   },
+   "peor_dz": 1.226,
+   "no_medibles": [],
+   "reajuste": {
+    "VT_mV": -60.125,
+    "z": {
+     "J3-S": -0.13021255718418537,
+     "J4": -1.8972633329151662,
+     "J2-salto": -1.999500826747911,
+     "J3-3C(cota)": 0
+    },
+    "peor_dz": 1.22572584461365,
+    "no_medibles": []
+   },
+   "CUENTA": true,
+   "error": null
+  },
+  {
+   "caso": "tpico 0,5",
+   "cambio": {
+    "tpico_ms": 0.5
+   },
+   "z": {
+    "J3-S": 0.009598782907607963,
+    "J4": -1.9115608817964278,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": -1.22572584461365
+   },
+   "peor_dz": 0.012,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "Cm 0,8",
+   "cambio": {
+    "Cm_uF_cm2": 0.8
+   },
+   "z": {
+    "J3-S": 0.12554420322983106,
+    "J4": -1.9202579387760308,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": -1.22572584461365
+   },
+   "peor_dz": 0.116,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "τs 5,1 s",
+   "cambio": {
+    "tau_s_puntos_ms": [
+     [
+      -120,
+      5100
+     ],
+     [
+      -10,
+      5100
+     ]
+    ]
+   },
+   "z": {
+    "J3-S": 0.1129179849237544,
+    "J4": -1.9306207280443275,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": -1.9611613513818402
+   },
+   "peor_dz": 0.735,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "Wang DmNav9-1 + TipE",
+   "cambio": {
+    "h_V12_mV": -42.1,
+    "h_k_mV": 5.1,
+    "s_V12_mV": -44.9,
+    "s_k_mV": 5.5,
+    "dT_mV": 5.2
+   },
+   "z": {
+    "J3-S": -0.4205079469275473,
+    "J4": -1.9181051600624819,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": -1.5934435979977453
+   },
+   "peor_dz": 0.43,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "Wang DmNav26 + TEH1",
+   "cambio": {
+    "h_V12_mV": -42.6,
+    "h_k_mV": 4.6,
+    "s_V12_mV": -50.6,
+    "s_k_mV": 4.5,
+    "dT_mV": 3.1
+   },
+   "z": {
+    "J3-S": 0.17530583142628126,
+    "J4": -1.9225668207537878,
+    "J2-salto": -1.999500826747911,
+    "J3-3C(cota)": -2.328879104765935
+   },
+   "peor_dz": 1.103,
+   "no_medibles": [],
+   "reajuste": {
+    "VT_mV": -49.5,
+    "z": {
+     "J3-S": 0.17530583142628126,
+     "J4": -1.9225668207537878,
+     "J2-salto": -1.999500826747911,
+     "J3-3C(cota)": -2.328879104765935
+    },
+    "peor_dz": 1.103153260152285,
+    "no_medibles": []
+   },
+   "CUENTA": true,
+   "error": null
+  }
+ ]
+}

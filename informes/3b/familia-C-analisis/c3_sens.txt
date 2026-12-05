@@ -1,0 +1,4 @@
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":200}
+{"gNa_nS":2000,"tau_m_ms":25,"dVNa_mV":5,"gK_nS":1000}
+{"gNa_nS":2000,"gK_nS":400,"tau_m_ms":25,"dVNa_mV":5,"K_tau_ms":1.25}
+{"gNa_nS":2000,"gK_nS":400,"tau_m_ms":25,"dVNa_mV":5,"K_tau_ms":5}

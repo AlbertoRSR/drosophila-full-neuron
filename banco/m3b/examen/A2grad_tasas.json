@@ -1,0 +1,236 @@
+{
+ "fuente": "Hallem EA, Carlson JR 2006, Cell 125:143, Tabla S2 (suplemento, p. 5): Δ espigas/s de 24 receptores Or a 2-heptanona 10^-2, 10^-4, 10^-6 (y 10^-8), n = 6; receptor → glomérulo: DoOR 2.0 (door_mappings.csv).",
+ "marca": "🟢 la tabla (re-extraída del PDF y cotejada con la Tabla S1); en el uso, ⚪ de origen 🟢 (otra preparación: receptor expresado en la neurona «vacía» ab3A, pulso de 0,5 s, otro sistema de olor); receptor→glomérulo ⚪ (base de datos, no re-comprobado contra Couto 2005)",
+ "unidades": "Δ espigas/s: espigas en 500 ms tras el olor menos 500 ms sin olor, ×2; respuesta al diluyente (aceite de parafina) restada",
+ "equivalencia_diluciones": "Misma escala nominal: dilución vol/vol en aceite de parafina en los dos artículos (BM 2023, STAR Methods «Odor delivery»; Hallem 2006, Experimental Procedures). Distinta entrega en el aire: BM, 200 mL/min de espacio de cabeza en 2 L/min (≈ 1:10); Hallem, pulso de 5,9 mL/s por la pipeta en 24 mL/s (≈ 1:5). ⚪ La concentración en la antena de BM puede ser del orden de la mitad que en Hallem a la misma dilución nominal; no se corrige (no hay medida común; el PID de BM no da concentración absoluta).",
+ "glomerulos": {
+  "DL1": {
+   "receptor": "Or10a",
+   "1e-6": 14,
+   "1e-4": -8,
+   "1e-2": 17,
+   "1e-8": 0
+  },
+  "DC1": {
+   "receptor": "Or19a",
+   "1e-6": -2,
+   "1e-4": -3,
+   "1e-2": 131,
+   "1e-8": 1
+  },
+  "DM2": {
+   "receptor": "Or22a",
+   "1e-6": 25,
+   "1e-4": 46,
+   "1e-2": 111,
+   "1e-8": 0
+  },
+  "DA3": {
+   "receptor": "Or23a",
+   "1e-6": 6,
+   "1e-4": 15,
+   "1e-2": 25,
+   "1e-8": -6
+  },
+  "DA4m": {
+   "receptor": "Or2a",
+   "1e-6": 2,
+   "1e-4": 35,
+   "1e-2": 39,
+   "1e-8": 11
+  },
+  "DM5+DM3": {
+   "receptor": "Or33b",
+   "1e-6": -22,
+   "1e-4": -25,
+   "1e-2": 0,
+   "1e-8": 3
+  },
+  "VC3": {
+   "receptor": "Or35a",
+   "1e-6": 8,
+   "1e-4": 38,
+   "1e-2": 119,
+   "1e-8": 10
+  },
+  "DA4l": {
+   "receptor": "Or43a",
+   "1e-6": 12,
+   "1e-4": 14,
+   "1e-2": 42,
+   "1e-8": 2
+  },
+  "VM2": {
+   "receptor": "Or43b",
+   "1e-6": 29,
+   "1e-4": 29,
+   "1e-2": 71,
+   "1e-8": 1
+  },
+  "DM3": {
+   "receptor": "Or47a",
+   "1e-6": 26,
+   "1e-4": 78,
+   "1e-2": 209,
+   "1e-8": -2
+  },
+  "VA1v": {
+   "receptor": "Or47b",
+   "1e-6": 5,
+   "1e-4": -8,
+   "1e-2": -10,
+   "1e-8": 2
+  },
+  "VA5": {
+   "receptor": "Or49b",
+   "1e-6": 3,
+   "1e-4": 13,
+   "1e-2": 21,
+   "1e-8": 2
+  },
+  "DM4": {
+   "receptor": "Or59b",
+   "1e-6": 9,
+   "1e-4": 24,
+   "1e-2": 25,
+   "1e-8": 4
+  },
+  "DL3": {
+   "receptor": "Or65a",
+   "1e-6": -4,
+   "1e-4": 24,
+   "1e-2": 35,
+   "1e-8": 1
+  },
+  "DM6": {
+   "receptor": "Or67a",
+   "1e-6": -4,
+   "1e-4": 36,
+   "1e-2": 170,
+   "1e-8": -2
+  },
+  "VC4": {
+   "receptor": "Or67c",
+   "1e-6": 5,
+   "1e-4": 8,
+   "1e-2": 36,
+   "1e-8": 2
+  },
+  "DL5": {
+   "receptor": "Or7a",
+   "1e-6": -4,
+   "1e-4": 9,
+   "1e-2": -2,
+   "1e-8": -7
+  },
+  "VA6": {
+   "receptor": "Or82a",
+   "1e-6": -2,
+   "1e-4": 6,
+   "1e-2": 32,
+   "1e-8": -10
+  },
+  "DM5": {
+   "receptor": "Or85a",
+   "1e-6": 5,
+   "1e-4": 3,
+   "1e-2": 33,
+   "1e-8": 4
+  },
+  "VM5d": {
+   "receptor": "Or85b",
+   "1e-6": 156,
+   "1e-4": 204,
+   "1e-2": 190,
+   "1e-8": 17
+  },
+  "DL4": {
+   "receptor": "Or85f",
+   "1e-6": 19,
+   "1e-4": 22,
+   "1e-2": 40,
+   "1e-8": 6
+  },
+  "VA1d": {
+   "receptor": "Or88a",
+   "1e-6": 15,
+   "1e-4": 24,
+   "1e-2": 19,
+   "1e-8": 1
+  },
+  "VM5v": {
+   "receptor": "Or98a",
+   "1e-6": -6,
+   "1e-4": 79,
+   "1e-2": 189,
+   "1e-8": -9
+  },
+  "VM3": {
+   "receptor": "Or9a",
+   "1e-6": 15,
+   "1e-4": 28,
+   "1e-2": 106,
+   "1e-8": 0
+  }
+ },
+ "resumen_escalar": {
+  "media_24_con_inhibiciones": {
+   "media_delta_Hz": {
+    "1e-6": 12.917,
+    "1e-4": 28.792,
+    "1e-2": 68.667
+   },
+   "olor_extra_relativo_a_1e-2": {
+    "1e-6": 0.1881,
+    "1e-4": 0.4193,
+    "1e-2": 1.0
+   }
+  },
+  "media_24_solo_excitacion": {
+   "media_delta_Hz": {
+    "1e-6": 14.75,
+    "1e-4": 30.625,
+    "1e-2": 69.167
+   },
+   "olor_extra_relativo_a_1e-2": {
+    "1e-6": 0.2133,
+    "1e-4": 0.4428,
+    "1e-2": 1.0
+   }
+  },
+  "media_23_sin_Or85b_VM5d": {
+   "media_delta_Hz": {
+    "1e-6": 6.696,
+    "1e-4": 21.174,
+    "1e-2": 63.391
+   },
+   "olor_extra_relativo_a_1e-2": {
+    "1e-6": 0.1056,
+    "1e-4": 0.334,
+    "1e-2": 1.0
+   }
+  }
+ },
+ "regla_de_uso": "La escala absoluta la fija J6 (S6E, 10^-2) en cada modelo; 1e-4 y 1e-6 = olor_extra(1e-2) × cociente. Principal: media_24_con_inhibiciones (mi juicio: la red aplica un olor_extra uniforme y la media con signo es la carga neta). La otra variante es la prueba de sensibilidad.",
+ "cobertura": "24 de los ≈ 50 glomérulos (solo receptores Or de basicónicas y algunas tricoideas/celocónicas de Hallem); el resto, sin dato.",
+ "controles": {
+  "pdf_frente_a_texto": "coincide celda a celda (página 5 del PDF, pypdf)",
+  "S1_frente_a_S2": "coincide en los 24 receptores (DoOR Hallem.2006.EN − SFR = S2 10^-2)",
+  "S3_informativo": {
+   "fuente": "Tabla S3 E–F (p. 7), primer intervalo de 0,5 s; otro experimento",
+   "media_24": {
+    "1e-2": 75.639,
+    "1e-4": 36.305
+   },
+   "cociente_1e-4": 0.48
+  }
+ },
+ "huellas_sha256_16": {
+  "~/proyectos/mosca-lecturas/texto/Hallem_y_Carlson_2006_Supplementary.txt": "717f946c36c17a84",
+  "~/proyectos/mosca-lecturas/pdf/Hallem_y_Carlson_2006_Supplementary.pdf": "de4b020b4a42db32",
+  "~/proyectos/mosca-lecturas/heptanona/door/door_mappings.csv": "1197c492e769b1b5"
+ },
+ "guion": "datos/3b/guiones/a2grad_tasas.py",
+ "autor": "biologo",
+ "fecha": "2026-12-04"
+}

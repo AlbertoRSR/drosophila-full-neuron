@@ -1,0 +1,259 @@
+{
+ "guion": "modelos/full-A/cuentas/reducido.py",
+ "sha_guion": "84701ad80311f435",
+ "maquina": "servercasa",
+ "celula": 7178,
+ "cortes_area": [
+  0.02,
+  0.1,
+  0.5
+ ],
+ "areas_um2": [
+  729.9,
+  1075.8,
+  4608.0,
+  23685.2,
+  29372.1
+ ],
+ "g_axial_nS": [
+  26185066.132,
+  425739.55,
+  50.791,
+  2.266
+ ],
+ "Ri_ohm_cm": 200.0,
+ "Cm": 1.0,
+ "comparacion": [
+  {
+   "Rm": 20,
+   "arbol": {
+    "R": 70.5,
+    "tau_1exp": 15.74,
+    "tau1": 7.571,
+    "peso": 0.247,
+    "tau2": 18.87,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.749,
+    "aten_dist": 0.143,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.749,
+     0.143
+    ]
+   },
+   "reducido": {
+    "R": 71.12,
+    "tau_1exp": 14.88,
+    "tau1": 1.017,
+    "peso": 0.169,
+    "tau2": 18.04,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.786,
+    "aten_dist": 0.105,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.786,
+     0.105
+    ]
+   },
+   "err_rel": {
+    "R": 0.009,
+    "tau_1exp": -0.055,
+    "tau1": -0.866,
+    "tau2": -0.044,
+    "aten_prox": 0.049,
+    "aten_dist": -0.266,
+    "peso_abs": -0.078
+   }
+  },
+  {
+   "Rm": 30,
+   "arbol": {
+    "R": 97.37,
+    "tau_1exp": 23.17,
+    "tau1": 9.426,
+    "peso": 0.233,
+    "tau2": 28.13,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.785,
+    "aten_dist": 0.197,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.785,
+     0.197
+    ]
+   },
+   "reducido": {
+    "R": 97.02,
+    "tau_1exp": 22.7,
+    "tau1": 1.176,
+    "peso": 0.134,
+    "tau2": 26.33,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.839,
+    "aten_dist": 0.158,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.839,
+     0.158
+    ]
+   },
+   "err_rel": {
+    "R": -0.004,
+    "tau_1exp": -0.02,
+    "tau1": -0.875,
+    "tau2": -0.064,
+    "aten_prox": 0.069,
+    "aten_dist": -0.198,
+    "peso_abs": -0.099
+   }
+  },
+  {
+   "Rm": 40,
+   "arbol": {
+    "R": 122.19,
+    "tau_1exp": 30.68,
+    "tau1": 11.058,
+    "peso": 0.225,
+    "tau2": 37.44,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.81,
+    "aten_dist": 0.243,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.81,
+     0.243
+    ]
+   },
+   "reducido": {
+    "R": 121.15,
+    "tau_1exp": 30.35,
+    "tau1": 1.47,
+    "peso": 0.117,
+    "tau2": 34.52,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.869,
+    "aten_dist": 0.205,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.869,
+     0.205
+    ]
+   },
+   "err_rel": {
+    "R": -0.009,
+    "tau_1exp": -0.011,
+    "tau1": -0.867,
+    "tau2": -0.078,
+    "aten_prox": 0.073,
+    "aten_dist": -0.156,
+    "peso_abs": -0.108
+   }
+  },
+  {
+   "Rm": 25,
+   "arbol": {
+    "R": 84.26,
+    "tau_1exp": 19.45,
+    "tau1": 8.539,
+    "peso": 0.239,
+    "tau2": 23.5,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.769,
+    "aten_dist": 0.172,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.769,
+     0.172
+    ]
+   },
+   "reducido": {
+    "R": 84.33,
+    "tau_1exp": 18.82,
+    "tau1": 1.085,
+    "peso": 0.148,
+    "tau2": 22.21,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.817,
+    "aten_dist": 0.132,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.817,
+     0.132
+    ]
+   },
+   "err_rel": {
+    "R": 0.001,
+    "tau_1exp": -0.032,
+    "tau1": -0.873,
+    "tau2": -0.055,
+    "aten_prox": 0.062,
+    "aten_dist": -0.233,
+    "peso_abs": -0.091
+   }
+  },
+  {
+   "Rm": 60,
+   "arbol": {
+    "R": 168.17,
+    "tau_1exp": 45.97,
+    "tau1": 13.789,
+    "peso": 0.208,
+    "tau2": 56.02,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.844,
+    "aten_dist": 0.316,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.844,
+     0.316
+    ]
+   },
+   "reducido": {
+    "R": 165.87,
+    "tau_1exp": 45.46,
+    "tau1": 3.334,
+    "peso": 0.112,
+    "tau2": 51.35,
+    "aten_tronco": 1.0,
+    "aten_prox": 0.902,
+    "aten_dist": 0.286,
+    "aten_todas": [
+     1.0,
+     1.0,
+     1.0,
+     0.902,
+     0.286
+    ]
+   },
+   "err_rel": {
+    "R": -0.014,
+    "tau_1exp": -0.011,
+    "tau1": -0.758,
+    "tau2": -0.083,
+    "aten_prox": 0.069,
+    "aten_dist": -0.095,
+    "peso_abs": -0.096
+   }
+  }
+ ],
+ "segundos": 22.3
+}

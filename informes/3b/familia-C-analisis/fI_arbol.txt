@@ -1,0 +1,18 @@
+modelos/full-C
+g 0 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -55.4
+g 1 nS: 14 disp/s (primeros 50 ms: 0); V_árbol final -47.6
+g 2 nS: 23 disp/s (primeros 50 ms: 0); V_árbol final -47.0
+g 4 nS: 36 disp/s (primeros 50 ms: 1); V_árbol final -49.5
+g 8 nS: 23 disp/s (primeros 50 ms: 2); V_árbol final -22.5
+g 16 nS: 1 disp/s (primeros 50 ms: 1); V_árbol final -21.6
+g 32 nS: 1 disp/s (primeros 50 ms: 1); V_árbol final -19.5
+g 64 nS: 1 disp/s (primeros 50 ms: 1); V_árbol final -15.8
+modelos/full-C2
+g 0 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -45.3
+g 1 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -42.1
+g 2 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -35.8
+g 4 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -28.9
+g 8 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -28.9
+g 16 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -27.5
+g 32 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -25.5
+g 64 nS: 0 disp/s (primeros 50 ms: 0); V_árbol final -22.7

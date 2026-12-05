@@ -36,7 +36,9 @@ Este repositorio recoge una parte concreta: **la neurona Full (lLN2F_b)**, una n
 | 28/11 | **Revisión externa 2.** Encuentra errores reales de estadística, de protocolo y de infraestructura. |
 | 28/11–03/12 | **Misión 3.** Una prueba decisiva refuta el canal de sodio elegido. La Full v3 hace que respondan al olor las 4 células, pero sigue sin reproducir la Fig. 3C y responde como un interruptor (todo o nada). |
 | 04/12 | **Revisión externa 3** (auditoría y seis jueces, uno de ellos un teórico de sistemas dinámicos nuevo). Conclusión: el modelo falla «de régimen», no por detalle. Probablemente la membrana estaba calibrada con datos de otra preparación. |
-| 04/12 → | **Misión 3 bis: torneo de modelos.** Un equipo **nuevo que empieza de cero**, sin leer nada de antes, hace competir tres familias de modelos con un examen escrito antes de construirlos: biofísico reconstruido, reducido desde la dinámica, y uno libre razonado a ciegas. Gana quien acierte en datos que no ha visto. |
+| 04/12 | **Misión 3 bis: torneo de modelos.** Un equipo **nuevo que empieza de cero**, sin leer nada de antes, hace competir tres familias de modelos con un examen escrito antes de construirlos: biofísico reconstruido, reducido desde la dinámica, y uno libre razonado a ciegas. Gana quien acierte en datos que no ha visto. |
+| 04/12 | **Resultado del torneo: no hay ganador.** Ninguno de los tres modelos cumple el tope de números libres ni reproduce la Full. Conclusión: con los datos publicados no se puede; falta medir el sodio, el potasio y la capacidad de membrana de la propia Full. |
+| 05/12 → | **En pausa** hasta conseguir esos datos de algún laboratorio. |
 
 El relato completo, en [`DIARIO-DE-AVANCES.md`](DIARIO-DE-AVANCES.md).
 
@@ -69,4 +71,4 @@ This repository covers one hard case: modelling the **"Full" antennal-lobe local
 
 The work is done by a permanent **team of AI agents** with lab roles (director, modellers, biologist, mathematician, engineer, librarian and a devil's-advocate reviewer). Each mission is written down with fixed phases and pre-registered tests, and ends with an **independent external review** by several AI "judges".
 
-Three missions in, the model still behaves like an all-or-none switch, and the reviews traced this to the regime of the model rather than to its fine details. The current mission is a **model tournament**: a fresh team, starting from scratch, pits three model families against a pre-registered exam, and the winner is the model that predicts held-out data. All reports are in Spanish.
+Three missions in, the model still behaves like an all-or-none switch, and the reviews traced this to the regime of the model rather than to its fine details. Mission 3 bis was a **model tournament**: a fresh team, starting from scratch, pitted three model families against a pre-registered exam on held-out data. **No model won**: none met the free-parameter cap or reproduced the Full. The conclusion is that published data cannot pin down this cell; measurements of its own sodium and potassium currents and membrane capacitance are needed. The project is paused until such data can be obtained. All reports are in Spanish.

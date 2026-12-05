@@ -1,0 +1,181 @@
+{
+ "guion": "modelos/full-A/cuentas/canales.py",
+ "sha_guion": "40dbf32bf8482907",
+ "sha_J5": "850730217fb09c73",
+ "maquina": "servercasa",
+ "variante": {
+  "regla": "|ΔV½|+|Δk| de la inactivación rápida frente a O'Dowd 1988",
+  "ODowd": [
+   -40,
+   6.048
+  ],
+  "distancias": {
+   "DmNav9-1": {
+    "suma": 2.648,
+    "normalizada_EEM": 5.732
+   },
+   "DmNav9-1 + TipE": {
+    "suma": 3.048,
+    "normalizada_EEM": 5.391
+   },
+   "DmNav9-1 + TEH1": {
+    "suma": 12.748,
+    "normalizada_EEM": 15.338
+   },
+   "DmNav26": {
+    "suma": 7.848,
+    "normalizada_EEM": 12.663
+   },
+   "DmNav26 + TipE": {
+    "suma": 2.648,
+    "normalizada_EEM": 7.216
+   },
+   "DmNav26 + TEH1": {
+    "suma": 4.048,
+    "normalizada_EEM": 7.627
+   },
+   "DmNav22": {
+    "suma": 1.948,
+    "normalizada_EEM": 5.032
+   },
+   "DmNav22 + TipE": {
+    "suma": 2.348,
+    "normalizada_EEM": 5.432
+   },
+   "DmNav22 + TEH1": {
+    "suma": 9.148,
+    "normalizada_EEM": 11.243
+   }
+  },
+  "elegida": "DmNav22",
+  "elegida_si_normalizada": "DmNav22",
+  "curvas": {
+   "activacion": {
+    "V12_mV": -26.7,
+    "V12_EEM": 1.1,
+    "k_mV": 5.8,
+    "k_EEM": 0.5
+   },
+   "inactivacion_rapida": {
+    "V12_mV": -40.7,
+    "V12_EEM": 0.6,
+    "k_mV": 4.8,
+    "k_EEM": 0.1
+   },
+   "inactivacion_lenta": {
+    "V12_mV": -49.2,
+    "V12_EEM": 0.2,
+    "k_mV": 3.7,
+    "k_EEM": 0.2
+   }
+  }
+ },
+ "tau_h": {
+  "forma": "c + d/(exp((V−Vp)/k1)+exp(−(V−Vp)/k2)) ms",
+  "c": 0.9269,
+  "d": 14.1049,
+  "Vp": -43.2,
+  "k1": 5.242,
+  "k2": 10.596,
+  "residuos": [
+   {
+    "V": -50.0,
+    "medido_ms": 11.5,
+    "modelo_ms": 7.417,
+    "error_rel": -0.355,
+    "tipo": "entrada"
+   },
+   {
+    "V": -45.0,
+    "medido_ms": 7.75,
+    "modelo_ms": 8.372,
+    "error_rel": 0.08,
+    "tipo": "entrada"
+   },
+   {
+    "V": -40.0,
+    "medido_ms": 6.52,
+    "modelo_ms": 6.393,
+    "error_rel": -0.02,
+    "tipo": "entrada"
+   },
+   {
+    "V": -100.0,
+    "medido_ms": 0.96,
+    "modelo_ms": 0.993,
+    "error_rel": 0.035,
+    "tipo": "recuperacion"
+   },
+   {
+    "V": -90.0,
+    "medido_ms": 1.11,
+    "modelo_ms": 1.097,
+    "error_rel": -0.012,
+    "tipo": "recuperacion"
+   },
+   {
+    "V": -80.0,
+    "medido_ms": 1.4,
+    "modelo_ms": 1.364,
+    "error_rel": -0.025,
+    "tipo": "recuperacion"
+   },
+   {
+    "V": -70.0,
+    "medido_ms": 2.18,
+    "modelo_ms": 2.051,
+    "error_rel": -0.059,
+    "tipo": "recuperacion"
+   },
+   {
+    "V": -60.0,
+    "medido_ms": 3.3,
+    "modelo_ms": 3.792,
+    "error_rel": 0.149,
+    "tipo": "recuperacion"
+   },
+   {
+    "V": -50.0,
+    "medido_ms": 5.46,
+    "modelo_ms": 7.417,
+    "error_rel": 0.359,
+    "tipo": "recuperacion"
+   }
+  ],
+  "max_error_rel": 0.359,
+  "conflicto_a_-50mV": "entrada 11,5 ms y recuperación 5,46 ms al mismo voltaje: una sola compuerta HH no puede dar las dos (necesitaría Markov con estados cerrados-inactivados)",
+  "ODowd_recuperacion_-70": {
+   "medido_ms": 4.6,
+   "modelo_ms": 2.051
+  }
+ },
+ "lenta": {
+  "s_inf": {
+   "V12": -49.2,
+   "k": 3.7
+  },
+  "tau_s": "230.0 + (3580.0 − 230.0) / (1 + exp(−(V − V12_s)/k_s)) ms",
+  "tau_hip_ms": 230.0,
+  "tau_dep_ms": 3580.0,
+  "cumple": {
+   "recuperacion_-120": 230.0,
+   "entrada_-10": 3579.9
+  },
+  "fuera": "componente lenta de la recuperación (5,1 s, 19 %, Tabla 2): a la sensibilidad"
+ },
+ "persistente": {
+  "valor": 0.1,
+  "margen": [
+   0.0,
+   0.14
+  ],
+  "dato": "Wang 2013 Fig. 2A (10 %) y Fig. 3B suelo DmNav9-1 0,096"
+ },
+ "Kdr": {
+  "V12_act_mV": -15.0,
+  "k_mV": 9.0,
+  "potencia": 4,
+  "dato": "Peng y Wu 2007 Tabla 2, IP silvestre T1–T4: −13, −17, −17, −10 mV (k sin dato: ⚪)",
+  "tau_n_ms": "1 + 4·exp(−((V+20)/25)²) ⚪ (sin dato)"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "guion": "informes/3b/familia-B-cuentas/f2/p4_tonico.js",
+ "maquina": "servercasa",
+ "fecha": "2026-12-04T10:29:14.984Z",
+ "corridas_x_semilla_cola": 0,
+ "modelos": {
+  "modelos/full-B-sinJ4": {
+   "sha_modelo": "574e07c1d1c3e9e6f05880b5bfcea55465fde57ef30890b89fcd787aa297bfd2",
+   "delta": 0,
+   "soma_Hz": {
+    "5": 0,
+    "10": 0,
+    "15": 0,
+    "20": 0,
+    "25": 0,
+    "30": 8,
+    "40": 96.5,
+    "60": 166.5,
+    "120": 269
+   },
+   "arbol_Hz": {
+    "20": 0,
+    "50": 0,
+    "100": 0,
+    "150": 0,
+    "200": 27,
+    "300": 126.5,
+    "500": 208.5
+   },
+   "rampa_soma_0_120pA": {
+    "I_primer_disparo_subiendo": 31.1,
+    "I_ultimo_disparo_bajando": 38.9
+   }
+  },
+  "modelos/full-B": {
+   "sha_modelo": "0d0c9d89fa98ecef9e8f2d714e99320c79ebbc275126c3a8fb1b89daa68255c9",
+   "delta": 0.2,
+   "soma_Hz": {
+    "5": 0,
+    "10": 0,
+    "15": 0,
+    "20": 0,
+    "25": 0,
+    "30": 0,
+    "40": 0,
+    "60": 0,
+    "120": 213.5
+   },
+   "arbol_Hz": {
+    "20": 0,
+    "50": 0,
+    "100": 0,
+    "150": 0,
+    "200": 0,
+    "300": 0,
+    "500": 120.5
+   },
+   "rampa_soma_0_120pA": {
+    "I_primer_disparo_subiendo": 31.1,
+    "I_ultimo_disparo_bajando": 65.7
+   }
+  }
+ }
+}

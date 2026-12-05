@@ -391,8 +391,18 @@ Se apunta todo lo que se encuentre, con cifras, pero no se arregla aquí:
 - 2026-12-04 00:36 · director · **S6E: n = 6 Full, no 4** (biólogo, informes/3b/… y datos/3b/preparaciones.md; lo re-comprueba el documentalista en el suplemento). J6 usa el pico medio con su n real; el bloque A sigue siendo «las 4 Full de la copia de la red».
 - 2026-12-04 00:36 · director · **3C: las corrientes 50/75/100/125 pA son de la Patchy**; de la Full no se dice la corriente (Barth-Maron 2023, leyenda Fig. 3C, texto l.459). Ya lo recoge §2.3 («corrientes probables»; R6 y R8 solo informan); el examen lleva la corriente como incertidumbre.
 
+- 2026-12-04 03:06 · director · **Números de registro** (sello, corriente 3C, ruido 3C, LJP de Salman, electrodo, escala de olor) se cuentan aparte del tope de §2.6 (que es de la neurona), iguales para todas las familias y dentro del AIC/BIC (M3B-05).
+- 2026-12-04 03:06 · director · **Tope de la Fase 3: 330 corridas×semilla** en vez de 200: el examen completo de §2.3 sobre 5 modelos × 20 semillas cuesta ≈ 66 por modelo (M3B-05).
+- 2026-12-04 05:25 · director · **Descongelado mínimo de examen-3b** (217766d → 7f3878e, matemático): «sensibles» = [] para un control sin parámetros propios y regla fija de elección de sensibles (REPARTO §3.3). Ninguna regla de juicio cambia y nadie había sido juzgado; el revisor lo comprueba.
+- 2026-12-04 05:54 · director · **Fallo en examen-3b:** la red corría sin olor (clave `…_1e-2` leída como resta). Descongelado para arreglarlo, con juguete nuevo y OK del revisor; tope de F1 de 60 a 67 para repetir las 18 corridas de red (M3B-09).
+- 2026-12-04 06:10 · director · **Segundo descongelado de examen-3b tras el listón** (M3B-11): asentar 2 s antes del reposo en la red, bloques deterministas con umbral |ΔΣz²| ≥ 4, calibración y fidelidad de A3n; tope de F1 de 67 a 97 para repetir red, R y A3n de los controles. El examen ya distinguía (v3 falla R9 y A2-grad).
+- 2026-12-04 10:25 · director · **Descongelados r5 y r6 de examen-3b** (M3B-12, M3B-13): A3n fiel (ruido calibrado con 3 semillas en la ventana del examen; máscara de ráfagas; no fiel → sin decidir); ruido del dato y del modelo con la misma definición (mediana de DE en trozos de 0,5 s); Salman como «identidad no verificada» (S fuera de la puerta, orden B→A→R→S→N) con regla de vuelta si la comprobación de glomérulos sale compatible; pieza solo por J4 = elección discreta. Tope F1 a 119 (6 recalibraciones invalidadas por el cambio de definición).
+- 2026-12-04 11:16 · director · **A3n pide irregularidad** (M3B-22): la regla solo ponía techo a la tasa y un reloj o unos dobletes rítmicos cumplían; se añade CV mínimo de intervalos y un máximo de disparos por suceso, por teoría, antes de juzgar candidatos.
+- 2026-12-04 16:25 · director · **Fallo en calibrar_registro.js** (M3B-30): el atajo de ruido 0 dejaba la 3C sin ruido cuando cambiaba el Ibias; descongelado para arreglarlo antes de la Fase 3.
+
 ---
 
 ## 11. Orden de Alberto que sigue en pie
 
 «Vuestro trabajo es entregarme esa neurona: haced TODO LO QUE NECESITÉIS.» Si un modelo no sirve, se hace otro. Se entrega la mejor posible, con sus diferencias medidas. Nada técnico se le pregunta. Sin inventar datos.
+- 2026-12-04 21:41 · **Excepción a §2.6 (decisión de Alberto, M3B-35):** full-A2 supera el tope duro de 8 números libres (≈ 10–11). Corre en la Fase 3 **fuera de concurso**: se juzga e informa, no puede ganar ni desempatar; elegir.js oficial sin A2 y anexo con A2.

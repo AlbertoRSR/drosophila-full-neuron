@@ -74,11 +74,11 @@ Marcas: 🟢 medido · 🟡 de figura · ⚪ supuesto o «mi juicio».
 
 **Lo que se sabe:**
 - Barth-Maron 2023: voltajes **corregidos por −13 mV** (STAR Methods, «Electrophysiology», línea 1665 del texto). 🟢 Lo mismo en Gouwens y Wilson 2009, que lo **midieron** con su pipeta de aspartato potásico. 🟢
-- Salman: **no consta** la solución de pipeta ni si hubo corrección. 🟢 (ausencia)
+- Salman: **actualizado el 04/12** con el artículo publicado (Salman et al. 2026, J Neurophysiol, Métodos). La pipeta es de aspartato potásico, prácticamente la misma que la de Barth-Maron y Gouwens y Wilson (EGTA 0,5 frente a 1 y Na3GTP 0,1 frente a 0,5 mM), y el baño es idéntico. Por tanto, **el LJP vale ≈ −13 mV** (🟢 de origen: medido por Gouwens y Wilson con la solución casi igual; ⚪ que la diferencia sea despreciable). **El artículo no dice si se aplicó**; los ABF guardan el voltaje del amplificador y, en mi juicio, **no está corregido**. 🟢 / ⚪
 
 **Lectura:**
 - Si Salman usó la misma pipeta (aspartato potásico, típica de los laboratorios de LN de la mosca) y no corrigió, hay que **restar ≈ 13 mV** a sus voltajes para ponerlos en la escala de la 3C. Si ya corrigió, nada. Si usó otra pipeta (gluconato o cloruro potásico), el valor cambia en varios mV. ⚪
-- Mientras no lo sepamos, propongo que el examen lleve el LJP de Salman como **incertidumbre declarada**: los dos valores extremos plausibles, 0 y −13 mV (⚪ mi juicio; ampliar si aparece otra pipeta), y que todo lo que compare voltajes absolutos entre Salman y la 3C (J3, el umbral) se juzgue **con los dos** o pase a «no se sabe». Las comparaciones **dentro** de Salman (pendientes, diferencias) no dependen del LJP. ⚪
+- Propuesta (actualizada el 04/12): **valor principal −13 mV** (restar 13 mV a los voltajes de los ABF de Salman), con **0 mV como sensibilidad** mientras los autores no confirmen que no lo aplicaron (⚪ mi juicio). Y que todo lo que compare voltajes absolutos entre Salman y la 3C (J3, el umbral) se juzgue **con los dos** o pase a «no se sabe». Las comparaciones **dentro** de Salman (pendientes, diferencias) no dependen del LJP. ⚪
 - **Por qué importa tanto:** 13 mV mueven el sodio disponible de forma enorme en esta zona. Con las curvas de Wang 2013 (Tabla 1, ovocito, ⚪ de origen 🟢), la fracción de canales sin inactivar (rápida × lenta, suponiendo que son independientes ⚪) a **−45,3 mV** va del **1 % (DmNav9-1 + TEH1) al 46 % (DmNav26)**; a −58,3 mV (13 mV más abajo), del 32 % al 92 %. Es decir: según qué variante de sodio y qué subunidad tenga la Full, la 3C puede estar en una célula con casi todo el sodio inactivado o con la mitad disponible. **H5 (borde estable) es biológicamente posible, pero su verdad depende de un dato que no tenemos** (la variante de *para* y la subunidad de la Full). A −23,6 mV (MISION H5), la inactivación rápida deja entre el 0,4 % y el 7 % disponible según la variante. 🟢 Tabla 1 / ⚪ cálculo y uso
 
 ---
@@ -89,7 +89,45 @@ Marcas: 🟢 medido · 🟡 de figura · ⚪ supuesto o «mi juicio».
 2. **Umbral frente a voltaje previo**: pendiente > 0 = algo que se acumula al despolarizar (inactivación de sodio o potasio de baja tensión), sin distinguir cuál. Cuidado con el muestreo de 5 kHz.
 3. **Rebote**: si no sale, no se puede concluir que la Full no lo tenga (0,5 s es poco y parte de un sostén negativo).
 4. **F–I frente a R**: una correlación positiva no prueba H2; el sello confunde. Covariable propuesta: el reposo libre de cada célula (registros continuos con sostén 0); y comprobar dentro de cada tanda.
-5. **LJP de Salman**: llevarlo como incertidumbre (0 y −13 mV) hasta que se sepa la pipeta. Está en `informes/3b/datos-que-faltan.md` como dato n.º 1.
+5. **LJP de Salman** (actualizado el 04/12): la pipeta ya se conoce y es la misma, así que el LJP vale ≈ −13 mV. Valor principal −13 (probablemente no aplicado en los ABF), con 0 como sensibilidad.
+6. **Identidad de las células de Salman** (nuevo, §6): la línea Gal4 es otra (VT043679 frente a R78F09) y nadie ha comprobado que marquen las mismas neuronas. Es probable que sean el mismo tipo (mi juicio), pero no está demostrado. Esto cambia lo que puede concluir la prueba de 0.4 (pliegues).
+
+---
+
+## 6. H1 tras la respuesta de Dacks (04/12/2026): ¿son las células de Salman Full (lLN2F_b)?
+
+*Fuentes nuevas:*
+- *Salman et al. 2026, J Neurophysiol, texto completo de PMC (`~/proyectos/mosca-lecturas/fable_ln/Salman_2026.txt`): Métodos, Tabla 1 y Fig. 2–3;*
+- *el correo de Dacks (`datos/3b/comunicacion-dacks-2026-12-04.md`).*
+
+*Sin cifras del bloque S.*
+
+### 6.1 Lo que se sabe
+| | Barth-Maron 2023 (3C) | Salman 2026 (J1, bloque S) | Fuente |
+|---|---|---|---|
+| Línea | R78F09-Gal4 > mCD8::GFP | **VT043679-Gal4 > UAS-GFP** | BM, STAR Methods; Salman, Tabla 1 (Fig. 3A) 🟢 |
+| Células marcadas por hemisferio | 2,29 ± 0,19 | «un par» | BM, Fig. 2B; Salman, Fig. 2B 🟢 |
+| Glomérulos que **no** inerva | VL1 | VL1 **y DL4** | BM, l. 132–134; Salman, Fig. 2B 🟢 |
+| Comprobación con el conectoma | por comparación con el hemibrain (MCFO) | por morfología frente a FlyWire, e intersección LexA ∩ Gal4 de la misma línea | 🟢 |
+| ¿Se ha comprobado que las dos líneas marcan las mismas neuronas? | — | **No**; el fondo genético puede influir | Dacks 🟢 |
+| Sexo (electrofisiología) | hembras | no consta | 🟢 / ausencia |
+| Química, temperatura, preparación | in vivo; pipeta y baño de aspartato potásico; ≈ 22 °C (⚪) | in vivo; **la misma** pipeta y **el mismo** baño; ≈ 22 °C | `datos/3b/preparaciones.md` |
+| Enzima | no consta | **contradicción**: colagenasa local según el artículo; ninguna según Dacks | 🟢 / 🟢 |
+
+### 6.2 Mi lectura (mi juicio)
+- **Lo más probable es que las dos líneas marquen el mismo tipo, la lLN2F_b.** Coinciden el número (≈ 2 por hemisferio), la morfología de árbol que llena el lóbulo y la ausencia en VL1. Además, los dos grupos lo comprobaron contra un conectoma.
+- **Pero no está demostrado**, y hay tres riesgos concretos:
+  1. **Tipo vecino.** Barth-Maron distingue LN2F_a de LN2F_b (Fig. 2, panel de tipos). Una línea podría marcar, en parte o en algunas moscas, la de al lado. La diferencia en DL4 (Salman la excluye; Barth-Maron no la menciona) puede ser de resolución o de tipo: **no se puede decidir con los textos**.
+  2. **Fondo genético y sexo** (Dacks). Pueden cambiar la expresión de canales sin cambiar el tipo: sería la misma célula con otra membrana.
+  3. **Estado de la preparación**: sostén de −60 pA, escalones de 0,5 s y quizá colagenasa en el soma (§0 y `preparaciones.md`).
+- **Consecuencia para H1 y para los pliegues de 0.4:** hasta ahora H1 decía «la misma membrana con otro registro». Ahora hay que leerla como «**el mismo tipo** con otro registro». Si los pliegues 3C ↔ Salman fallan, el fallo no distingue entre «otra preparación», «otra membrana del mismo tipo» y «otro tipo». Propongo que cualquier conclusión negativa que use a la vez la 3C y Salman lleve esta condición escrita: «**suponiendo que VT043679 y R78F09 marcan el mismo tipo celular**» (MISION §4.12). Y lo contrario: que un modelo una las dos **refuerza** que son el mismo tipo, pero no lo prueba.
+
+### 6.3 Qué se puede comprobar con lo que ya tenemos (sin tocar datos de comprobación)
+1. **Morfología en el conectoma (barato, cero corridas).** Contar los glomérulos que inervan las 4 Full de FlyWire que usa la red, por número de sinapsis, y ver si faltan VL1 **y** DL4 (lo que describe Salman) o solo VL1 (lo que describe Barth-Maron). Si en FlyWire las lLN2F_b no inervan DL4, las dos descripciones encajan con el mismo tipo. Si sí lo inervan, apunta a que VT043679 marca otra cosa o a un problema de resolución. **Lo puede hacer el técnico o el documentalista con la copia de la red.** Lo propongo como tarea.
+2. **Número de células por hemisferio**: ya coincide (≈ 2 y 2). 🟢
+3. **La forma de la carga pasiva** (datos de ajuste J1 y J2, ya públicos en los planes): si sale igual en los dos conjuntos, es coherente con el mismo tipo. Es un apoyo **débil**: muchas LN podrían compartirla.
+4. **Respuesta al olor como huella del tipo.** Lo más distintivo de la Full que tenemos es lo transitoria que es su respuesta al olor (S6F: cociente estacionario/pico ≈ 0–0,05, frente a ≈ 0–0,7 en LN al azar; Barth-Maron, suplemento). Los registros continuos de Salman se llaman `Opto_odor_stim_new` y tienen dos canales de entrada (IN 4, IN 5) que podrían marcar la válvula del olor o el LED. **No los he mirado.** Si contienen olor, la forma de esa respuesta sería la mejor prueba de identidad disponible. **Pero es un dato nuevo**: el matemático debe decidir **antes** de que nadie lo mire si es de ajuste, de comprobación o solo de identidad (MISION §4.3). Lo propongo; no lo ejecuto.
+5. **Lo que no se puede comprobar con nuestros datos** (va a `datos-que-faltan.md`): la coexpresión de las dos líneas (R78F09 ∩ VT043679) en la misma mosca; la tinción con biocitina de las células registradas por Salman; el sexo y la edad; si se usó colagenasa.
 
 ## Fuentes
 - Barth-Maron A. et al. 2023, Curr Biol 33:5109 — STAR Methods (preparación, pipeta, LJP), leyendas de las Fig. 2D y 3C; suplemento, Fig. S6E–F (`descargas/registros_full/bm_sup_p7.png`).
@@ -103,3 +141,5 @@ Marcas: 🟢 medido · 🟡 de figura · ⚪ supuesto o «mi juicio».
 - Wang L. et al. 2013, PLoS One 8:e67551 — Tabla 1 (V½ y pendientes del sodio de la mosca).
 - Wilson R.I., Laurent G. 2005, J Neurosci 25:9069 — R y altura del disparo en LN.
 - Registros de Salman: cabeceras ABF vía `datos/3b/salman_inventario.json` (documentalista).
+- Salman F., Jonaitis J. et al., Dacks A.M. 2026, J Neurophysiol (doi 10.1152/jn.00571.2025), Métodos, Tabla 1, Fig. 2–4; texto de PMC en `~/proyectos/mosca-lecturas/fable_ln/Salman_2026.txt`.
+- Dacks A.M., comunicación personal, 04/12/2026 (`datos/3b/comunicacion-dacks-2026-12-04.md`).

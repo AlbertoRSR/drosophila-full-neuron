@@ -1,0 +1,47 @@
+{
+ "_que": "BORRADOR de la orden de la Fase 3 (técnico, 04/12/2026). NO ACTIVA: banco/m3b/puerta.js solo lee banco/m3b/ORDEN-FASE3.json. El director la firma copiándola a ese nombre, con «ok_revisor» relleno y «examen_3b» = el campo «commit» de banco/m3b/examen-3b.json tras el último congelado (M3B-30). Con la orden, la puerta deja correr los bloques B, S, N, A y R con las semillas 121–140 SOLO sobre estos candidatos y SOLO en esta máquina (los controles no necesitan estar en la lista). M3B-33 (petición de Alberto): la orden va en DOS PARTES. La puerta solo admite los «candidatos» de la orden activa, así que la parte 1 se firma con full-B-sinJ4 y full-C; full-A2 se añade (parte 2) solo si Alberto aprueba sus 11 números libres. Nada de elegir.js hasta tener las dos partes.",
+ "fase": 3,
+ "ok_revisor": "PENDIENTE: «OK REVISOR candidatos» (archivo y commit), en particular full-A2",
+ "candidatos": [
+  "modelos/full-B-sinJ4",
+  "modelos/full-C"
+ ],
+ "controles": [
+  "modelos/full-v3",
+  "modelos/ln-generica"
+ ],
+ "maquina": "servercasa",
+ "examen_3b": "942d0febe506d5eef30aa5359423d4306196d7cc (campo «commit» de banco/m3b/examen-3b.json, r12, OK REVISOR 597167a)",
+ "banco_3b": "286b19ada5d2afb9b041e4ff023f0ce7d450cc1f (banco/m3b/banco-3b.json; etiqueta banco-3b)",
+ "semillas": {
+  "B": "121–140",
+  "A-red": "121–140",
+  "A3n": "121–125",
+  "S": "121",
+  "N": "121",
+  "R": "121–123 por variante"
+ },
+ "registros": "cada modelo con su registro.json sellado (--comprobar) y protocolos regenerados con protocolos.js justo antes de lanzar",
+ "firmado": "PENDIENTE: director",
+ "fecha": "PENDIENTE",
+ "partes": {
+  "parte_1": {
+   "modelos": [
+    "modelos/full-B-sinJ4",
+    "modelos/full-C",
+    "modelos/full-v3",
+    "modelos/ln-generica"
+   ],
+   "corridas_x_semilla": 252,
+   "cuenta": "66 + 66 + 66 + 54"
+  },
+  "parte_2": {
+   "modelos": [
+    "modelos/full-A2"
+   ],
+   "corridas_x_semilla": 66,
+   "condicion": "solo si Alberto aprueba los 11 números libres de A2 (M3B-33); entonces se añade a «candidatos»"
+  }
+ },
+ "total_si_las_dos": "318 de 330"
+}

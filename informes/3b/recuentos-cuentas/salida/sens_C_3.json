@@ -1,0 +1,197 @@
+{
+ "guion": "informes/3b/recuentos-cuentas/sens_reajuste.js",
+ "FAM": "C",
+ "base": {
+  "J2-V0": 0.2588180283313791,
+  "J2-salto": 0.37702341840453235,
+  "J2-meseta": 0,
+  "J3-3C": -1.6293818797618171,
+  "J3-S": -1.7413254532158888,
+  "J1-tau": 0.912733551257606,
+  "J4": -1.2612735326328932
+ },
+ "maquina": "servercasa",
+ "fecha": "2026-12-04T20:50:47.903Z",
+ "corridas_x_semilla_cola": 0,
+ "resultados": [
+  {
+   "caso": "τNa ×1,4",
+   "cambio": {
+    "tau_Na_escala": 1.4
+   },
+   "z": {
+    "J2-V0": 0.2588180283313791,
+    "J2-salto": 0.38754660135897884,
+    "J2-meseta": 0,
+    "J3-3C": -1.6664723438198261,
+    "J3-S": -1.729622744386157,
+    "J1-tau": 0.912733551257606,
+    "J4": -1.6917386208034026
+   },
+   "peor_dz": 0.43,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "espiga 0,5 ms",
+   "cambio": {
+    "w_espiga_ms": 0.5
+   },
+   "z": {
+    "J2-V0": 0.2588180283313791,
+    "J2-salto": 0.37702341840453235,
+    "J2-meseta": 0,
+    "J3-3C": -1.6293818797618171,
+    "J3-S": -1.7413254532158888,
+    "J1-tau": 0.912733551257606,
+    "J4": -1.5134356356718213
+   },
+   "peor_dz": 0.252,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "V_r −60",
+   "cambio": {
+    "V_r_mV": -60
+   },
+   "z": {
+    "J2-V0": 0.2588180283313791,
+    "J2-salto": 0.37702341840453235,
+    "J2-meseta": 0,
+    "J3-3C": -1.6293818797618171,
+    "J3-S": -1.7413254532158888,
+    "J1-tau": 0.912733551257606,
+    "J4": -1.8187107365054536
+   },
+   "peor_dz": 0.557,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "lenta rec ×2",
+   "cambio": {
+    "tau_lenta_rec_a_ms": 460,
+    "tau_lenta_rec_b_ms": 10200
+   },
+   "z": {
+    "J2-V0": 0.2588180283313791,
+    "J2-salto": 0.3764016741809735,
+    "J2-meseta": 0,
+    "J3-3C": -1.6303869749544007,
+    "J3-S": -1.7476470657352787,
+    "J1-tau": 0.912733551257606,
+    "J4": -1.2908102051764108
+   },
+   "peor_dz": 0.03,
+   "no_medibles": [],
+   "reajuste": null,
+   "CUENTA": null,
+   "error": null
+  },
+  {
+   "caso": "Wang DmNav9-1",
+   "cambio": {
+    "Na_act_V12_mV": -29,
+    "Na_act_k_mV": 5.5,
+    "Na_inact_V12_mV": -41.4,
+    "Na_inact_k_mV": 4.8,
+    "Na_lenta_V12_mV": -44.5,
+    "Na_lenta_k_mV": 5.6
+   },
+   "z": {
+    "J2-V0": 3.855966459756142,
+    "J2-salto": -1.2383996616589024,
+    "J2-meseta": -0.000024980023967986515,
+    "J3-3C": -1.6403153542957707,
+    "J3-S": -0.009075981417318867,
+    "J1-tau": 0.7941604449268556,
+    "J4": -1.4766185593687409
+   },
+   "peor_dz": 3.597,
+   "no_medibles": [],
+   "reajuste": {
+    "dVNa_mV": 1.25,
+    "z": {
+     "J2-V0": 3.855966459756142,
+     "J2-salto": -1.2383996616589024,
+     "J2-meseta": -0.000024980023967986515,
+     "J3-3C": -1.6403153542957707,
+     "J3-S": -0.009075981417318867,
+     "J1-tau": 0.7941604449268556,
+     "J4": -1.4766185593687409
+    },
+    "peor_dz": 3.597148431424763,
+    "no_medibles": []
+   },
+   "CUENTA": true,
+   "error": null
+  },
+  {
+   "caso": "Wang DmNav26 + TipE",
+   "cambio": {
+    "Na_act_V12_mV": -24.7,
+    "Na_act_k_mV": 3.4,
+    "Na_inact_V12_mV": -40.8,
+    "Na_inact_k_mV": 4.2,
+    "Na_lenta_V12_mV": -44.1,
+    "Na_lenta_k_mV": 4.5
+   },
+   "z": {
+    "J2-V0": -0.000024980022508100457,
+    "J2-salto": -0.2028605292692564,
+    "J2-meseta": -0.000024980023967986515,
+    "J3-3C": -1.5928062205585458,
+    "J3-S": 6,
+    "J1-tau": 0.8306444776440097,
+    "J4": 2.5
+   },
+   "peor_dz": 3.761,
+   "no_medibles": [
+    "J3-S"
+   ],
+   "reajuste": {
+    "dVNa_mV": null,
+    "nota": "ningún dVNa_mV en su margen da J3-S medible"
+   },
+   "CUENTA": true,
+   "error": null
+  },
+  {
+   "caso": "Wang DmNav22 + TEH1",
+   "cambio": {
+    "Na_act_V12_mV": -32.1,
+    "Na_act_k_mV": 6.2,
+    "Na_inact_V12_mV": -48.3,
+    "Na_inact_k_mV": 5.2,
+    "Na_lenta_V12_mV": -57.9,
+    "Na_lenta_k_mV": 4.8
+   },
+   "z": {
+    "J2-V0": 1.9169324535175967e-12,
+    "J2-salto": 0.2800379100630299,
+    "J2-meseta": 0,
+    "J3-3C": -1.725797474699127,
+    "J3-S": 6,
+    "J1-tau": 0.5843772568032202,
+    "J4": 2.5
+   },
+   "peor_dz": 3.761,
+   "no_medibles": [
+    "J3-S"
+   ],
+   "reajuste": {
+    "dVNa_mV": null,
+    "nota": "ningún dVNa_mV en su margen da J3-S medible"
+   },
+   "CUENTA": true,
+   "error": null
+  }
+ ]
+}

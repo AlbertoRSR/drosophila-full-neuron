@@ -1,0 +1,19 @@
+{}
+{"K_k_mV": 8}
+{"K_k_mV": 16}
+{"K_tau_ms": 2.5}
+{"K_tau_ms": 10}
+{"K_V12_mV": -14}
+{"K_V12_mV": -6}
+{"K_inact_tau_ms": 400}
+{"K_inact_tau_ms": 1000}
+{"g_c_nS": 16}
+{"g_c_nS": 20}
+{"g_c_nS": 26}
+{"g_c_nS": 64}
+{"tau_m_ms": 22.5}
+{"tau_m_ms": 27.5}
+{"gNa_nS": 450}
+{"gNa_nS": 550}
+{"gK_nS": 80}
+{"gK_nS": 100}
